@@ -1,7 +1,5 @@
 # **TRABAJO 1 - PLANIFICACIÓN**
 
-***
-
 ## Índice
 1. [Definición de la empresa de desarrollo software](#1-definicion-de-la-empresa-de-desarrollo-software)  
 2. [Definición del equipo de trabajo](#2-definicion-del-equipo-de-trabajo)  
@@ -18,22 +16,83 @@
 13. [Definición de la planificación](#13-definicion-de-la-planificacion)  
 14. [Cálculo del coste del proyecto](#14-calculo-del-coste-del-proyecto)  
 
-***
-
 ## 1. Definicion de la empresa de desarrollo software
-<!-- Aquí escribe la definición de la empresa, misión, visión, servicios, mercado objetivo, etc. -->
+Somos una empresa de software que nace con el propósito de impulsar la transformación digital de las organizaciones a través de soluciones tecnológicas innovadoras y accesibles. Conformada por un equipo compacto de cinco profesionales, nuestra estructura nos permite ser ágiles, flexibles y altamente personalizados en cada proyecto, manteniendo una cercanía real con nuestros clientes.
+
+Nos especializamos en el desarrollo de aplicaciones web y móviles, sistemas de gestión empresarial y soluciones a medida que optimizan procesos internos, mejoran la experiencia del usuario y potencian la competitividad en distintos sectores. Cada proyecto lo abordamos con una metodología ágil, lo que nos permite adaptarnos a cambios de manera rápida y entregar resultados de valor de forma constante.
+
+La empresa se diferencia por su capacidad de combinar la innovación con la simplicidad, creando herramientas escalables que no solo resuelven problemas inmediatos, sino que también se proyectan hacia el crecimiento futuro de nuestros clientes. Nuestro compromiso está centrado en la calidad del producto y la transparencia en los procesos.
+
+Nuestra misión es desarrollar soluciones tecnológicas que hagan más eficiente y accesible la digitalización de empresas de cualquier tamaño. 
+
+Nuestra visión es convertirnos en un aliado estratégico para organizaciones que buscan innovar, consolidando nuestra presencia en el mercado local y expandiendo nuestros servicios a nivel internacional.
 
 ## 2. Definicion del equipo de trabajo
-<!-- Composición del equipo, roles (PO, Scrum Master, Devs, QA...), competencias, responsabilidades. -->
+En nuestra empresa adoptamos la metodología ágil Scrum para gestionar los proyectos de desarrollo de software, lo que nos permite mantener un enfoque iterativo, adaptable y orientado a resultados.
+
+El equipo de trabajo está conformado de la siguiente manera:
+
+- **Javier Marcos (Product Owner):** Responsable de definir la visión del producto y gestionar el backlog. Se asegura de que cada funcionalidad desarrollada aporte valor al cliente y al negocio.  
+- **Hugo Ramos (Scrum Master):** Facilita la aplicación de la metodología, elimina impedimentos y asegura que el equipo trabaje de manera eficiente bajo los principios ágiles.  
+- **Ismael Miguel, José David Alonso e Ismael Rodríguez (Development Team):** Conformado por profesionales multidisciplinarios que se encargan de diseñar, desarrollar, probar e implementar las soluciones. En nuestro caso, el equipo está integrado por 3 personas que colaboran estrechamente para cubrir todas las etapas técnicas del proyecto.  
 
 ## 3. Identificacion y definicion del modelo del proceso de desarrollo a seguir
-<!-- Ej.: Waterfall, Scrum, Kanban, RUP, híbrido — justificar la elección. -->
+Para el desarrollo de nuestros proyectos de software, hemos seleccionado Scrum, un modelo ágil de gestión y desarrollo de proyectos, como base de nuestro proceso de trabajo.  
+Este modelo se adapta perfectamente a nuestro tamaño de equipo y a la necesidad de entregar soluciones rápidas, flexibles y centradas en el cliente.
+
+### Motivos de elección del modelo Scrum
+
+1. **Flexibilidad ante cambios:** Scrum permite incorporar modificaciones en los requerimientos de manera eficiente, lo que garantiza que el producto final cumpla con las expectativas del cliente y se adapte a nuevas necesidades del mercado.  
+2. **Entregas incrementales:** A través de iteraciones llamadas sprints, el equipo entrega incrementos funcionales del producto de manera continua, permitiendo recibir retroalimentación temprana y ajustar el desarrollo según sea necesario.  
+3. **Colaboración y comunicación:** La estructura de Scrum fomenta reuniones periódicas (Daily Scrum, Sprint Planning, Sprint Review y Retrospective) que aseguran una comunicación constante y efectiva dentro del equipo y con el cliente.  
+4. **Orientación al valor:** Cada funcionalidad desarrollada se prioriza según su valor para el negocio y el usuario final, garantizando que el producto entregue beneficios tangibles desde etapas tempranas del proyecto.  
+5. **Mejora continua:** Scrum facilita la identificación de áreas de mejora en el proceso de desarrollo, promoviendo un aprendizaje constante y la optimización de prácticas dentro del equipo.  
 
 ## 4. Definicion de la idea o producto a desarrollar
-<!-- Descripción del producto, objetivos, público objetivo, hipótesis de valor. -->
+UnderSounds es una plataforma web para la gestión, exploración y distribución de música digital. Su objetivo principal es proporcionar un entorno seguro y estructurado donde diferentes tipos de usuarios (artistas, oyentes y visitantes) puedan interactuar con contenido musical de manera intuitiva, estableciendo roles y permisos claramente diferenciados según las necesidades de cada perfil.
+
+La plataforma se concibe como un sistema modular, capaz de gestionar información sobre canciones, álbumes y artistas, así como mantener un historial de cambios y soportar mecanismos de interacción social como valoraciones y comentarios. La arquitectura del software estará orientada a facilitar la escalabilidad y el mantenimiento, permitiendo futuras ampliaciones en funcionalidades, navegación y personalización de la experiencia de usuario.
+
+UnderSounds también integra aspectos de seguridad, privacidad y accesibilidad desde su diseño inicial, asegurando que las operaciones sensibles, como la autenticación de usuarios o la gestión de transacciones, se realicen de manera confiable. La navegación se estructura para que la interacción sea coherente y consistente, ofreciendo herramientas de búsqueda y filtrado que optimicen la localización y el acceso a la información dentro de la plataforma.
+
+UndeSounds se define como un sistema de software modular y orientado a la web, con un enfoque claro en la gestión de contenido musical, la interacción de los usuarios y la seguridad, sentando las bases para un desarrollo organizado, escalable y mantenible.
 
 ## 5. Identificacion de los interesados
-<!-- Detallar fases, entregables, criterios de entrada/salida, revisiones y garantías de calidad. -->
+Antes de comenzar con la captura de requisitos se deben establecer los diferentes grupos de stakeholders (grupos de interés) de nuestro proyecto. Para ello, hemos optado por utilizar una técnica de identificación sistemática de fuentes de requisitos, basada en captar interesados del proyecto siguiendo medidas de carácter general que suelen ser válidas para proyectos de este tipo.
+
+En primer lugar, hemos utilizado una Checklist de interesados habituales, la cual suele darnos primeras aproximaciones de los posibles stakeholders del sistema. La checklist genérica sería la siguiente:
+
+*** Checklist de interesados habituales:**
+**Relevantes**
+Usuarios directos del sistema (consumidores) 
+Directores de procesos/negocios
+Personal de TI (administradores e informáticos)
+Organizaciones gubernamentales o reguladoras
+Oponentes y competencia
+**No relevantes**
+Asociaciones colaboradoras
+
+Hemos distinguido entre interesados relevantes y no relevantes, pues hay grupos que no se aplican a este proyecto como las asociaciones colaboradoras, de las cuales no consta que exista ninguna en este caso. Además, dentro de los grupos relevantes se debe elegir cuáles de ellos presentan más importancia para el desarrollo del sistema final, ya que algunos grupos pueden aportar información más valiosa o relevante que otros. Por tanto, se ordenará en base al poder de decisión de cada interesado en los requisitos que incorporará el sistema final. En segundo lugar, se atenderá al grado de interés de cada grupo en el proyecto que se está desarrollando
+
+
+-	Lista de grupos de interés (piorizada)
+1º.	Directores de procesos/negocios: 
+Representan a los líderes comerciales del cliente, es decir, la empresa que contrata nuestros servicios como desarrolladores web.
+
+2º.	Organizaciones gubernamentales o reguladores: 
+Se deben tener en cuenta las directrices y normativas propuestas por el Estado Español que puedan influir en el proyecto.
+
+3º.	Usuarios directos del sistema: 
+Debemos tener muy en cuenta tanto a los artistas que puedan interactuar con las herramientas de la aplicación como a los oyentes que escuchen música en ella. Estos serán los que generen el feedback hacia otros usuarios y al personal de la organización, por lo que afectará directamente a la mejora del software. 
+
+4º.	Personal de TI:
+Representa al personal (de la organización cliente o externo) que se encargará de administrar y mantener el software. Conviene distinguirlo de nuestro equipo de arquitectos y desarrolladores. 
+
+5º.	Oponentes y competencia: 
+Se debe atender a características positivas que puedan incluir otras plataformas similares con éxito actual.
+
+Finalmente, se ha conseguido elaborar la lista de stakeholders del sistema a desarrollar. Teniendo en cuenta los requisitos que podamos obtener de estos y los que surjan en base a nuestra experiencia en proyectos anteriores, se procede a elaborar la lista de requisitos que deberá incluir el software final.
+
 
 ## 6. Definicion de los requisitos
 <!-- Requisitos funcionales, no funcionales, restricciones, supuestos. -->
@@ -61,111 +120,3 @@
 
 ## 14. Calculo del coste del proyecto
 <!-- Costes de personal, infra, licencias, pruebas, mantenimiento; fórmulas y ejemplo. -->
-
-## 1. Definición de la empresa de desarrollo software
-
-Somos una empresa de software que nace con el propósito de impulsar la transformación digital de las organizaciones a través de soluciones tecnológicas innovadoras y accesibles. Conformada por un equipo compacto de cinco profesionales, nuestra estructura nos permite ser ágiles, flexibles y altamente personalizados en cada proyecto, manteniendo una cercanía real con nuestros clientes.
-Nos especializamos en el desarrollo de aplicaciones web y móviles, sistemas de gestión empresarial y soluciones a medida que optimizan procesos internos, mejoran la experiencia del usuario y potencian la competitividad en distintos sectores. Cada proyecto lo abordamos con una metodología ágil, lo que nos permite adaptarnos a cambios de manera rápida y entregar resultados de valor de forma constante.
-La empresa se diferencia por su capacidad de combinar la innovación con la simplicidad, creando herramientas escalables que no solo resuelven problemas inmediatos, sino que también se proyectan hacia el crecimiento futuro de nuestros clientes. Nuestro compromiso está centrado en la calidad del producto y la transparencia en los procesos.
-Nuestra misión es desarrollar soluciones tecnológicas que hagan más eficiente y accesible la digitalización de empresas de cualquier tamaño. 
-Nuestra visión es convertirnos en un aliado estratégico para organizaciones que buscan innovar, consolidando nuestra presencia en el mercado local y expandiendo nuestros servicios a nivel internacional.
-
-## 2. Definición del Equipo de Trabajo
-
-En nuestra empresa adoptamos la **metodología ágil Scrum** para gestionar los proyectos de desarrollo de software, lo que nos permite mantener un enfoque **iterativo, adaptable y orientado a resultados**.
-
-El equipo de trabajo está conformado de la siguiente manera:
-
-- **Product Owner:** Responsable de definir la visión del producto y gestionar el backlog. Se asegura de que cada funcionalidad desarrollada aporte valor al cliente y al negocio.  
-- **Scrum Master:** Facilita la aplicación de la metodología, elimina impedimentos y asegura que el equipo trabaje de manera eficiente bajo los principios ágiles.  
-- **Development Team (Equipo de desarrollo):** Conformado por profesionales multidisciplinarios que se encargan de diseñar, desarrollar, probar e implementar las soluciones. En nuestro caso, el equipo está integrado por **3 personas** que colaboran estrechamente para cubrir todas las etapas técnicas del proyecto.  
-
-## 3. Identificación y Definición del Modelo del Proceso de Desarrollo a Seguir
-
-Para el desarrollo de nuestros proyectos de software, hemos seleccionado **Scrum**, un modelo ágil de gestión y desarrollo de proyectos, como base de nuestro proceso de trabajo.  
-Este modelo se adapta perfectamente a nuestro tamaño de equipo y a la necesidad de entregar soluciones **rápidas, flexibles y centradas en el cliente**.
-
-### Motivos de elección del modelo Scrum
-
-1. **Flexibilidad ante cambios:** Scrum permite incorporar modificaciones en los requerimientos de manera eficiente, lo que garantiza que el producto final cumpla con las expectativas del cliente y se adapte a nuevas necesidades del mercado.  
-2. **Entregas incrementales:** A través de iteraciones llamadas *sprints*, el equipo entrega incrementos funcionales del producto de manera continua, permitiendo recibir retroalimentación temprana y ajustar el desarrollo según sea necesario.  
-3. **Colaboración y comunicación:** La estructura de Scrum fomenta reuniones periódicas (*Daily Scrum*, *Sprint Planning*, *Sprint Review* y *Retrospective*) que aseguran una comunicación constante y efectiva dentro del equipo y con el cliente.  
-4. **Orientación al valor:** Cada funcionalidad desarrollada se prioriza según su valor para el negocio y el usuario final, garantizando que el producto entregue beneficios tangibles desde etapas tempranas del proyecto.  
-5. **Mejora continua:** Scrum facilita la identificación de áreas de mejora en el proceso de desarrollo, promoviendo un aprendizaje constante y la optimización de prácticas dentro del equipo.  
-
-## 4. Definición de la Idea o Producto a Desarrollar
-
-**BeatSphere** es una **plataforma web** para la gestión, exploración y distribución de música digital.  
-Su objetivo principal es proporcionar un **entorno seguro y estructurado** donde diferentes tipos de usuarios —**artistas**, **oyentes** y **visitantes**— puedan interactuar con contenido musical de manera intuitiva, estableciendo **roles y permisos claramente diferenciados** según las necesidades de cada perfil.
-
-La plataforma se concibe como un **sistema modular**, capaz de:
-- Gestionar información sobre **canciones, álbumes y artistas**.  
-- Mantener un **historial de cambios**.  
-- Soportar **mecanismos de interacción social** como valoraciones y comentarios.  
-
-La **arquitectura del software** estará orientada a facilitar la **escalabilidad** y el **mantenimiento**, permitiendo futuras ampliaciones en funcionalidades, navegación y personalización de la experiencia de usuario.
-
-**BeatSphere** también integra aspectos de **seguridad**, **privacidad** y **accesibilidad** desde su diseño inicial, asegurando que las operaciones sensibles —como la autenticación de usuarios o la gestión de transacciones— se realicen de manera confiable.  
-
-La **navegación** se estructura para ofrecer una interacción **coherente y consistente**, incorporando herramientas de **búsqueda** y **filtrado** que optimicen la localización y el acceso a la información dentro de la plataforma.
-
-En resumen, **BeatSphere** se define como un **sistema de software modular y orientado a la web**, con un enfoque claro en:
-- La **gestión de contenido musical**.  
-- La **interacción de los usuarios**.  
-- La **seguridad y accesibilidad**.  
-
-Este diseño sienta las bases para un desarrollo **organizado, escalable y mantenible**.
-
-## 5. Identificación de Interesados
-
-Antes de comenzar con la **captura de requisitos**, se deben establecer los diferentes grupos de **stakeholders** (grupos de interés) de nuestro proyecto.  
-Para ello, hemos optado por utilizar una **técnica de identificación sistemática de fuentes de requisitos**, basada en captar interesados del proyecto siguiendo medidas de carácter general que suelen ser válidas para proyectos de este tipo.
-
----
-
-### Checklist de interesados habituales
-
-En primer lugar, se ha utilizado una **Checklist de interesados habituales**, la cual proporciona una primera aproximación de los posibles stakeholders del sistema.  
-
-**Relevantes:**
-- Usuarios directos del sistema (consumidores)  
-- Directores de procesos/negocios  
-- Personal de TI (administradores e informáticos)  
-- Organizaciones gubernamentales o reguladoras  
-- Oponentes y competencia  
-
-**No relevantes:**
-- Asociaciones colaboradoras  
-
----
-
-### Clasificación de los interesados
-
-Se ha distinguido entre **interesados relevantes y no relevantes**, ya que algunos grupos —como las asociaciones colaboradoras— no aplican a este proyecto.  
-Dentro de los grupos relevantes, se priorizan aquellos con **mayor poder de decisión** e **impacto en el desarrollo del sistema final**.  
-En segundo lugar, se considera el **grado de interés** de cada grupo en el proyecto.
-
----
-
-### Lista de grupos de interés (priorizada)
-
-1. **Directores de procesos/negocios:**  
-   Representan a los líderes comerciales del cliente, es decir, la empresa que contrata nuestros servicios como desarrolladores web.  
-
-2. **Organizaciones gubernamentales o reguladores:**  
-   Se deben tener en cuenta las directrices y normativas propuestas por el Estado Español que puedan influir en el proyecto.  
-
-3. **Usuarios directos del sistema:**  
-   Incluye tanto a los artistas que interactúan con las herramientas de la aplicación como a los oyentes que consumen la música.  
-   Estos usuarios generan **feedback** hacia otros usuarios y hacia el personal de la organización, lo que impacta directamente en la mejora continua del software.  
-
-4. **Personal de TI:**  
-   Representa al personal (de la organización cliente o externo) encargado de **administrar y mantener el software**.  
-   Debe distinguirse del equipo interno de arquitectos y desarrolladores.  
-
-5. **Oponentes y competencia:**  
-   Se analizan las **características positivas** de otras plataformas similares y exitosas en el mercado para identificar oportunidades de mejora.  
-
----
-Finalmente, se ha elaborado la **lista de stakeholders del sistema a desarrollar**.  
-A partir de los requisitos obtenidos de estos grupos —junto con la experiencia en proyectos previos— se procederá a elaborar la **lista definitiva de requisitos** que deberá incluir el software final.
