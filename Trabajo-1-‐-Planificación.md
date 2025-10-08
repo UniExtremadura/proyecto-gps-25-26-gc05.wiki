@@ -29,3 +29,25 @@ Este modelo se adapta perfectamente a nuestro tamaño de equipo y a la necesidad
 4. **Orientación al valor:** Cada funcionalidad desarrollada se prioriza según su valor para el negocio y el usuario final, garantizando que el producto entregue beneficios tangibles desde etapas tempranas del proyecto.  
 5. **Mejora continua:** Scrum facilita la identificación de áreas de mejora en el proceso de desarrollo, promoviendo un aprendizaje constante y la optimización de prácticas dentro del equipo.  
 
+## 4. Definición de la Idea o Producto a Desarrollar
+
+**BeatSphere** es una **plataforma web** para la gestión, exploración y distribución de música digital.  
+Su objetivo principal es proporcionar un **entorno seguro y estructurado** donde diferentes tipos de usuarios —**artistas**, **oyentes** y **visitantes**— puedan interactuar con contenido musical de manera intuitiva, estableciendo **roles y permisos claramente diferenciados** según las necesidades de cada perfil.
+
+La plataforma se concibe como un **sistema modular**, capaz de:
+- Gestionar información sobre **canciones, álbumes y artistas**.  
+- Mantener un **historial de cambios**.  
+- Soportar **mecanismos de interacción social** como valoraciones y comentarios.  
+
+La **arquitectura del software** estará orientada a facilitar la **escalabilidad** y el **mantenimiento**, permitiendo futuras ampliaciones en funcionalidades, navegación y personalización de la experiencia de usuario.
+
+**BeatSphere** también integra aspectos de **seguridad**, **privacidad** y **accesibilidad** desde su diseño inicial, asegurando que las operaciones sensibles —como la autenticación de usuarios o la gestión de transacciones— se realicen de manera confiable.  
+
+La **navegación** se estructura para ofrecer una interacción **coherente y consistente**, incorporando herramientas de **búsqueda** y **filtrado** que optimicen la localización y el acceso a la información dentro de la plataforma.
+
+En resumen, **BeatSphere** se define como un **sistema de software modular y orientado a la web**, con un enfoque claro en:
+- La **gestión de contenido musical**.  
+- La **interacción de los usuarios**.  
+- La **seguridad y accesibilidad**.  
+
+Este diseño sienta las bases para un desarrollo **organizado, escalable y mantenible**.
