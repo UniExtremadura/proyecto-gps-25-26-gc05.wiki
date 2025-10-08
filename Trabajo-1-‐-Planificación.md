@@ -1,3 +1,67 @@
+# **TRABAJO 1 - PLANIFICACIÓN**
+
+***
+
+## Índice
+1. [Definición de la empresa de desarrollo software](#1-definicion-de-la-empresa-de-desarrollo-software)  
+2. [Definición del equipo de trabajo](#2-definicion-del-equipo-de-trabajo)  
+3. [Identificación y definición del modelo del proceso de desarrollo a seguir](#3-identificacion-y-definicion-del-modelo-del-proceso-de-desarrollo-a-seguir)  
+4. [Definición de la idea o producto a desarrollar](#4-definicion-de-la-idea-o-producto-a-desarrollar)  
+5. [Identificación de los interesados](#5-identificacion-de-los-interesados) 
+6. [Definición de los requisitos](#6-definicion-de-los-requisitos)  
+7. [Relaciones entre requisitos](#7-relaciones-entre-requisitos)  
+8. [Granularidad de los requisitos](#8-granularidad-de-los-requisitos)  
+9. [Cálculo del esfuerzo del equipo](#9-calculo-del-esfuerzo-del-equipo)  
+10. [Priorización de los requisitos](#10-priorizacion-de-los-requisitos)  
+11. [Estimación de los requisitos](#11-estimacion-de-los-requisitos)  
+12. [Estimación del proyecto](#12-estimacion-del-proyecto)  
+13. [Definición de la planificación](#13-definicion-de-la-planificacion4)  
+14. [Cálculo del coste del proyecto](#14-calculo-del-coste-del-proyecto)  
+
+***
+
+## 1. Definicion de la empresa de desarrollo software
+<!-- Aquí escribe la definición de la empresa, misión, visión, servicios, mercado objetivo, etc. -->
+
+## 2. Definicion del equipo de trabajo
+<!-- Composición del equipo, roles (PO, Scrum Master, Devs, QA...), competencias, responsabilidades. -->
+
+## 3. Identificacion y definicion del modelo del proceso de desarrollo a seguir
+<!-- Ej.: Waterfall, Scrum, Kanban, RUP, híbrido — justificar la elección. -->
+
+## 4. Definicion de la idea o producto a desarrollar
+<!-- Descripción del producto, objetivos, público objetivo, hipótesis de valor. -->
+
+## 5. Identificacion de los interesados
+<!-- Detallar fases, entregables, criterios de entrada/salida, revisiones y garantías de calidad. -->
+
+## 6. Definicion de los requisitos
+<!-- Requisitos funcionales, no funcionales, restricciones, supuestos. -->
+
+## 7. Relaciones entre requisitos
+<!-- Dependencias, precedencias, conflictos, requisitos derivados. -->
+
+## 8. Granularidad de los requisitos
+<!-- Nivel de detalle apropiado (épicas, historias, tareas), criterios de "listo". -->
+
+## 9. Calculo del esfuerzo del equipo
+<!-- Técnicas: Planning Poker, Puntos de historia, horas ideales; estimación por rol. -->
+
+## 10. Priorizacion de los requisitos
+<!-- Técnicas: MoSCoW, WSJF, prioridad por valor/urgencia/riesgo. -->
+
+## 11. Estimacion de los requisitos
+<!-- Cómo convertir requisitos en estimaciones (historias → puntos → horas). -->
+
+## 12. Estimacion del proyecto
+<!-- Sumarización de estimaciones, buffers, márgenes, riesgos. -->
+
+## 13. Definicion de la planificacion
+<!-- Roadmap, sprints/releases, hitos, dependencias externas. -->
+
+## 14. Calculo del coste del proyecto
+<!-- Costes de personal, infra, licencias, pruebas, mantenimiento; fórmulas y ejemplo. -->
+
 ## 1. Definición de la empresa de desarrollo software
 
 Somos una empresa de software que nace con el propósito de impulsar la transformación digital de las organizaciones a través de soluciones tecnológicas innovadoras y accesibles. Conformada por un equipo compacto de cinco profesionales, nuestra estructura nos permite ser ágiles, flexibles y altamente personalizados en cada proyecto, manteniendo una cercanía real con nuestros clientes.
