@@ -15,7 +15,7 @@
 10. [Priorización de los requisitos](#10-priorizacion-de-los-requisitos)  
 11. [Estimación de los requisitos](#11-estimacion-de-los-requisitos)  
 12. [Estimación del proyecto](#12-estimacion-del-proyecto)  
-13. [Definición de la planificación](#13-definicion-de-la-planificacion4)  
+13. [Definición de la planificación](#13-definicion-de-la-planificacion)  
 14. [Cálculo del coste del proyecto](#14-calculo-del-coste-del-proyecto)  
 
 ***
