@@ -51,3 +51,60 @@ En resumen, **BeatSphere** se define como un **sistema de software modular y ori
 - La **seguridad y accesibilidad**.  
 
 Este diseño sienta las bases para un desarrollo **organizado, escalable y mantenible**.
+
+## 5. Identificación de Interesados
+
+Antes de comenzar con la **captura de requisitos**, se deben establecer los diferentes grupos de **stakeholders** (grupos de interés) de nuestro proyecto.  
+Para ello, hemos optado por utilizar una **técnica de identificación sistemática de fuentes de requisitos**, basada en captar interesados del proyecto siguiendo medidas de carácter general que suelen ser válidas para proyectos de este tipo.
+
+---
+
+### Checklist de interesados habituales
+
+En primer lugar, se ha utilizado una **Checklist de interesados habituales**, la cual proporciona una primera aproximación de los posibles stakeholders del sistema.  
+
+**Relevantes:**
+- Usuarios directos del sistema (consumidores)  
+- Directores de procesos/negocios  
+- Personal de TI (administradores e informáticos)  
+- Organizaciones gubernamentales o reguladoras  
+- Oponentes y competencia  
+
+**No relevantes:**
+- Asociaciones colaboradoras  
+
+---
+
+### Clasificación de los interesados
+
+Se ha distinguido entre **interesados relevantes y no relevantes**, ya que algunos grupos —como las asociaciones colaboradoras— no aplican a este proyecto.  
+Dentro de los grupos relevantes, se priorizan aquellos con **mayor poder de decisión** e **impacto en el desarrollo del sistema final**.  
+En segundo lugar, se considera el **grado de interés** de cada grupo en el proyecto.
+
+---
+
+### Lista de grupos de interés (priorizada)
+
+1. **Directores de procesos/negocios:**  
+   Representan a los líderes comerciales del cliente, es decir, la empresa que contrata nuestros servicios como desarrolladores web.  
+
+2. **Organizaciones gubernamentales o reguladores:**  
+   Se deben tener en cuenta las directrices y normativas propuestas por el Estado Español que puedan influir en el proyecto.  
+
+3. **Usuarios directos del sistema:**  
+   Incluye tanto a los artistas que interactúan con las herramientas de la aplicación como a los oyentes que consumen la música.  
+   Estos usuarios generan **feedback** hacia otros usuarios y hacia el personal de la organización, lo que impacta directamente en la mejora continua del software.  
+
+4. **Personal de TI:**  
+   Representa al personal (de la organización cliente o externo) encargado de **administrar y mantener el software**.  
+   Debe distinguirse del equipo interno de arquitectos y desarrolladores.  
+
+5. **Oponentes y competencia:**  
+   Se analizan las **características positivas** de otras plataformas similares y exitosas en el mercado para identificar oportunidades de mejora.  
+
+---
+
+### Conclusión
+
+Finalmente, se ha elaborado la **lista de stakeholders del sistema a desarrollar**.  
+A partir de los requisitos obtenidos de estos grupos —junto con la experiencia en proyectos previos— se procederá a elaborar la **lista definitiva de requisitos** que deberá incluir el software final.
