@@ -16,3 +16,16 @@ El equipo de trabajo está conformado de la siguiente manera:
 - **Scrum Master:** Facilita la aplicación de la metodología, elimina impedimentos y asegura que el equipo trabaje de manera eficiente bajo los principios ágiles.  
 - **Development Team (Equipo de desarrollo):** Conformado por profesionales multidisciplinarios que se encargan de diseñar, desarrollar, probar e implementar las soluciones. En nuestro caso, el equipo está integrado por **3 personas** que colaboran estrechamente para cubrir todas las etapas técnicas del proyecto.  
 
+## 3. Identificación y Definición del Modelo del Proceso de Desarrollo a Seguir
+
+Para el desarrollo de nuestros proyectos de software, hemos seleccionado **Scrum**, un modelo ágil de gestión y desarrollo de proyectos, como base de nuestro proceso de trabajo.  
+Este modelo se adapta perfectamente a nuestro tamaño de equipo y a la necesidad de entregar soluciones **rápidas, flexibles y centradas en el cliente**.
+
+### Motivos de elección del modelo Scrum
+
+1. **Flexibilidad ante cambios:** Scrum permite incorporar modificaciones en los requerimientos de manera eficiente, lo que garantiza que el producto final cumpla con las expectativas del cliente y se adapte a nuevas necesidades del mercado.  
+2. **Entregas incrementales:** A través de iteraciones llamadas *sprints*, el equipo entrega incrementos funcionales del producto de manera continua, permitiendo recibir retroalimentación temprana y ajustar el desarrollo según sea necesario.  
+3. **Colaboración y comunicación:** La estructura de Scrum fomenta reuniones periódicas (*Daily Scrum*, *Sprint Planning*, *Sprint Review* y *Retrospective*) que aseguran una comunicación constante y efectiva dentro del equipo y con el cliente.  
+4. **Orientación al valor:** Cada funcionalidad desarrollada se prioriza según su valor para el negocio y el usuario final, garantizando que el producto entregue beneficios tangibles desde etapas tempranas del proyecto.  
+5. **Mejora continua:** Scrum facilita la identificación de áreas de mejora en el proceso de desarrollo, promoviendo un aprendizaje constante y la optimización de prácticas dentro del equipo.  
+
