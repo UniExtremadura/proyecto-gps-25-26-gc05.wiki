@@ -167,8 +167,5 @@ En segundo lugar, se considera el **grado de interés** de cada grupo en el proy
    Se analizan las **características positivas** de otras plataformas similares y exitosas en el mercado para identificar oportunidades de mejora.  
 
 ---
-
-### Conclusión
-
 Finalmente, se ha elaborado la **lista de stakeholders del sistema a desarrollar**.  
 A partir de los requisitos obtenidos de estos grupos —junto con la experiencia en proyectos previos— se procederá a elaborar la **lista definitiva de requisitos** que deberá incluir el software final.
