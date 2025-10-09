@@ -80,7 +80,7 @@ En primer lugar, hemos utilizado una Checklist de interesados habituales, la cua
 Hemos distinguido entre interesados relevantes y no relevantes, pues hay grupos que no se aplican a este proyecto como las asociaciones colaboradoras, de las cuales no consta que exista ninguna en este caso. Además, dentro de los grupos relevantes se debe elegir cuáles de ellos presentan más importancia para el desarrollo del sistema final, ya que algunos grupos pueden aportar información más valiosa o relevante que otros. Por tanto, se ordenará en base al poder de decisión de cada interesado en los requisitos que incorporará el sistema final. En segundo lugar, se atenderá al grado de interés de cada grupo en el proyecto que se está desarrollando
 
 
-*** Lista de grupos de interés (piorizada)**
+* ** Lista de grupos de interés (piorizada)**
 1. **Directores de procesos/negocios:**
 Representan a los líderes comerciales del cliente, es decir, la empresa que contrata nuestros servicios como desarrolladores web.
 
@@ -156,34 +156,34 @@ Extras (baja prioridad)
 División en tres niveles: Épica (más de una semana/sprint), Historia de usuario (menos de una semana/días) o Tarea (algunas horas). 
 
 Granularidad de los requisitos:
-* Registro y login con OAuth 2.0 → Épica (lleva integración externa, validación y seguridad).
-* Roles de usuario → Historia de usuario (configuración en backend y validación de permisos).
-* Log-out manual y automático → Tarea (flujo de sesión + timeout).
-* Recuperación de credenciales → Tarea (flujo con email básico).
-* CAPTCHA en registro/login → Tarea (se implementa rápido con librerías externas).
-* Formularios con validación básica → Tarea (validación en frontend, mensajes de error).
-* Gestión de métodos de pago (mock) → Épica (aunque sea simulado, implica diseño de seguridad, endpoints y modelo de datos).
-* CRUD de usuario → Épica (formulario + actualización en backend).
-* CRUD de artistas → Épica (endpoints + formularios).
-* CRUD de álbumes → Épica (similar a artistas, con portada y metadatos).
-* CRUD de canciones → Épica (subida de ficheros, almacenamiento, metadatos).
-* Listado de canciones/álbumes → Tarea (vista con consulta a DB).
-* Historial de cambios (solo registro) → Tarea (añadir tabla/versionado básico).
-* Marketplace → Historia de usuario (listado filtrado por género, artista, popularidad).
-* Búsqueda básica (palabras clave) → Historia de usuario
-* Breadcrumbs → Tarea (UI simple).
-* Tendencias → Historia de usuario (consulta top reproducidos/artistas emergentes).
-* Recomendaciones → Historia de usuario (consulta de artistas/géneros mas escuchados por usuario)
-* Reproducción de audio (MP3) → Tarea (player frontend + almacenamiento estable).
-* Valoraciones → Tarea (1-5 estrellas)
-* Comentarios en canciones/álbumes → Tarea (tabla comentarios + frontend).
-* Registro de reproducciones → Tarea (evento + guardado en DB).
-* Registro de likes → Tarea (entidad likes + frontend).
-* API Gateway → Épica (orquestar tráfico entre servicios).
-* Base de datos PostgreSQL → Historia de usuario (modelado usuarios y contenidos).
-* Base de datos MongoDB → Historia de usuario (recomendaciones).
-* Newsletter → Historia de usuario (guardar emails + endpoint).
-* Accesibilidad avanzada (contraste, subtítulos, idioma) → Épica (UI ajustes).
+* **Registro y login con OAuth 2.0** → Épica (lleva integración externa, validación y seguridad).
+* **Roles de usuario** → Historia de usuario (configuración en backend y validación de permisos).
+* **Log-out manual y automático** → Tarea (flujo de sesión + timeout).
+* **Recuperación de credenciales** → Tarea (flujo con email básico).
+* **CAPTCHA en registro/login** → Tarea (se implementa rápido con librerías externas).
+* **Formularios con validación básica** → Tarea (validación en frontend, mensajes de error).
+* **Gestión de métodos de pago (mock)** → Épica (aunque sea simulado, implica diseño de seguridad, endpoints y modelo de datos).
+* **CRUD de usuario** → Épica (formulario + actualización en backend).
+* **CRUD de artistas** → Épica (endpoints + formularios).
+* **CRUD de álbumes** → Épica (similar a artistas, con portada y metadatos).
+* **CRUD de canciones** → Épica (subida de ficheros, almacenamiento, metadatos).
+* **Listado de canciones/álbumes** → Tarea (vista con consulta a DB).
+* **Historial de cambios (solo registro)** → Tarea (añadir tabla/versionado básico).
+* **Marketplace** → Historia de usuario (listado filtrado por género, artista, popularidad).
+* **Búsqueda básica (palabras clave)** → Historia de usuario
+* **Breadcrumbs** → Tarea (UI simple).
+* **Tendencias** → Historia de usuario (consulta top reproducidos/artistas emergentes).
+* **Recomendaciones** → Historia de usuario (consulta de artistas/géneros mas escuchados por usuario)
+* **Reproducción de audio (MP3)** → Tarea (player frontend + almacenamiento estable).
+* **Valoraciones** → Tarea (1-5 estrellas)
+* **Comentarios en canciones/álbumes** → Tarea (tabla comentarios + frontend).
+* **Registro de reproducciones** → Tarea (evento + guardado en DB).
+* **Registro de likes** → Tarea (entidad likes + frontend).
+* **API Gateway** → Épica (orquestar tráfico entre servicios).
+* **Base de datos PostgreSQL** → Historia de usuario (modelado usuarios y contenidos).
+* **Base de datos MongoDB** → Historia de usuario (recomendaciones).
+* **Newsletter** → Historia de usuario (guardar emails + endpoint).
+* **Accesibilidad avanzada (contraste, subtítulos, idioma)** → Épica (UI ajustes).
 
 ## 9. Calculo del esfuerzo del equipo
 <!-- Técnicas: Planning Poker, Puntos de historia, horas ideales; estimación por rol. -->
