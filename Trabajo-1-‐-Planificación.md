@@ -16,6 +16,7 @@
 13. [Definición de la planificación](#13-definicion-de-la-planificacion)  
 14. [Cálculo del coste del proyecto](#14-calculo-del-coste-del-proyecto)  
 
+
 ## 1. Definicion de la empresa de desarrollo software
 Somos una empresa de software que nace con el propósito de impulsar la transformación digital de las organizaciones a través de soluciones tecnológicas innovadoras y accesibles. Conformada por un equipo compacto de cinco profesionales, nuestra estructura nos permite ser ágiles, flexibles y altamente personalizados en cada proyecto, manteniendo una cercanía real con nuestros clientes.
 
@@ -27,6 +28,7 @@ Nuestra misión es desarrollar soluciones tecnológicas que hagan más eficiente
 
 Nuestra visión es convertirnos en un aliado estratégico para organizaciones que buscan innovar, consolidando nuestra presencia en el mercado local y expandiendo nuestros servicios a nivel internacional.
 
+
 ## 2. Definicion del equipo de trabajo
 En nuestra empresa adoptamos la metodología ágil Scrum para gestionar los proyectos de desarrollo de software, lo que nos permite mantener un enfoque iterativo, adaptable y orientado a resultados.
 
@@ -35,6 +37,7 @@ El equipo de trabajo está conformado de la siguiente manera:
 - **Javier Marcos (Product Owner):** Responsable de definir la visión del producto y gestionar el backlog. Se asegura de que cada funcionalidad desarrollada aporte valor al cliente y al negocio.  
 - **Hugo Ramos (Scrum Master):** Facilita la aplicación de la metodología, elimina impedimentos y asegura que el equipo trabaje de manera eficiente bajo los principios ágiles.  
 - **Ismael Miguel, José David Alonso e Ismael Rodríguez (Development Team):** Conformado por profesionales multidisciplinarios que se encargan de diseñar, desarrollar, probar e implementar las soluciones. En nuestro caso, el equipo está integrado por 3 personas que colaboran estrechamente para cubrir todas las etapas técnicas del proyecto.  
+
 
 ## 3. Identificacion y definicion del modelo del proceso de desarrollo a seguir
 Para el desarrollo de nuestros proyectos de software, hemos seleccionado Scrum, un modelo ágil de gestión y desarrollo de proyectos, como base de nuestro proceso de trabajo.  
@@ -48,6 +51,7 @@ Este modelo se adapta perfectamente a nuestro tamaño de equipo y a la necesidad
 4. **Orientación al valor:** Cada funcionalidad desarrollada se prioriza según su valor para el negocio y el usuario final, garantizando que el producto entregue beneficios tangibles desde etapas tempranas del proyecto.  
 5. **Mejora continua:** Scrum facilita la identificación de áreas de mejora en el proceso de desarrollo, promoviendo un aprendizaje constante y la optimización de prácticas dentro del equipo.  
 
+
 ## 4. Definicion de la idea o producto a desarrollar
 UnderSounds es una plataforma web para la gestión, exploración y distribución de música digital. Su objetivo principal es proporcionar un entorno seguro y estructurado donde diferentes tipos de usuarios (artistas, oyentes y visitantes) puedan interactuar con contenido musical de manera intuitiva, estableciendo roles y permisos claramente diferenciados según las necesidades de cada perfil.
 
@@ -56,6 +60,7 @@ La plataforma se concibe como un sistema modular, capaz de gestionar informació
 UnderSounds también integra aspectos de seguridad, privacidad y accesibilidad desde su diseño inicial, asegurando que las operaciones sensibles, como la autenticación de usuarios o la gestión de transacciones, se realicen de manera confiable. La navegación se estructura para que la interacción sea coherente y consistente, ofreciendo herramientas de búsqueda y filtrado que optimicen la localización y el acceso a la información dentro de la plataforma.
 
 UndeSounds se define como un sistema de software modular y orientado a la web, con un enfoque claro en la gestión de contenido musical, la interacción de los usuarios y la seguridad, sentando las bases para un desarrollo organizado, escalable y mantenible.
+
 
 ## 5. Identificacion de los interesados
 Antes de comenzar con la captura de requisitos se deben establecer los diferentes grupos de stakeholders (grupos de interés) de nuestro proyecto. Para ello, hemos optado por utilizar una técnica de identificación sistemática de fuentes de requisitos, basada en captar interesados del proyecto siguiendo medidas de carácter general que suelen ser válidas para proyectos de este tipo.
@@ -148,7 +153,37 @@ Extras (baja prioridad)
 <!-- Dependencias, precedencias, conflictos, requisitos derivados. -->
 
 ## 8. Granularidad de los requisitos
-<!-- Nivel de detalle apropiado (épicas, historias, tareas), criterios de "listo". -->
+División en tres niveles: Épica (más de una semana/sprint), Historia de usuario (menos de una semana/días) o Tarea (algunas horas). 
+
+Granularidad de los requisitos:
+* Registro y login con OAuth 2.0 → Épica (lleva integración externa, validación y seguridad).
+* Roles de usuario → Historia de usuario (configuración en backend y validación de permisos).
+* Log-out manual y automático → Tarea (flujo de sesión + timeout).
+* Recuperación de credenciales → Tarea (flujo con email básico).
+* CAPTCHA en registro/login → Tarea (se implementa rápido con librerías externas).
+* Formularios con validación básica → Tarea (validación en frontend, mensajes de error).
+* Gestión de métodos de pago (mock) → Épica (aunque sea simulado, implica diseño de seguridad, endpoints y modelo de datos).
+* CRUD de usuario → Épica (formulario + actualización en backend).
+* CRUD de artistas → Épica (endpoints + formularios).
+* CRUD de álbumes → Épica (similar a artistas, con portada y metadatos).
+* CRUD de canciones → Épica (subida de ficheros, almacenamiento, metadatos).
+* Listado de canciones/álbumes → Tarea (vista con consulta a DB).
+* Historial de cambios (solo registro) → Tarea (añadir tabla/versionado básico).
+* Marketplace → Historia de usuario (listado filtrado por género, artista, popularidad).
+* Búsqueda básica (palabras clave) → Historia de usuario
+* Breadcrumbs → Tarea (UI simple).
+* Tendencias → Historia de usuario (consulta top reproducidos/artistas emergentes).
+* Recomendaciones → Historia de usuario (consulta de artistas/géneros mas escuchados por usuario)
+* Reproducción de audio (MP3) → Tarea (player frontend + almacenamiento estable).
+* Valoraciones → Tarea (1-5 estrellas)
+* Comentarios en canciones/álbumes → Tarea (tabla comentarios + frontend).
+* Registro de reproducciones → Tarea (evento + guardado en DB).
+* Registro de likes → Tarea (entidad likes + frontend).
+* API Gateway → Épica (orquestar tráfico entre servicios).
+* Base de datos PostgreSQL → Historia de usuario (modelado usuarios y contenidos).
+* Base de datos MongoDB → Historia de usuario (recomendaciones).
+* Newsletter → Historia de usuario (guardar emails + endpoint).
+* Accesibilidad avanzada (contraste, subtítulos, idioma) → Épica (UI ajustes).
 
 ## 9. Calculo del esfuerzo del equipo
 <!-- Técnicas: Planning Poker, Puntos de historia, horas ideales; estimación por rol. -->
