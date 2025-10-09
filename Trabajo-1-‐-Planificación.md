@@ -258,6 +258,12 @@ Cada sprint incluye fases de planificación, desarrollo, pruebas y revisión.
 **Horas estimadas:** 62,5h
 
 **Resumen de planificación**
+| **Sprint** | **Duración** | **Objetivo principal**          | **Horas estimadas** |
+|----------|----------------|---------------------------------|---------------------|
+| Sprint 1 | 1 semana       | Infraestructura y autenticación | 62,5h               |
+| Sprint 2 | 1 semana       | Contenidos y perfiles           | 62,5h               |
+| Sprint 3 | 1 semana       | Reproducción y extras           | 62,5h               |
+
 
 
 ## 14. Calculo del coste del proyecto
