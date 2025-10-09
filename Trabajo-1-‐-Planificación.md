@@ -257,6 +257,8 @@ Cada sprint incluye fases de planificación, desarrollo, pruebas y revisión.
 * Newsletter (8h).
 **Horas estimadas:** 62,5h
 
+**Resumen de planificación**
+
 
 ## 14. Calculo del coste del proyecto
 <!-- Costes de personal, infra, licencias, pruebas, mantenimiento; fórmulas y ejemplo. -->
