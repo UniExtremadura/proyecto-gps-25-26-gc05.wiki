@@ -95,7 +95,54 @@ Finalmente, se ha conseguido elaborar la lista de stakeholders del sistema a des
 
 
 ## 6. Definicion de los requisitos
-<!-- Requisitos funcionales, no funcionales, restricciones, supuestos. -->
+Sistema de Usuarios y Autenticación
+* Registro y login con OAuth 2.0: Permite a los usuarios autenticarse con Google/Facebook.
+* Roles de usuario: Define permisos distintos (invitado, usuario registrado, músico).
+* Log-out manual y automático: Garantiza la seguridad y libera sesiones inactivas.
+* Recuperación de credenciales: Permite a los usuarios recuperar su cuenta de forma segura.
+* CAPTCHA en registro/login: Previene bots.
+* Formularios con validación básica: Muestra mensajes de error claros para guiar al usuario.
+
+Gestión de Perfiles
+* Edición de perfil de usuario: Cambio de nombre, foto y biografía.
+* Perfil de artista: Extiende perfil de usuario con datos adicionales para músicos.
+* Gestión de métodos de pago: Guardado de token seguro (sin integrar pasarela real).
+
+Gestión de Contenido Musical
+* CRUD de artistas: Crear y administrar datos básicos de un artista.
+* CRUD de álbumes: Crear y modificar álbumes con portada y metadatos.
+* CRUD de canciones: Subida de archivo (MP3 mínimo), título, duración, género.
+* Listado de canciones/álbumes: Vista con información y portadas.
+* Comentarios y valoraciones: Feedback de los usuarios sobre la música.
+* Historial de cambios (solo registro): Guardar modificaciones hechas en álbumes/canciones.
+Catálogo y Exploración
+* Marketplace: Explorar música por género, artista, popularidad.
+* Búsqueda básica: Por palabras clave (nombre canción, artista o álbum).
+* Breadcrumbs: Mostrar al usuario dónde está en la navegación.
+* Tendencias: Lista de artistas emergentes.
+
+Reproducción y Feedback
+* Reproducción de audio (MP3): Escuchar música directamente en la web.
+* Comentarios: Añadir texto sobre canciones/álbumes.
+* Registro de reproducciones: Guardar actividad del usuario para estadísticas.
+* Registro de likes: Guardar preferencias de usuarios.
+* Recomendaciones básicas: artistas y géneros más escuchados por un usuaio.
+
+Privacidad y Seguridad
+* Autenticación segura con JWT: Tokens en backend.
+* Compras seguras (mock): Flujo de pago simulado.
+
+Infraestructura y Microservicios
+* API Gateway: Punto de acceso único al sistema.
+* Base de datos PostgreSQL: Usuarios y contenidos.
+* MongoDB: Para recomendaciones.
+
+Extras (baja prioridad)
+* Newsletter.
+* Accesibilidad avanzada (contraste, subtítulos, idioma).
+* Filtros avanzados (BPM, estado de ánimo).
+* Navegación secundaria/utility.
+
 
 ## 7. Relaciones entre requisitos
 <!-- Dependencias, precedencias, conflictos, requisitos derivados. -->
