@@ -185,20 +185,40 @@ Granularidad de los requisitos:
 * **Newsletter** → Historia de usuario (guardar emails + endpoint).
 * **Accesibilidad avanzada (contraste, subtítulos, idioma)** → Épica (UI ajustes).
 
+
 ## 9. Calculo del esfuerzo del equipo
 <!-- Técnicas: Planning Poker, Puntos de historia, horas ideales; estimación por rol. -->
+
 
 ## 10. Priorizacion de los requisitos
 <!-- Técnicas: MoSCoW, WSJF, prioridad por valor/urgencia/riesgo. -->
 
+
 ## 11. Estimacion de los requisitos
 <!-- Cómo convertir requisitos en estimaciones (historias → puntos → horas). -->
 
+
 ## 12. Estimacion del proyecto
-<!-- Sumarización de estimaciones, buffers, márgenes, riesgos. -->
+
+La estimación total del proyecto se basa en la suma de las horas necesarias para implementar todos los requisitos definidos:
+
+**Total de horas estimadas:**
+188 horas
+
+**Recursos humanos disponibles:**
+
+* Equipo de 5 miembros.
+* Jornada efectiva de 2,5 horas diarias.
+* 5 días por semana = 62,5 horas/semana (en conjunto).
+
+188 h totales÷62,5 h/semana ≈ 3 semanas 
+
+Teniendo en cuenta el tamaño del proyecto y la estructura del equipo, se ha decidido organizar el trabajo en 3 sprints, cada uno de 1 semanas de duración (5 días laborales), lo que equivale a aproximadamente 3 semanas de desarrollo total.
+
 
 ## 13. Definicion de la planificacion
 <!-- Roadmap, sprints/releases, hitos, dependencias externas. -->
+
 
 ## 14. Calculo del coste del proyecto
 <!-- Costes de personal, infra, licencias, pruebas, mantenimiento; fórmulas y ejemplo. -->
