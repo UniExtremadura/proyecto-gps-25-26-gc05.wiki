@@ -67,33 +67,33 @@ Antes de comenzar con la captura de requisitos se deben establecer los diferente
 
 En primer lugar, hemos utilizado una Checklist de interesados habituales, la cual suele darnos primeras aproximaciones de los posibles stakeholders del sistema. La checklist genérica sería la siguiente:
 
-*** Checklist de interesados habituales:**
-**Relevantes**
-Usuarios directos del sistema (consumidores) 
-Directores de procesos/negocios
-Personal de TI (administradores e informáticos)
-Organizaciones gubernamentales o reguladoras
-Oponentes y competencia
-**No relevantes**
-Asociaciones colaboradoras
+* **Checklist de interesados habituales**
+  * Relevantes
+    * Usuarios directos del sistema (consumidores) 
+    * Directores de procesos/negocios
+    * Personal de TI (administradores e informáticos)
+    * Organizaciones gubernamentales o reguladoras
+    * Oponentes y competencia
+  * No relevantes
+    * Asociaciones colaboradoras
 
 Hemos distinguido entre interesados relevantes y no relevantes, pues hay grupos que no se aplican a este proyecto como las asociaciones colaboradoras, de las cuales no consta que exista ninguna en este caso. Además, dentro de los grupos relevantes se debe elegir cuáles de ellos presentan más importancia para el desarrollo del sistema final, ya que algunos grupos pueden aportar información más valiosa o relevante que otros. Por tanto, se ordenará en base al poder de decisión de cada interesado en los requisitos que incorporará el sistema final. En segundo lugar, se atenderá al grado de interés de cada grupo en el proyecto que se está desarrollando
 
 
--	Lista de grupos de interés (piorizada)
-1º.	Directores de procesos/negocios: 
+*** Lista de grupos de interés (piorizada)**
+1. **Directores de procesos/negocios:**
 Representan a los líderes comerciales del cliente, es decir, la empresa que contrata nuestros servicios como desarrolladores web.
 
-2º.	Organizaciones gubernamentales o reguladores: 
+2. **Organizaciones gubernamentales o reguladores:**
 Se deben tener en cuenta las directrices y normativas propuestas por el Estado Español que puedan influir en el proyecto.
 
-3º.	Usuarios directos del sistema: 
+3. **Usuarios directos del sistema:** 
 Debemos tener muy en cuenta tanto a los artistas que puedan interactuar con las herramientas de la aplicación como a los oyentes que escuchen música en ella. Estos serán los que generen el feedback hacia otros usuarios y al personal de la organización, por lo que afectará directamente a la mejora del software. 
 
-4º.	Personal de TI:
+4. **Personal de TI:**
 Representa al personal (de la organización cliente o externo) que se encargará de administrar y mantener el software. Conviene distinguirlo de nuestro equipo de arquitectos y desarrolladores. 
 
-5º.	Oponentes y competencia: 
+5. **Oponentes y competencia:** 
 Se debe atender a características positivas que puedan incluir otras plataformas similares con éxito actual.
 
 Finalmente, se ha conseguido elaborar la lista de stakeholders del sistema a desarrollar. Teniendo en cuenta los requisitos que podamos obtener de estos y los que surjan en base a nuestra experiencia en proyectos anteriores, se procede a elaborar la lista de requisitos que deberá incluir el software final.
