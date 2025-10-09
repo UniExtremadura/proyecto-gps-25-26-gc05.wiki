@@ -217,7 +217,45 @@ Teniendo en cuenta el tamaño del proyecto y la estructura del equipo, se ha dec
 
 
 ## 13. Definicion de la planificacion
-<!-- Roadmap, sprints/releases, hitos, dependencias externas. -->
+
+El proyecto BeatSphere se desarrollará siguiendo Scrum en 3 sprints, con una duración de 1 semanas cada uno.
+Cada sprint incluye fases de planificación, desarrollo, pruebas y revisión.
+
+**Sprint 1 – Infraestructura y autenticación (Semanas 1)**
+
+**Objetivo principal:** Establecer la base técnica del sistema y el acceso seguro de usuarios.
+**Tareas principales:**
+* Configuración de la base de datos PostgreSQL (8h).
+* API Gateway (10h).
+* CRUD Usuarios (16h).
+* Registro y login con OAuth 2.0 (10h).
+* Roles de usuario (6h).
+* Validaciones y CAPTCHA (6h).
+* Recuperación de credenciales y logout (6,5h).
+**Horas estimadas:** 62,5h
+
+**Sprint 2 – Gestión de contenidos y perfiles (Semanas 2)**
+**Objetivo principal:** Implementar la estructura central de la aplicación y el manejo de la información musical.
+**Tareas principales:**
+* CRUD de artista (8h).
+* CRUD de Contenido (álbumes y canciones) (18h).
+* Listado de canciones y álbumes (8h).
+* Comentarios y valoraciones (9h).
+* Marketplace (12h).
+* Historial de cambios (7,5h).
+**Horas estimadas:** 62,5h
+
+**Sprint 3 – Reproducción, recomendaciones y extras (Semanas 3)**
+**Objetivo principal:** Integrar las funcionalidades de reproducción, recomendaciones y características adicionales.
+**Tareas principales:**
+* Reproducción MP3 (5h).
+* Configuración de MongoDB (7,5h).
+* Registro de reproducciones y likes (9h).
+* Sección tendencias (8h).
+* Recomendaciones (15h).
+* Accesibilidad avanzada y navegación secundaria (10h).
+* Newsletter (8h).
+**Horas estimadas:** 62,5h
 
 
 ## 14. Calculo del coste del proyecto
