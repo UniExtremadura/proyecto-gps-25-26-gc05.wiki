@@ -319,4 +319,47 @@ El proyecto **BeatSphere** se desarrollará siguiendo **Scrum** en **3 sprints**
 | **Total** | 3 semanas      | -                                               | 187,5h              |
 
 ## 13. Calculo del coste del proyecto
-<!-- Costes de personal, infra, licencias, pruebas, mantenimiento; fórmulas y ejemplo. -->
+La estimación total del proyecto se basa en la suma de las horas necesarias para implementar todos los requisitos definidos. Además, se han tenido en cuenta los roles y responsabilidades del equipo para calcular un coste medio ponderado.
+
+**Supuestos de coste por hora**
+| **Rol / Miembro**                                                                 | **Nº Personas** | **Coste por hora (€)** | **Función principal**                                           |
+|-------------------------------------------------------------------------------|--------------|--------------------|-------------------------------------------------------------|
+| Javier Marcos (Product Owner)                                             | 1            | 30                 | Define la visión del producto y gestiona el backlog.        |
+| Hugo Ramos (Scrum Master)                                                 | 1            | 26                 | Facilita la metodología Scrum y elimina impedimentos.       |
+| Ismael Miguel, José David Alonso e Ismael Rodríguez (Development Team)    | 3            | 25                 | Desarrollo, integración y pruebas del producto.             |
+
+Coste medio ponderado del equipo: 26 €/h (promedio redondeado).
+
+**Cálculo general del coste total**
+
+187,5 h × 26 €/h = 4 875 €
+
+**Coste por Sprint**
+| **Sprint**                                                              | **Duración** | **Horas estimadas** | **Coste estimado (€)** |
+|-------------------------------------------------------------------------|-------------|------------------|--------------------|
+| Sprint 1 – Autenticación, cuentas y funcionalidades núcleo              | 1 semana    | 62,5 h           | 1 625 €            |
+| Sprint 2 – Gestión de contenido y descubrimiento                        | 1 semana    | 62,5 h           | 1 625 €            |
+| Sprint 3 – Infraestructura, métricas y *engagement*                     | 1 semana    | 62,5 h           | 1 625 €            |
+| **Total del proyecto**                                                  | 3 semanas   | 187,5 h          | 4 875 €            |
+
+**Costes adicionales (no técnicos)**
+| **Concepto**                                               | **Estimación (€)** | **Comentario**                       |
+|------------------------------------------------------------|----------------|------------------------------------------|
+| Herramientas y licencias (GitHub, hosting, API externas)   | 150            | Servicios externos y entornos de prueba  |
+| Gestión de proyecto y reuniones de revisión                | 200            | Product Owner y Scrum Master             |
+| Pruebas finales y documentación                            | 125            | QA y entregables finales                 |
+| **Subtotal extras**                                        | 475            | —                                        |
+
+**Coste total estimado del proyecto**
+
+4 875 € + 475 € = 5 350 €
+
+**Resumen general**
+| **Concepto**                 | **Valor**                     |
+|------------------------------|-------------------------------|
+| Total de horas estimadas | 187,5 h                       |
+| Duración total           | 3 semanas (3 sprints)         |
+| Coste medio por hora     | 26 €/h                        |
+| Coste total de desarrollo | 4 875 €                       |
+| Costes adicionales       | 475 €                         |
+| Coste total del proyecto | ≈ 5 350 €                     |
