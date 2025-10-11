@@ -96,10 +96,9 @@ Finalmente, se ha conseguido elaborar la lista de stakeholders del sistema a des
 * **Recuperación de credenciales:** Permite a los usuarios recuperar su cuenta de forma segura.
 * **CAPTCHA en registro/login:** Previene bots.
 * **Formularios con validación básica:** Muestra mensajes de error claros para guiar al usuario.
+* **CRUD de usuarios:** Crear y administrar datos básicos de un usuario.
 
 **Gestión de Perfiles**
-* **Edición de perfil de usuario:** Cambio de nombre, foto y biografía.
-* **Perfil de artista:** Extiende perfil de usuario con datos adicionales para músicos.
 * **Gestión de métodos de pago:** Guardado de token seguro (sin integrar pasarela real).
 
 **Gestión de Contenido Musical**
@@ -107,35 +106,30 @@ Finalmente, se ha conseguido elaborar la lista de stakeholders del sistema a des
 * **CRUD de álbumes:** Crear y modificar álbumes con portada y metadatos.
 * **CRUD de canciones:** Subida de archivo (MP3 mínimo), título, duración, género.
 * **Listado de canciones/álbumes:** Vista con información y portadas.
-* **Comentarios y valoraciones:** Feedback de los usuarios sobre la música.
 * **Historial de cambios (solo registro):** Guardar modificaciones hechas en álbumes/canciones.
-Catálogo y Exploración
-* Marketplace: Explorar música por género, artista, popularidad.
-* Búsqueda básica: Por palabras clave (nombre canción, artista o álbum).
-* Breadcrumbs: Mostrar al usuario dónde está en la navegación.
-* Tendencias: Lista de artistas emergentes.
 
-Reproducción y Feedback
-* Reproducción de audio (MP3): Escuchar música directamente en la web.
-* Comentarios: Añadir texto sobre canciones/álbumes.
-* Registro de reproducciones: Guardar actividad del usuario para estadísticas.
-* Registro de likes: Guardar preferencias de usuarios.
-* Recomendaciones básicas: artistas y géneros más escuchados por un usuaio.
+**Catálogo y Exploración**
+* **Marketplace:** Explorar música por género, artista, popularidad.
+* **Búsqueda básica:** Por palabras clave (nombre canción, artista o álbum).
+* **Breadcrumbs:** Mostrar al usuario dónde está en la navegación.
+* **Tendencias:** Lista de artistas emergentes.
 
-Privacidad y Seguridad
-* Autenticación segura con JWT: Tokens en backend.
-* Compras seguras (mock): Flujo de pago simulado.
+**Reproducción y Feedback**
+* **Recomendaciones:** Artistas y géneros más escuchados por un usuario.
+* **Reproducción de audio (MP3):** Escuchar música directamente en la web.
+* **Valoraciones:** Valorar canciones/álbumes.
+* **Comentarios en canciones/álbumes:** Añadir texto sobre canciones/álbumes.
+* **Registro de reproducciones:** Guardar actividad del usuario para estadísticas.
+* **Registro de likes:** Guardar preferencias de usuarios.
 
-Infraestructura y Microservicios
-* API Gateway: Punto de acceso único al sistema.
-* Base de datos PostgreSQL: Usuarios y contenidos.
-* MongoDB: Para recomendaciones.
+**Infraestructura y Microservicios**
+* **API Gateway:** Punto de acceso único al sistema.
+* **Base de datos PostgreSQL:** Usuarios y contenidos.
+* **Base de datos MongoDB:** Para recomendaciones.
 
-Extras (baja prioridad)
-* Newsletter.
-* Accesibilidad avanzada (contraste, subtítulos, idioma).
-* Filtros avanzados (BPM, estado de ánimo).
-* Navegación secundaria/utility.
+**Extras (baja prioridad)**
+* **Newsletter.**
+* **Accesibilidad avanzada (contraste, subtítulos, idioma).**
 
 ## 7. Granularidad de los requisitos
 División en tres niveles: Épica (más de una semana/sprint), Historia de usuario (menos de una semana/días) o Tarea (algunas horas). 
@@ -148,7 +142,7 @@ Granularidad de los requisitos:
 * **CAPTCHA en registro/login** → Tarea (se implementa rápido con librerías externas).
 * **Formularios con validación básica** → Tarea (validación en frontend, mensajes de error).
 * **Gestión de métodos de pago (mock)** → Épica (aunque sea simulado, implica diseño de seguridad, endpoints y modelo de datos).
-* **CRUD de usuario** → Épica (formulario + actualización en backend).
+* **CRUD de usuarios** → Épica (formulario + actualización en backend).
 * **CRUD de artistas** → Épica (endpoints + formularios).
 * **CRUD de álbumes** → Épica (similar a artistas, con portada y metadatos).
 * **CRUD de canciones** → Épica (subida de ficheros, almacenamiento, metadatos).
@@ -170,36 +164,97 @@ Granularidad de los requisitos:
 * **Newsletter** → Historia de usuario (guardar emails + endpoint).
 * **Accesibilidad avanzada (contraste, subtítulos, idioma)** → Épica (UI ajustes).
 
-
 ## 8. Calculo del esfuerzo del equipo
-<!-- Técnicas: Planning Poker, Puntos de historia, horas ideales; estimación por rol. -->
+| **Longitud del Sprint** | **Días laborables** |
+|--------------------------|---------------------|
+| 1 semana | 5 días |
 
+| **Miembro del equipo** | **Días disponibles durante el Sprint** | **Horas disponibles por día** | **Total de horas disponibles** |
+|-------------------------|----------------------------------------|-------------------------------|--------------------------------|
+| José David Alonso Rodríguez | 5 | 2,5 | 12,5 |
+| Javier Marcos Tobar | 5 | 2,5 | 12,5 |
+| Ismael Miguel Martín | 5 | 2,5 | 12,5 |
+| Hugo Ramos López | 5 | 2,5 | 12,5 |
+| Ismael Rodríguez Rico | 5 | 2,5 | 12,5 |
 
 ## 9. Priorizacion de los requisitos
-<!-- Técnicas: MoSCoW, WSJF, prioridad por valor/urgencia/riesgo. -->
-
+| Requisito | Prioridad (1-10) |
+|---|:---:|
+| Registro y login con OAuth 2.0 | 9 |
+| Roles de usuario | 8 |
+| Log-out manual y automático | 6 |
+| Recuperación de credenciales | 7 |
+| CAPTCHA en registro/login | 4 |
+| Formularios con validación básica | 8 |
+| Gestión de métodos de pago | 6 |
+| CRUD de usuarios | 9 |
+| CRUD de artistas | 9 |
+| CRUD de álbumes | 9 |
+| CRUD de canciones | 10 |
+| Listado de canciones/álbumes | 8 |
+| Historial de cambios | 5 |
+| Marketplace | 7 |
+| Búsqueda básica | 8 |
+| Breadcrumbs | 3 |
+| Tendencias | 6 |
+| Recomendaciones | 7 |
+| Reproducción de audio (MP3) | 4 |
+| Valoraciones | 5 |
+| Comentarios en canciones/álbumes | 5 |
+| Registro de reproducciones | 8 |
+| Registro de likes | 6 |
+| API Gateway | 7 |
+| Base de datos PostgreSQL | 9 |
+| Base de datos MongoDB | 5 |
+| Newsletter | 3 |
+| Accesibilidad avanzada (contraste, subtítulos, idioma) | 6 |
 
 ## 10. Estimacion de los requisitos
-<!-- Cómo convertir requisitos en estimaciones (historias → puntos → horas). -->
-
+| Requisito | Estimación (horas) |
+|---|---:|
+| Registro y login con OAuth 2.0 | 14h |
+| Roles de usuario | 8h |
+| Log-out manual y automático | 3h |
+| Recuperación de credenciales | 3,5h |
+| CAPTCHA en registro/login | 2h |
+| Formularios con validación básica | 4h |
+| CRUD de usuarios | 14h |
+| Gestión de métodos de pago | 9h |
+| CRUD de artistas | 14h |
+| CRUD de álbumes | 14h |
+| CRUD de canciones | 15,5h |
+| Listado de canciones/álbumes | 4h |
+| Historial de cambios | 2,5h |
+| Marketplace | 7h |
+| Búsqueda básica | 8h |
+| Breadcrumbs | 1,5h |
+| Tendencias | 6h |
+| Reproducción de audio (MP3) | 7h |
+| Valoraciones | 2,5h |
+| Comentarios en canciones/álbumes | 2,5h |
+| Registro de reproducciones | 4h |
+| Registro de likes | 3h |
+| API Gateway | 10,5h |
+| Base de datos PostgreSQL | 9h |
+| Base de datos MongoDB | 5h |
+| Newsletter | 3h |
+| Accesibilidad avanzada (contraste, subtítulos, idioma) | 9h |
 
 ## 11. Estimacion del proyecto
 
 La estimación total del proyecto se basa en la suma de las horas necesarias para implementar todos los requisitos definidos:
 
 **Total de horas estimadas:**
-188 horas
+187,5 horas.
 
 **Recursos humanos disponibles:**
-
 * Equipo de 5 miembros.
 * Jornada efectiva de 2,5 horas diarias.
 * 5 días por semana = 62,5 horas/semana (en conjunto).
 
-188 h totales÷62,5 h/semana ≈ 3 semanas 
+187,5 h totales ÷ 62,5 h/semana = 3 semanas 
 
-Teniendo en cuenta el tamaño del proyecto y la estructura del equipo, se ha decidido organizar el trabajo en 3 sprints, cada uno de 1 semanas de duración (5 días laborales), lo que equivale a aproximadamente 3 semanas de desarrollo total.
-
+Teniendo en cuenta el tamaño del proyecto y la estructura del equipo, se ha decidido organizar el trabajo en **3 sprints**, cada uno de **1 semana de duración** (5 días laborales), lo que equivale a aproximadamente **3 semanas de desarrollo total**.
 
 ## 12. Definicion de la planificacion
 
