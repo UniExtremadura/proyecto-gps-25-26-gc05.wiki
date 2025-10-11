@@ -4,15 +4,14 @@
 3. [Identificación y definición del modelo del proceso de desarrollo a seguir](#3-identificacion-y-definicion-del-modelo-del-proceso-de-desarrollo-a-seguir)  
 4. [Definición de la idea o producto a desarrollar](#4-definicion-de-la-idea-o-producto-a-desarrollar)  
 5. [Identificación de los interesados](#5-identificacion-de-los-interesados) 
-6. [Definición de los requisitos](#6-definicion-de-los-requisitos)  
-7. [Relaciones entre requisitos](#7-relaciones-entre-requisitos)  
-8. [Granularidad de los requisitos](#8-granularidad-de-los-requisitos)  
-9. [Cálculo del esfuerzo del equipo](#9-calculo-del-esfuerzo-del-equipo)  
-10. [Priorización de los requisitos](#10-priorizacion-de-los-requisitos)  
-11. [Estimación de los requisitos](#11-estimacion-de-los-requisitos)  
-12. [Estimación del proyecto](#12-estimacion-del-proyecto)  
-13. [Definición de la planificación](#13-definicion-de-la-planificacion)  
-14. [Cálculo del coste del proyecto](#14-calculo-del-coste-del-proyecto)  
+6. [Definición de los requisitos](#6-definicion-de-los-requisitos)   
+7. [Granularidad de los requisitos](#7-granularidad-de-los-requisitos)  
+8. [Cálculo del esfuerzo del equipo](#8-calculo-del-esfuerzo-del-equipo)  
+9. [Priorización de los requisitos](#9-priorizacion-de-los-requisitos)  
+10. [Estimación de los requisitos](#10-estimacion-de-los-requisitos)  
+11. [Estimación del proyecto](#11-estimacion-del-proyecto)  
+12. [Definición de la planificación](#12-definicion-de-la-planificacion)  
+13. [Cálculo del coste del proyecto](#13-calculo-del-coste-del-proyecto)  
 
 ## 1. Definicion de la empresa de desarrollo software
 Somos una empresa de software que nace con el propósito de **impulsar la transformación digital** de las organizaciones a través de soluciones tecnológicas innovadoras y accesibles. Conformada por un equipo compacto de cinco profesionales, nuestra estructura nos permite ser **ágiles, flexibles y altamente personalizados** en cada proyecto, manteniendo una cercanía real con nuestros clientes.
@@ -91,25 +90,25 @@ Finalmente, se ha conseguido elaborar la lista de stakeholders del sistema a des
 
 ## 6. Definicion de los requisitos
 **Sistema de Usuarios y Autenticación**
-* Registro y login con OAuth 2.0: Permite a los usuarios autenticarse con Google/Facebook.
-* Roles de usuario: Define permisos distintos (invitado, usuario registrado, músico).
-* Log-out manual y automático: Garantiza la seguridad y libera sesiones inactivas.
-* Recuperación de credenciales: Permite a los usuarios recuperar su cuenta de forma segura.
-* CAPTCHA en registro/login: Previene bots.
-* Formularios con validación básica: Muestra mensajes de error claros para guiar al usuario.
+* **Registro y login con OAuth 2.0:** Permite a los usuarios autenticarse con Google/Facebook.
+* **Roles de usuario:** Define permisos distintos (invitado, usuario registrado, músico).
+* **Log-out manual y automático:** Garantiza la seguridad y libera sesiones inactivas.
+* **Recuperación de credenciales:** Permite a los usuarios recuperar su cuenta de forma segura.
+* **CAPTCHA en registro/login:** Previene bots.
+* **Formularios con validación básica:** Muestra mensajes de error claros para guiar al usuario.
 
-Gestión de Perfiles
-* Edición de perfil de usuario: Cambio de nombre, foto y biografía.
-* Perfil de artista: Extiende perfil de usuario con datos adicionales para músicos.
-* Gestión de métodos de pago: Guardado de token seguro (sin integrar pasarela real).
+**Gestión de Perfiles**
+* **Edición de perfil de usuario:** Cambio de nombre, foto y biografía.
+* **Perfil de artista:** Extiende perfil de usuario con datos adicionales para músicos.
+* **Gestión de métodos de pago:** Guardado de token seguro (sin integrar pasarela real).
 
-Gestión de Contenido Musical
-* CRUD de artistas: Crear y administrar datos básicos de un artista.
-* CRUD de álbumes: Crear y modificar álbumes con portada y metadatos.
-* CRUD de canciones: Subida de archivo (MP3 mínimo), título, duración, género.
-* Listado de canciones/álbumes: Vista con información y portadas.
-* Comentarios y valoraciones: Feedback de los usuarios sobre la música.
-* Historial de cambios (solo registro): Guardar modificaciones hechas en álbumes/canciones.
+**Gestión de Contenido Musical**
+* **CRUD de artistas**: Crear y administrar datos básicos de un artista.
+* **CRUD de álbumes:** Crear y modificar álbumes con portada y metadatos.
+* **CRUD de canciones:** Subida de archivo (MP3 mínimo), título, duración, género.
+* **Listado de canciones/álbumes:** Vista con información y portadas.
+* **Comentarios y valoraciones:** Feedback de los usuarios sobre la música.
+* **Historial de cambios (solo registro):** Guardar modificaciones hechas en álbumes/canciones.
 Catálogo y Exploración
 * Marketplace: Explorar música por género, artista, popularidad.
 * Búsqueda básica: Por palabras clave (nombre canción, artista o álbum).
@@ -138,11 +137,7 @@ Extras (baja prioridad)
 * Filtros avanzados (BPM, estado de ánimo).
 * Navegación secundaria/utility.
 
-
-## 7. Relaciones entre requisitos
-<!-- Dependencias, precedencias, conflictos, requisitos derivados. -->
-
-## 8. Granularidad de los requisitos
+## 7. Granularidad de los requisitos
 División en tres niveles: Épica (más de una semana/sprint), Historia de usuario (menos de una semana/días) o Tarea (algunas horas). 
 
 Granularidad de los requisitos:
@@ -176,19 +171,19 @@ Granularidad de los requisitos:
 * **Accesibilidad avanzada (contraste, subtítulos, idioma)** → Épica (UI ajustes).
 
 
-## 9. Calculo del esfuerzo del equipo
+## 8. Calculo del esfuerzo del equipo
 <!-- Técnicas: Planning Poker, Puntos de historia, horas ideales; estimación por rol. -->
 
 
-## 10. Priorizacion de los requisitos
+## 9. Priorizacion de los requisitos
 <!-- Técnicas: MoSCoW, WSJF, prioridad por valor/urgencia/riesgo. -->
 
 
-## 11. Estimacion de los requisitos
+## 10. Estimacion de los requisitos
 <!-- Cómo convertir requisitos en estimaciones (historias → puntos → horas). -->
 
 
-## 12. Estimacion del proyecto
+## 11. Estimacion del proyecto
 
 La estimación total del proyecto se basa en la suma de las horas necesarias para implementar todos los requisitos definidos:
 
@@ -206,7 +201,7 @@ La estimación total del proyecto se basa en la suma de las horas necesarias par
 Teniendo en cuenta el tamaño del proyecto y la estructura del equipo, se ha decidido organizar el trabajo en 3 sprints, cada uno de 1 semanas de duración (5 días laborales), lo que equivale a aproximadamente 3 semanas de desarrollo total.
 
 
-## 13. Definicion de la planificacion
+## 12. Definicion de la planificacion
 
 El proyecto BeatSphere se desarrollará siguiendo Scrum en 3 sprints, con una duración de 1 semanas cada uno.
 Cada sprint incluye fases de planificación, desarrollo, pruebas y revisión.
@@ -256,5 +251,5 @@ Cada sprint incluye fases de planificación, desarrollo, pruebas y revisión.
 
 
 
-## 14. Calculo del coste del proyecto
+## 13. Calculo del coste del proyecto
 <!-- Costes de personal, infra, licencias, pruebas, mantenimiento; fórmulas y ejemplo. -->
