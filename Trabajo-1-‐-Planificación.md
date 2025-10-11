@@ -259,50 +259,64 @@ Teniendo en cuenta el tamaño del proyecto y la estructura del equipo, se ha dec
 ## 12. Definicion de la planificacion
 El proyecto **BeatSphere** se desarrollará siguiendo **Scrum** en **3 sprints**, con una duración de **1 semanas cada uno**. Cada sprint incluye fases de planificación, desarrollo, pruebas y revisión.
 
-**Sprint 1 – Infraestructura y autenticación (Semana 1)**
+**Sprint 1 – Autenticación, cuentas y funcionalidades núcleo (Semana 1)**
 
-**Objetivo principal:** Establecer la base técnica del sistema y el acceso seguro de usuarios.
+**Objetivo principal:** Asegurar el acceso, gestión de usuarios, pagos simulados y la carga/gestión de canciones (funcionalidad núcleo).
+
 **Tareas principales:**
-* Configuración de la base de datos PostgreSQL (8h).
-* API Gateway (10h).
-* CRUD Usuarios (16h).
-* Registro y login con OAuth 2.0 (10h).
-* Roles de usuario (6h).
-* Validaciones y CAPTCHA (6h).
-* Recuperación de credenciales y logout (6,5h).
+* Registro y login con OAuth 2.0 (14h).
+* Roles de usuario (8h).
+* CAPTCHA en registro/login (2h).
+* CRUD de usuarios (14h).
+* Gestión de métodos de pago (9h).
+* CRUD de canciones (15,5h).
+
 **Horas estimadas:** 62,5h
 
-**Sprint 2 – Gestión de contenidos y perfiles (Semanas 2)**
-**Objetivo principal:** Implementar la estructura central de la aplicación y el manejo de la información musical.
+**Sprint 2 – Gestión de contenido y descubrimiento (Semana 2)**
+
+**Objetivo principal:** Implementar CRUDs de contenido (artistas, álbumes) y las vistas de descubrimiento/búsqueda para que el catálogo sea navegable y filtrable.
+
 **Tareas principales:**
-* CRUD de artista (8h).
-* CRUD de Contenido (álbumes y canciones) (18h).
-* Listado de canciones y álbumes (8h).
-* Comentarios y valoraciones (9h).
-* Marketplace (12h).
-* Historial de cambios (7,5h).
+* Log-out manual y automático (3h).
+* Formularios con validación básica (4h).
+* CRUD de artistas (14h).
+* CRUD de álbumes (14h).
+* Listado de canciones/álbumes (4h).
+* Historial de cambios (2,5h).
+* Marketplace (7h).
+* Búsqueda básica (8h).
+* Tendencias (6h).
+
 **Horas estimadas:** 62,5h
 
-**Sprint 3 – Reproducción, recomendaciones y extras (Semanas 3)**
-**Objetivo principal:** Integrar las funcionalidades de reproducción, recomendaciones y características adicionales.
+**Sprint 3 – Infraestructura, métricas y engagement (Semana 3)**
+
+**Objetivo principal:** Montar la base técnica necesaria para registrar actividad, recomendaciones y engagement; dejar la infraestructura lista para analítica y entrega de contenido.
+
 **Tareas principales:**
-* Reproducción MP3 (5h).
-* Configuración de MongoDB (7,5h).
-* Registro de reproducciones y likes (9h).
-* Sección tendencias (8h).
-* Recomendaciones (15h).
-* Accesibilidad avanzada y navegación secundaria (10h).
-* Newsletter (8h).
+* Recuperación de credenciales (3,5h).
+* Breadcrumbs (1,5h).
+* Recomendaciones (7h).
+* Reproducción de audio (MP3) (2h).
+* Valoraciones (2,5h).
+* Comentarios en canciones/álbumes (2,5h).
+* Registro de reproducciones y likes (7h).
+* API Gateway (10,5h).
+* Base de datos PostgreSQL (9h).
+* Base de datos MongoDB (5h).
+* Newsletter (3h).
+* Accesibilidad avanzada (contraste, subtítulos, idioma) (9h).
+
 **Horas estimadas:** 62,5h
 
-**Resumen de planificación**
-| **Sprint** | **Duración** | **Objetivo principal**          | **Horas estimadas** |
-|----------|----------------|---------------------------------|---------------------|
-| Sprint 1 | 1 semana       | Infraestructura y autenticación | 62,5h               |
-| Sprint 2 | 1 semana       | Contenidos y perfiles           | 62,5h               |
-| Sprint 3 | 1 semana       | Reproducción y extras           | 62,5h               |
-
-
+**Resumen de planificación:**
+| **Sprint**  | **Duración** | **Objetivo principal**                          | **Horas estimadas** |
+|-----------|----------------|-------------------------------------------------|---------------------|
+| Sprint 1  | 1 semana       | Autenticación, cuentas y funcionalidades núcleo | 62,5h               |
+| Sprint 2  | 1 semana       | Gestión de contenido y descubrimiento           | 62,5h               |
+| Sprint 3  | 1 semana       | Infraestructura, métricas y engagement          | 62,5h               |
+| **Total** | 3 semanas      | -                                               | 187,5h              |
 
 ## 13. Calculo del coste del proyecto
 <!-- Costes de personal, infra, licencias, pruebas, mantenimiento; fórmulas y ejemplo. -->
