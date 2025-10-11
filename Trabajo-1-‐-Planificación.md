@@ -229,7 +229,8 @@ Granularidad de los requisitos:
 | Búsqueda básica | 8h |
 | Breadcrumbs | 1,5h |
 | Tendencias | 6h |
-| Reproducción de audio (MP3) | 7h |
+| Recomendaciones | 7h |
+| Reproducción de audio (MP3) | 2h |
 | Valoraciones | 2,5h |
 | Comentarios en canciones/álbumes | 2,5h |
 | Registro de reproducciones | 4h |
@@ -241,7 +242,6 @@ Granularidad de los requisitos:
 | Accesibilidad avanzada (contraste, subtítulos, idioma) | 9h |
 
 ## 11. Estimacion del proyecto
-
 La estimación total del proyecto se basa en la suma de las horas necesarias para implementar todos los requisitos definidos:
 
 **Total de horas estimadas:**
@@ -257,11 +257,9 @@ La estimación total del proyecto se basa en la suma de las horas necesarias par
 Teniendo en cuenta el tamaño del proyecto y la estructura del equipo, se ha decidido organizar el trabajo en **3 sprints**, cada uno de **1 semana de duración** (5 días laborales), lo que equivale a aproximadamente **3 semanas de desarrollo total**.
 
 ## 12. Definicion de la planificacion
+El proyecto **BeatSphere** se desarrollará siguiendo **Scrum** en **3 sprints**, con una duración de **1 semanas cada uno**. Cada sprint incluye fases de planificación, desarrollo, pruebas y revisión.
 
-El proyecto BeatSphere se desarrollará siguiendo Scrum en 3 sprints, con una duración de 1 semanas cada uno.
-Cada sprint incluye fases de planificación, desarrollo, pruebas y revisión.
-
-**Sprint 1 – Infraestructura y autenticación (Semanas 1)**
+**Sprint 1 – Infraestructura y autenticación (Semana 1)**
 
 **Objetivo principal:** Establecer la base técnica del sistema y el acceso seguro de usuarios.
 **Tareas principales:**
