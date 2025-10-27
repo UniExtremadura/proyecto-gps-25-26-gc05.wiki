@@ -12,7 +12,7 @@
 11. [Estimación de los requisitos](#11-estimacion-de-los-requisitos)  
 12. [Estimación del proyecto](#12-estimacion-del-proyecto)  
 13. [Definición de la planificación](#13-definicion-de-la-planificacion)  
-14. [Aprovechamiento de recursos y plazos](14#-aprovechamiento-de-recursos-y-plazos)
+14. [Aprovechamiento de recursos y plazos](#14-aprovechamiento-de-recursos-y-plazos)
 15. [Cálculo del coste del proyecto](#15-calculo-del-coste-del-proyecto)  
 16. [Planificación del trabajo grupal](#16-planificacion-del-trabajo-grupal)
 
