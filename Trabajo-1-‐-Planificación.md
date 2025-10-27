@@ -533,13 +533,15 @@ Esta reunión ha sido realizada el día 24 de septiembre de 2025, en horario de 
 * Ismael Rodríguez Rico
 * Javier Marcos Tobar
 * José David Alonso Rodríguez
+
 Por consiguiente, quedan recogidos en esta acta los siguientes puntos discutidos durante la reunión:
 1. En primer lugar, se dedicaron los primeros minutos de la sesión a revisar la guía del Trabajo 1 - Planificación de la asignatura Gestión de Proyectos Software, con el objetivo de entender los apartados exigidos y su peso en la calificación.
 2. Posteriormente, el grupo decidió el tema del proyecto, optando por desarrollar BeatSphere, una plataforma web orientada a la gestión y distribución de música digital. Esta decisión fue debido a que vamos a realizar la actividad conjunta a la asignatura ASEE, optando así por un proyecto común.
 3. Se definió la estructura de la empresa simulada, redactando su misión y visión.
 4. También se acordó adoptar la metodología ágil Scrum, asignando los roles del equipo: Javier como Product Owner, Hugo como Scrum Master y los demás miembros como Development Team.
 5. Finalmente, se dejó pendiente para la siguiente reunión la redacción del apartado sobre el modelo de desarrollo, definiciones de Done y Ready, los interesados del proyecto y la planificación inicial de los sprints.
-Duración aproximada: 1 hora y 45 minutos.
+
+Duración aproximada: **1 hora y 45 minutos**.
 
 ### Acta de reunión 01/10/2025
 Esta reunión ha sido realizada el día 1 de octubre de 2025, en el horario de clase correspondiente al laboratorio de la asignatura (17:30 – 19:30). Se cuenta con la presencia de todos los miembros del grupo GC05. Estos son:
@@ -548,6 +550,7 @@ Esta reunión ha sido realizada el día 1 de octubre de 2025, en el horario de c
 * Ismael Rodríguez Rico
 * Javier Marcos Tobar
 * José David Alonso Rodríguez
+
 Por consiguiente, quedan recogidos en esta acta los siguientes puntos discutidos durante la reunión:
 1. En primer lugar, se completó la redacción del apartado “Identificación y definición del modelo del proceso de desarrollo”, donde se justificó el uso de Scrum destacando su flexibilidad y orientación al cliente.
 2. En segundo lugar, se realizó la definición de Ready, donde se definieron los requisitos para que una historia de usuario sea considerada en algún Sprint.
@@ -556,7 +559,8 @@ Por consiguiente, quedan recogidos en esta acta los siguientes puntos discutidos
 5. A continuación, se comenzó a definir la lista de requisitos del sistema, dividiéndolos por épicas (Gestión de Usuarios, Contenido, Infraestructura).
 6. El grupo acordó la granularidad de las historias de usuario (HU), determinando un nivel de detalle adecuado para poder estimar las horas de desarrollo más adelante.
 7. Finalmente, se repartieron tareas de redacción: Ismael Miguel y José David revisarían los requisitos; Hugo y Javier completarían la parte metodológica; e Ismael Rodríguez se encargaría del formato del documento.
-Duración de la sesión: 2 horas completas.
+
+Duración de la sesión: **2 horas completas**.
 
 ### Acta de reunión 08/10/2025
 Esta reunión ha sido realizada el día 8 de octubre de 2025, en horario de clase (17:30 –19:30). Se cuenta con la presencia de todos los miembros del grupo GC05. Estos son:
@@ -565,6 +569,7 @@ Esta reunión ha sido realizada el día 8 de octubre de 2025, en horario de clas
 * Ismael Rodríguez Rico
 * Javier Marcos Tobar
 * José David Alonso Rodríguez
+
 Por consiguiente, quedan recogidos en esta acta los siguientes puntos discutidos durante la reunión:
 1. En la primera parte de la sesión, se revisó y completó el cálculo del esfuerzo del equipo, detallando las horas disponibles por persona y el total de horas por sprint.
 2. Posteriormente, se realizó la estimación de las tareas y requisitos, calculando las horas necesarias para cada historia de usuario y agrupándolas por épicas.
@@ -574,7 +579,8 @@ Por consiguiente, quedan recogidos en esta acta los siguientes puntos discutidos
 ** Sprint 3: Contenido y gestión de roles.
 4. También se elaboró el cálculo del coste total del proyecto, teniendo en cuenta el coste por hora de cada rol.
 5. Finalmente, el grupo acordó dejar para la próxima sesión la realización de distintos informes en ProjectLibre, con el objetivo de detallar los Sprints.
-Duración de la sesión: 2 horas.
+
+Duración de la sesión: **2 horas**.
 
 ### Acta de reunión 11/10/2025
 Esta sesión de trabajo se realizó el sábado 11 de octubre de 2025, de forma extraordinaria, fuera del horario habitual de clase (10:00 – 13:00). Participaron todos los integrantes del grupo GC05.
@@ -583,10 +589,12 @@ Esta sesión de trabajo se realizó el sábado 11 de octubre de 2025, de forma e
 * Ismael Rodríguez Rico
 * Javier Marcos Tobar
 * José David Alonso Rodríguez
+
 Por consiguiente, quedan recogidos en esta acta los siguientes puntos discutidos durante la sesión:
 1. Se dedicó la jornada a la realización de informes en ProjectLibre, herramienta utilizada para la planificación del proyecto.
 2. En primer lugar, se creó un informe general del proyecto a alto nivel, que muestra la visión global de los tres sprints planificados y la distribución del esfuerzo total (187,5 horas) entre las diferentes etapas.
 3. En segundo lugar, se generó un informe detallado por épicas, donde se especifica qué conjunto de historias de usuario pertenece a cada sprint y su peso en horas. Este informe permitió visualizar la carga de trabajo equilibrada entre los tres ciclos de desarrollo.
 4. Finalmente, se elaboró un informe centrado en el Sprint 1, donde se detallan todas las épicas, historias de usuario y tareas específicas asignadas a este primer bloque, incluyendo tiempos estimados y responsables.
 5. El grupo revisó los tres informes para comprobar su coherencia con el documento de planificación y realizó pequeños ajustes.
-Duración de la sesión: 3 horas.
+
+Duración de la sesión: **3 horas**.
