@@ -272,7 +272,6 @@ Tareas:
 | Ismael Rodríguez Rico | 5 | 2,5 | 12,5 |
 
 ## 10. Priorizacion de los requisitos
-## Priorización de Épicas y Historias de Usuario
 
 | **Épica** | **HU** | **Requisito** | **Prioridad** | **Justificación breve** |
 |------------|--------|----------------|----------------|---------------------------|
@@ -289,7 +288,6 @@ Tareas:
 
 
 ## 11. Estimacion de los requisitos
-# Estimación de tareas por Épica y HU
 
 | **Épica** | **HU** | **Tarea** | **Estimación (h)** |
 |------------|--------|------------|--------------------|
@@ -505,6 +503,7 @@ Además, se han tenido en cuenta los roles y responsabilidades del equipo para c
 Coste medio ponderado del equipo: 26 €/h (promedio redondeado)
 
 **Cálculo general del coste total**
+
 187,5h x 26€/h = 4875€
 
 **Coste por Sprint**
@@ -528,84 +527,66 @@ Coste medio ponderado del equipo: 26 €/h (promedio redondeado)
 ## 16. Planificacion del trabajo grupal
 
 ### Acta de reunión 24/09/2025
-
-**Fecha y hora:** 24 de septiembre de 2025, 17:30 – 19:30  
-**Duración:** 1 hora y 45 minutos  
-**Asistentes:**
-- Hugo Ramos López  
-- Ismael Miguel Martín  
-- Ismael Rodríguez Rico  
-- Javier Marcos Tobar  
-- José David Alonso Rodríguez  
-
-**Puntos tratados:**
-1. Revisión de la guía del *Trabajo 1 - Planificación* de la asignatura **Gestión de Proyectos Software**, con el fin de entender los apartados exigidos y su peso en la calificación.  
-2. Decisión del tema del proyecto: **BeatSphere**, una plataforma web para la gestión y distribución de música digital, vinculada con la asignatura **ASEE**.  
-3. Definición de la **estructura de la empresa simulada**, junto con su misión y visión.  
-4. Adopción de la metodología ágil **Scrum**, asignando los roles del equipo:  
-   - Javier Marcos → *Product Owner*  
-   - Hugo Ramos → *Scrum Master*  
-   - Resto del grupo → *Development Team*  
-5. Pendiente para la próxima reunión: redacción del modelo de desarrollo, definiciones de *Done* y *Ready*, identificación de interesados y planificación inicial de los sprints.
+Esta reunión ha sido realizada el día 24 de septiembre de 2025, en horario de tarde (17:30 – 19:30). Se cuenta con la presencia de todos los miembros del grupo GC05. Estos son:
+* Hugo Ramos López
+* Ismael Miguel Martín
+* Ismael Rodríguez Rico
+* Javier Marcos Tobar
+* José David Alonso Rodríguez
+Por consiguiente, quedan recogidos en esta acta los siguientes puntos discutidos durante la reunión:
+1. En primer lugar, se dedicaron los primeros minutos de la sesión a revisar la guía del Trabajo 1 - Planificación de la asignatura Gestión de Proyectos Software, con el objetivo de entender los apartados exigidos y su peso en la calificación.
+2. Posteriormente, el grupo decidió el tema del proyecto, optando por desarrollar BeatSphere, una plataforma web orientada a la gestión y distribución de música digital. Esta decisión fue debido a que vamos a realizar la actividad conjunta a la asignatura ASEE, optando así por un proyecto común.
+3. Se definió la estructura de la empresa simulada, redactando su misión y visión.
+4. También se acordó adoptar la metodología ágil Scrum, asignando los roles del equipo: Javier como Product Owner, Hugo como Scrum Master y los demás miembros como Development Team.
+5. Finalmente, se dejó pendiente para la siguiente reunión la redacción del apartado sobre el modelo de desarrollo, definiciones de Done y Ready, los interesados del proyecto y la planificación inicial de los sprints.
+Duración aproximada: 1 hora y 45 minutos.
 
 ### Acta de reunión 01/10/2025
-
-**Fecha y hora:** 1 de octubre de 2025, 17:30 – 19:30  
-**Duración:** 2 horas  
-**Asistentes:**
-- Hugo Ramos López  
-- Ismael Miguel Martín  
-- Ismael Rodríguez Rico  
-- Javier Marcos Tobar  
-- José David Alonso Rodríguez  
-
-**Puntos tratados:**
-1. Redacción del apartado **“Identificación y definición del modelo del proceso de desarrollo”**, justificando el uso de Scrum por su flexibilidad y orientación al cliente.  
-2. Definición del **concepto de Ready**, estableciendo los requisitos para que una historia de usuario entre en un sprint.  
-3. Definición del **concepto de Done**, especificando los criterios para considerar una historia como completada.  
-4. Análisis de los **interesados (stakeholders)** del proyecto, clasificándolos y priorizándolos por su nivel de influencia.  
-5. Definición inicial de la **lista de requisitos del sistema**, agrupados por épicas: Gestión de Usuarios, Contenido e Infraestructura.  
-6. Aprobación del nivel de **granularidad de las historias de usuario (HU)**, adecuado para futuras estimaciones de esfuerzo.  
-7. **Reparto de tareas de redacción:**  
-   - Ismael Miguel y José David: revisión de requisitos.  
-   - Hugo y Javier: completado de la parte metodológica.  
-   - Ismael Rodríguez: formato del documento.
+Esta reunión ha sido realizada el día 1 de octubre de 2025, en el horario de clase correspondiente al laboratorio de la asignatura (17:30 – 19:30). Se cuenta con la presencia de todos los miembros del grupo GC05. Estos son:
+* Hugo Ramos López
+* Ismael Miguel Martín
+* Ismael Rodríguez Rico
+* Javier Marcos Tobar
+* José David Alonso Rodríguez
+Por consiguiente, quedan recogidos en esta acta los siguientes puntos discutidos durante la reunión:
+1. En primer lugar, se completó la redacción del apartado “Identificación y definición del modelo del proceso de desarrollo”, donde se justificó el uso de Scrum destacando su flexibilidad y orientación al cliente.
+2. En segundo lugar, se realizó la definición de Ready, donde se definieron los requisitos para que una historia de usuario sea considerada en algún Sprint.
+3. En tercer lugar, se centró en la definición de Done, aquí definimos los criterios para considerar una historia de usuario como completada.
+4. En cuarto lugar, el equipo realizó un análisis de los interesados (stakeholders) del proyecto, clasificando los grupos de relevancia (usuarios, administradores, competencia, reguladores) y priorizándolos según su nivel de influencia.
+5. A continuación, se comenzó a definir la lista de requisitos del sistema, dividiéndolos por épicas (Gestión de Usuarios, Contenido, Infraestructura).
+6. El grupo acordó la granularidad de las historias de usuario (HU), determinando un nivel de detalle adecuado para poder estimar las horas de desarrollo más adelante.
+7. Finalmente, se repartieron tareas de redacción: Ismael Miguel y José David revisarían los requisitos; Hugo y Javier completarían la parte metodológica; e Ismael Rodríguez se encargaría del formato del documento.
+Duración de la sesión: 2 horas completas.
 
 ### Acta de reunión 08/10/2025
-
-**Fecha y hora:** 8 de octubre de 2025, 17:30 – 19:30  
-**Duración:** 2 horas  
-**Asistentes:**
-- Hugo Ramos López  
-- Ismael Miguel Martín  
-- Ismael Rodríguez Rico  
-- Javier Marcos Tobar  
-- José David Alonso Rodríguez  
-
-**Puntos tratados:**
-1. Cálculo del **esfuerzo del equipo**, incluyendo horas disponibles por persona y total por sprint.  
-2. **Estimación de tareas y requisitos**, con cálculo de horas por historia de usuario agrupadas por épicas.  
-3. **Planificación de los sprints**, definiendo tres bloques principales:  
-   - Sprint 1: Cimientos e infraestructura.  
-   - Sprint 2: Autenticación y experiencia del usuario.  
-   - Sprint 3: Contenido y gestión de roles.  
-4. **Cálculo del coste total del proyecto**, considerando el coste por hora de cada rol.  
-5. Acuerdo de realizar en la próxima sesión los **informes en ProjectLibre** para detallar los sprints.
+Esta reunión ha sido realizada el día 8 de octubre de 2025, en horario de clase (17:30 –19:30). Se cuenta con la presencia de todos los miembros del grupo GC05. Estos son:
+* Hugo Ramos López
+* Ismael Miguel Martín
+* Ismael Rodríguez Rico
+* Javier Marcos Tobar
+* José David Alonso Rodríguez
+Por consiguiente, quedan recogidos en esta acta los siguientes puntos discutidos durante la reunión:
+1. En la primera parte de la sesión, se revisó y completó el cálculo del esfuerzo del equipo, detallando las horas disponibles por persona y el total de horas por sprint.
+2. Posteriormente, se realizó la estimación de las tareas y requisitos, calculando las horas necesarias para cada historia de usuario y agrupándolas por épicas.
+3. Se continuó con la planificación de los sprints, definiendo los tres bloques principales:
+** Sprint 1: Cimientos e infraestructura.
+** Sprint 2: Autenticación y experiencia del usuario.
+** Sprint 3: Contenido y gestión de roles.
+4. También se elaboró el cálculo del coste total del proyecto, teniendo en cuenta el coste por hora de cada rol.
+5. Finalmente, el grupo acordó dejar para la próxima sesión la realización de distintos informes en ProjectLibre, con el objetivo de detallar los Sprints.
+Duración de la sesión: 2 horas.
 
 ### Acta de reunión 11/10/2025
-
-**Fecha y hora:** 11 de octubre de 2025, 10:00 – 13:00  
-**Duración:** 3 horas  
-**Asistentes:**
-- Hugo Ramos López  
-- Ismael Miguel Martín  
-- Ismael Rodríguez Rico  
-- Javier Marcos Tobar  
-- José David Alonso Rodríguez  
-
-**Puntos tratados:**
-1. Jornada dedicada a la **elaboración de informes en ProjectLibre** para la planificación del proyecto.  
-2. Creación de un **informe general** que muestra la visión global de los tres sprints y la distribución del esfuerzo total (187,5 horas).  
-3. Generación de un **informe detallado por épicas**, con las historias de usuario asignadas a cada sprint y su peso en horas, garantizando una carga equilibrada.  
-4. Elaboración de un **informe centrado en el Sprint 1**, con detalle de épicas, historias, tareas, tiempos y responsables.  
-5. **Revisión y ajuste final** de los informes para mantener la coherencia con el documento de planificación.
+Esta sesión de trabajo se realizó el sábado 11 de octubre de 2025, de forma extraordinaria, fuera del horario habitual de clase (10:00 – 13:00). Participaron todos los integrantes del grupo GC05.
+* Hugo Ramos López
+* Ismael Miguel Martín
+* Ismael Rodríguez Rico
+* Javier Marcos Tobar
+* José David Alonso Rodríguez
+Por consiguiente, quedan recogidos en esta acta los siguientes puntos discutidos durante la sesión:
+1. Se dedicó la jornada a la realización de informes en ProjectLibre, herramienta utilizada para la planificación del proyecto.
+2. En primer lugar, se creó un informe general del proyecto a alto nivel, que muestra la visión global de los tres sprints planificados y la distribución del esfuerzo total (187,5 horas) entre las diferentes etapas.
+3. En segundo lugar, se generó un informe detallado por épicas, donde se especifica qué conjunto de historias de usuario pertenece a cada sprint y su peso en horas. Este informe permitió visualizar la carga de trabajo equilibrada entre los tres ciclos de desarrollo.
+4. Finalmente, se elaboró un informe centrado en el Sprint 1, donde se detallan todas las épicas, historias de usuario y tareas específicas asignadas a este primer bloque, incluyendo tiempos estimados y responsables.
+5. El grupo revisó los tres informes para comprobar su coherencia con el documento de planificación y realizó pequeños ajustes.
+Duración de la sesión: 3 horas.
