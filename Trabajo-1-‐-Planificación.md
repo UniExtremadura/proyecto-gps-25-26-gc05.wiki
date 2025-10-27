@@ -57,7 +57,7 @@ BeatSphere también integra aspectos de seguridad, privacidad y accesibilidad de
 BeatSphere se define como un sistema de software modular y orientado a la web, con un enfoque claro en la gestión de contenido musical, la interacción de los usuarios y la seguridad, sentando las bases para un desarrollo organizado, escalable y mantenible.
 
 ## 5. Definicion de Ready
-## Criterios mínimos para que una historia de usuario entre en un sprint
+Criterios mínimos para que una historia de usuario entre en un sprint
 
 | **Criterio**                     | **Descripción**                                                                 |
 |----------------------------------|---------------------------------------------------------------------------------|
@@ -69,7 +69,7 @@ BeatSphere se define como un sistema de software modular y orientado a la web, c
 | **Aprobación del Product Owner** | El PO confirma que está lista para desarrollarse.                              |
 
 ## 6. Definicion de Done
-## Criterios para considerar una historia de usuario terminada
+Criterios para considerar una historia de usuario terminada
 
 | **Criterio**                     | **Descripción**                                                                 |
 |----------------------------------|---------------------------------------------------------------------------------|
@@ -117,17 +117,17 @@ Se debe atender a características positivas que puedan incluir otras plataforma
 Finalmente, se ha conseguido elaborar la lista de stakeholders del sistema a desarrollar. Teniendo en cuenta los requisitos que podamos obtener de estos y los que surjan en base a nuestra experiencia en proyectos anteriores, se procede a elaborar la lista de requisitos que deberá incluir el software final.
 
 ## 8. Definicion y granularidad de los requisitos
-# Épica 1: Gestión de Usuarios y Autenticación
+### Épica 1: Gestión de Usuarios y Autenticación
 
-## HU1. Registro y login
+**HU1. Registro y login**
 
-**Criterios de aceptación:**
+Criterios de aceptación:
 - El usuario puede registrarse con correo, Google o Facebook.
 - Al introducir credenciales válidas, accede al sistema correctamente.
 - El sistema valida campos obligatorios y muestra errores adecuados.
 - El login se bloquea tras 5 intentos fallidos consecutivos.
 
-**Tareas:**
+Tareas:
 - Configurar OAuth 2.0 con Google y Facebook.
 - Implementar endpoints de autenticación y callback.
 - Guardar tokens seguros en la base de datos.
@@ -136,16 +136,14 @@ Finalmente, se ha conseguido elaborar la lista de stakeholders del sistema a des
 - Validar campos requeridos y mostrar mensajes de error.
 - Pruebas de flujo de autenticación.
 
----
+**HU2. Roles de usuario y CRUD de usuarios**
 
-## HU2. Roles de usuario y CRUD de usuarios
-
-**Criterios de aceptación:**
+Criterios de aceptación:
 - Solo un usuario con rol admin puede crear, editar o eliminar otros usuarios.
 - Los cambios se reflejan inmediatamente en la base de datos.
 - Los usuarios sin permisos reciben un mensaje de acceso denegado.
 
-**Tareas:**
+Tareas:
 - Crear tabla/colección de roles y permisos.
 - Implementar middleware para control de acceso según rol.
 - Integrar verificación de rol en endpoints protegidos.
@@ -154,16 +152,14 @@ Finalmente, se ha conseguido elaborar la lista de stakeholders del sistema a des
 - Validar campos (email único, rol válido).
 - Pruebas de seguridad y permisos.
 
----
+**HU3. Recuperación de credenciales y log-out**
 
-## HU3. Recuperación de credenciales y log-out
-
-**Criterios de aceptación:**
+Criterios de aceptación:
 - Al solicitar “Olvidé mi contraseña”, se envía un correo con enlace válido durante 10 min.
 - El usuario puede cambiar su contraseña de forma segura.
 - El cierre de sesión elimina los tokens activos.
 
-**Tareas:**
+Tareas:
 - Implementar “Olvidé mi contraseña”.
 - Enviar correo con enlace seguro de recuperación.
 - Validar token de recuperación y permitir cambio de contraseña.
@@ -171,111 +167,96 @@ Finalmente, se ha conseguido elaborar la lista de stakeholders del sistema a des
 - UI: botón “Cerrar sesión”.
 - Pruebas de recuperación y expiración automática.
 
----
+**HU4. Gestión de métodos de pago**
 
-## HU4. Gestión de métodos de pago
-
-**Criterios de aceptación:**
+Criterios de aceptación:
 - El usuario puede registrar, editar o eliminar un método de pago simulado.
 - Se valida formato y fecha de caducidad.
 - Los datos se almacenan cifrados.
 
-**Tareas:**
+Tareas:
 - Guardar tokens de manera segura (simulación).
 - UI de alta, edición y eliminación de métodos de pago.
 - Validación de datos (formato de tarjeta, fecha).
 
----
+### Épica 2: Gestión de Contenido y Reproducción
 
-# Épica 2: Gestión de Contenido y Reproducción
+**HU5. CRUD de artistas, álbumes y canciones**
 
-## HU5. CRUD de artistas, álbumes y canciones
-
-**Criterios de aceptación:**
+Criterios de aceptación:
 - Se pueden crear, editar y eliminar artistas, álbumes y canciones.
 - Cada canción pertenece a un álbum y un artista.
 - Los datos se guardan correctamente en la base de datos.
 
-**Tareas:**
+Tareas:
 - Crear endpoints REST para artistas, álbumes y canciones.
 - Formularios de creación y edición.
 - Validar duplicados y formatos (imagen y MP3).
 - Relacionar canciones con álbumes.
 
----
+**HU6. Listado, exploración y catálogo**
 
-## HU6. Listado, exploración y catálogo
-
-**Criterios de aceptación:**
+Criterios de aceptación:
 - El sistema muestra listados paginados y filtrables.
 - El usuario puede buscar por título, artista o álbum.
 - Las portadas y nombres se cargan sin errores visibles.
 
-**Tareas:**
+Tareas:
 - Endpoint para listado de canciones/álbumes paginado.
 - Filtros.
 - UI de cuadrícula con portadas e información básica.
 - Implementar marketplace, búsqueda básica y breadcrumbs.
 - Endpoint y UI para tendencias de artistas.
 
----
+**HU7. Reproducción y feedback**
 
-## HU7. Reproducción y feedback
-
-**Criterios de aceptación:**
+Criterios de aceptación:
 - El usuario puede reproducir una canción sin cortes.
 - Los “likes” y reproducciones se registran correctamente.
 - El usuario puede dejar comentarios y ver los de otros.
 - Las recomendaciones se actualizan tras cada interacción.
 
-**Tareas:**
+Tareas:
 - Simular reproducción de canciones.
 - Registrar reproducciones y likes en base de datos.
 - CRUD de valoraciones y comentarios, con moderación.
 - Integrar recomendaciones personalizadas con MongoDB.
 - Mostrar recomendaciones en la UI.
 
----
+### Épica 3: Infraestructura, Microservicios y Extras
 
-# Épica 3: Infraestructura, Microservicios y Extras
+**HU8. Infraestructura y microservicios**
 
-## HU8. Infraestructura y microservicios
-
-**Criterios de aceptación:**
+Criterios de aceptación:
 - El sistema conecta correctamente con PostgreSQL y MongoDB.
 - El API Gateway enruta todas las peticiones sin errores.
 - Las variables de entorno se cargan de forma segura.
 
-**Tareas:**
+Tareas:
 - Configurar API Gateway (punto de entrada único).
 - Configurar PostgreSQL para usuarios y contenido.
 - Configurar MongoDB para recomendaciones.
 - Variables de entorno y conexión segura.
 
----
+**HU9. Historial de cambios**
 
-## HU9. Historial de cambios
-
-**Criterios de aceptación:**
+Criterios de aceptación:
 - Cada modificación se registra con usuario, fecha y acción.
 - Los registros pueden consultarse desde la interfaz de administración.
 
-**Tareas:**
+Tareas:
 - Crear tabla/colección de logs de modificaciones.
 - Registrar usuario y fecha del cambio.
 
----
+**HU10. Funcionalidades extra (baja prioridad)**
 
-## HU10. Funcionalidades extra (baja prioridad)
-
-**Criterios de aceptación:**
+Criterios de aceptación:
 - El formulario de newsletter se envía correctamente.
 - El usuario puede alternar idioma y contraste en la interfaz.
 
-**Tareas:**
+Tareas:
 - Formulario de suscripción a newsletter.
 - Implementar accesibilidad avanzada: contraste, subtítulos y cambio de idioma.
-
 
 ## 9. Calculo del esfuerzo del equipo
 | **Longitud del Sprint** | **Días laborables** |
