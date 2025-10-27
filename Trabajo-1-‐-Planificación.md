@@ -2,16 +2,19 @@
 1. [Definición de la empresa de desarrollo software](#1-definicion-de-la-empresa-de-desarrollo-software)  
 2. [Definición del equipo de trabajo](#2-definicion-del-equipo-de-trabajo)  
 3. [Identificación y definición del modelo del proceso de desarrollo a seguir](#3-identificacion-y-definicion-del-modelo-del-proceso-de-desarrollo-a-seguir)  
-4. [Definición de la idea o producto a desarrollar](#4-definicion-de-la-idea-o-producto-a-desarrollar)  
-5. [Identificación de los interesados](#5-identificacion-de-los-interesados) 
-6. [Definición de los requisitos](#6-definicion-de-los-requisitos)   
-7. [Granularidad de los requisitos](#7-granularidad-de-los-requisitos)  
-8. [Cálculo del esfuerzo del equipo](#8-calculo-del-esfuerzo-del-equipo)  
-9. [Priorización de los requisitos](#9-priorizacion-de-los-requisitos)  
-10. [Estimación de los requisitos](#10-estimacion-de-los-requisitos)  
-11. [Estimación del proyecto](#11-estimacion-del-proyecto)  
-12. [Definición de la planificación](#12-definicion-de-la-planificacion)  
-13. [Cálculo del coste del proyecto](#13-calculo-del-coste-del-proyecto)  
+4. [Definición de la idea o producto a desarrollar](#4-definicion-de-la-idea-o-producto-a-desarrollar) 
+5. [Definición de Ready](#5-definicion-de-ready) 
+6. [Definición de Done](#6-definicion-de-done)
+7. [Identificación de los interesados](#7-identificacion-de-los-interesados) 
+8. [Definición y granularidad de los requisitos](#8-definicion-y-granularidad-de-los-requisitos)   
+9. [Cálculo del esfuerzo del equipo](#9-calculo-del-esfuerzo-del-equipo)  
+10. [Priorización de los requisitos](#10-priorizacion-de-los-requisitos)  
+11. [Estimación de los requisitos](#11-estimacion-de-los-requisitos)  
+12. [Estimación del proyecto](#12-estimacion-del-proyecto)  
+13. [Definición de la planificación](#13-definicion-de-la-planificacion)  
+14. [Aprovechamiento de recursos y plazos](14#-aprovechamiento-de-recursos-humanos)
+15. [Cálculo del coste del proyecto](#15-calculo-del-coste-del-proyecto)  
+16. [Planificación del trabajo grupal](#16-planificacion-del-trabajo-grupal)
 
 ## 1. Definicion de la empresa de desarrollo software
 Somos una empresa de software que nace con el propósito de **impulsar la transformación digital** de las organizaciones a través de soluciones tecnológicas innovadoras y accesibles. Conformada por un equipo compacto de cinco profesionales, nuestra estructura nos permite ser **ágiles, flexibles y altamente personalizados** en cada proyecto, manteniendo una cercanía real con nuestros clientes.
@@ -52,8 +55,9 @@ La plataforma se concibe como un sistema modular, capaz de gestionar informació
 BeatSphere también integra aspectos de seguridad, privacidad y accesibilidad desde su diseño inicial, asegurando que las operaciones sensibles, como la autenticación de usuarios o la gestión de transacciones, se realicen de manera confiable. La navegación se estructura para que la interacción sea coherente y consistente, ofreciendo herramientas de búsqueda y filtrado que optimicen la localización y el acceso a la información dentro de la plataforma.
 
 BeatSphere se define como un sistema de software modular y orientado a la web, con un enfoque claro en la gestión de contenido musical, la interacción de los usuarios y la seguridad, sentando las bases para un desarrollo organizado, escalable y mantenible.
-
-## 5. Identificacion de los interesados
+## 5. Definicion de Ready
+## 6. Definicion de Done
+## 7. Identificacion de los interesados
 Antes de comenzar con la captura de requisitos se deben establecer los diferentes grupos de _stakeholders_ (grupos de interés) de nuestro proyecto. Para ello, hemos optado por utilizar una técnica de identificación sistemática de fuentes de requisitos, basada en captar interesados del proyecto siguiendo medidas de carácter general que suelen ser válidas para proyectos de este tipo.
 
 En primer lugar, hemos utilizado una _Checklist_ de interesados habituales, la cual suele darnos primeras aproximaciones de los posibles _stakeholders_ del sistema. La checklist genérica sería la siguiente:
@@ -88,7 +92,7 @@ Se debe atender a características positivas que puedan incluir otras plataforma
 
 Finalmente, se ha conseguido elaborar la lista de stakeholders del sistema a desarrollar. Teniendo en cuenta los requisitos que podamos obtener de estos y los que surjan en base a nuestra experiencia en proyectos anteriores, se procede a elaborar la lista de requisitos que deberá incluir el software final.
 
-## 6. Definicion de los requisitos
+## 8. Definicion y granularidad de los requisitos
 **Sistema de Usuarios y Autenticación**
 * **Registro y login con OAuth 2.0:** Permite a los usuarios autenticarse con Google/Facebook.
 * **Roles de usuario:** Define permisos distintos (invitado, usuario registrado, músico).
@@ -131,40 +135,7 @@ Finalmente, se ha conseguido elaborar la lista de stakeholders del sistema a des
 * **Newsletter.**
 * **Accesibilidad avanzada (contraste, subtítulos, idioma).**
 
-## 7. Granularidad de los requisitos
-División en tres niveles: Épica (más de una semana/sprint), Historia de usuario (menos de una semana/días) o Tarea (algunas horas). 
-
-Granularidad de los requisitos:
-* **Registro y login con OAuth 2.0** → Épica (lleva integración externa, validación y seguridad).
-* **Roles de usuario** → Historia de usuario (configuración en backend y validación de permisos).
-* **Log-out manual y automático** → Tarea (flujo de sesión + timeout).
-* **Recuperación de credenciales** → Tarea (flujo con email básico).
-* **CAPTCHA en registro/login** → Tarea (se implementa rápido con librerías externas).
-* **Formularios con validación básica** → Tarea (validación en frontend, mensajes de error).
-* **Gestión de métodos de pago (mock)** → Épica (aunque sea simulado, implica diseño de seguridad, endpoints y modelo de datos).
-* **CRUD de usuarios** → Épica (formulario + actualización en backend).
-* **CRUD de artistas** → Épica (endpoints + formularios).
-* **CRUD de álbumes** → Épica (similar a artistas, con portada y metadatos).
-* **CRUD de canciones** → Épica (subida de ficheros, almacenamiento, metadatos).
-* **Listado de canciones/álbumes** → Tarea (vista con consulta a DB).
-* **Historial de cambios (solo registro)** → Tarea (añadir tabla/versionado básico).
-* **Marketplace** → Historia de usuario (listado filtrado por género, artista, popularidad).
-* **Búsqueda básica (palabras clave)** → Historia de usuario
-* **Breadcrumbs** → Tarea (UI simple).
-* **Tendencias** → Historia de usuario (consulta top reproducidos/artistas emergentes).
-* **Recomendaciones** → Historia de usuario (consulta de artistas/géneros mas escuchados por usuario)
-* **Reproducción de audio (MP3)** → Tarea (player frontend + almacenamiento estable).
-* **Valoraciones** → Tarea (1-5 estrellas)
-* **Comentarios en canciones/álbumes** → Tarea (tabla comentarios + frontend).
-* **Registro de reproducciones** → Tarea (evento + guardado en DB).
-* **Registro de likes** → Tarea (entidad likes + frontend).
-* **API Gateway** → Épica (orquestar tráfico entre servicios).
-* **Base de datos PostgreSQL** → Historia de usuario (modelado usuarios y contenidos).
-* **Base de datos MongoDB** → Historia de usuario (recomendaciones).
-* **Newsletter** → Historia de usuario (guardar emails + endpoint).
-* **Accesibilidad avanzada (contraste, subtítulos, idioma)** → Épica (UI ajustes).
-
-## 8. Calculo del esfuerzo del equipo
+## 9. Calculo del esfuerzo del equipo
 | **Longitud del Sprint** | **Días laborables** |
 |--------------------------|---------------------|
 | 1 semana | 5 días |
@@ -177,7 +148,7 @@ Granularidad de los requisitos:
 | Hugo Ramos López | 5 | 2,5 | 12,5 |
 | Ismael Rodríguez Rico | 5 | 2,5 | 12,5 |
 
-## 9. Priorizacion de los requisitos
+## 10. Priorizacion de los requisitos
 | Requisito | Prioridad (1-10) |
 |---|:---:|
 | Registro y login con OAuth 2.0 | 9 |
@@ -209,7 +180,7 @@ Granularidad de los requisitos:
 | Newsletter | 3 |
 | Accesibilidad avanzada (contraste, subtítulos, idioma) | 6 |
 
-## 10. Estimacion de los requisitos
+## 11. Estimacion de los requisitos
 | Requisito | Estimación (horas) |
 |---|---:|
 | Registro y login con OAuth 2.0 | 14h |
@@ -241,7 +212,7 @@ Granularidad de los requisitos:
 | Newsletter | 3h |
 | Accesibilidad avanzada (contraste, subtítulos, idioma) | 9h |
 
-## 11. Estimacion del proyecto
+## 12. Estimacion del proyecto
 La estimación total del proyecto se basa en la suma de las horas necesarias para implementar todos los requisitos definidos:
 
 **Total de horas estimadas:**
@@ -256,7 +227,7 @@ La estimación total del proyecto se basa en la suma de las horas necesarias par
 
 Teniendo en cuenta el tamaño del proyecto y la estructura del equipo, se ha decidido organizar el trabajo en **3 sprints**, cada uno de **1 semana de duración** (5 días laborales), lo que equivale a aproximadamente **3 semanas de desarrollo total**.
 
-## 12. Definicion de la planificacion
+## 13. Definicion de la planificacion
 El proyecto **BeatSphere** se desarrollará siguiendo **Scrum** en **3 sprints**, con una duración de **1 semanas cada uno**. Cada sprint incluye fases de planificación, desarrollo, pruebas y revisión.
 
 **Sprint 1 – Autenticación, cuentas y funcionalidades núcleo (Semana 1)**
@@ -316,9 +287,11 @@ El proyecto **BeatSphere** se desarrollará siguiendo **Scrum** en **3 sprints**
 | Sprint 1  | 1 semana       | Autenticación, cuentas y funcionalidades núcleo | 62,5h               |
 | Sprint 2  | 1 semana       | Gestión de contenido y descubrimiento           | 62,5h               |
 | Sprint 3  | 1 semana       | Infraestructura, métricas y engagement          | 62,5h               |
-| **Total** | 3 semanas      | -                                               | 187,5h              |
+| **Total** | 3 semanas      | -                                               | 187,5h    
+          |
+## 14. Aprovechamiento de recursos y plazos
 
-## 13. Calculo del coste del proyecto
+## 15. Calculo del coste del proyecto
 La estimación total del proyecto se basa en la suma de las horas necesarias para implementar todos los requisitos definidos. Además, se han tenido en cuenta los roles y responsabilidades del equipo para calcular un coste medio ponderado.
 
 **Supuestos de coste por hora**
@@ -363,3 +336,5 @@ Coste medio ponderado del equipo: 26 €/h (promedio redondeado).
 | Coste total de desarrollo | 4 875 €                       |
 | Costes adicionales       | 475 €                         |
 | Coste total del proyecto | ≈ 5 350 €                     |
+
+16. Planificacion del trabajo grupal
