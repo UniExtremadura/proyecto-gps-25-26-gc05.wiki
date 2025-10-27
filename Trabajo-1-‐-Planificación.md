@@ -388,113 +388,293 @@ La estimación total del proyecto se basa en la suma de las horas necesarias par
 Teniendo en cuenta el tamaño del proyecto y la estructura del equipo, se ha decidido organizar el trabajo en **3 sprints**, cada uno de **1 semana de duración** (5 días laborales), lo que equivale a aproximadamente **3 semanas de desarrollo total**.
 
 ## 13. Definicion de la planificacion
-El proyecto **BeatSphere** se desarrollará siguiendo **Scrum** en **3 sprints**, con una duración de **1 semanas cada uno**. Cada sprint incluye fases de planificación, desarrollo, pruebas y revisión.
+# Planificación del Proyecto **BeatSphere**
 
-**Sprint 1 – Autenticación, cuentas y funcionalidades núcleo (Semana 1)**
+El proyecto **BeatSphere** se desarrollará siguiendo la metodología **Scrum** en **3 sprints**, con una duración de **1 semana cada uno**.  
+Cada sprint incluye las fases de **preparación, planificación, desarrollo, revisión y retrospectiva**.
 
-**Objetivo principal:** Asegurar el acceso, gestión de usuarios, pagos simulados y la carga/gestión de canciones (funcionalidad núcleo).
+---
 
-**Tareas principales:**
-* Registro y login con OAuth 2.0 (14h).
-* Roles de usuario (8h).
-* CAPTCHA en registro/login (2h).
-* CRUD de usuarios (14h).
-* Gestión de métodos de pago (9h).
-* CRUD de canciones (15,5h).
+## Sprint 1 – Cimientos y Seguridad (Semana 1)
 
-**Horas estimadas:** 62,5h
+**Objetivo principal:** Implantación de la infraestructura base y funciones críticas de seguridad/sesión.
 
-**Sprint 2 – Gestión de contenido y descubrimiento (Semana 2)**
+### Tareas principales
 
-**Objetivo principal:** Implementar CRUDs de contenido (artistas, álbumes) y las vistas de descubrimiento/búsqueda para que el catálogo sea navegable y filtrable.
+| **Épica** | **HU** | **Requisito** | **Horas** |
+|------------|--------|----------------|------------|
+| Épica 3 - Infraestructura, Microservicios y Extras | HU8 | Infraestructura y microservicios | 27.0 |
+| Épica 1 - Gestión de Usuarios y Autenticación | HU3 | Recuperación de credenciales y log-out | 18.5 |
+| Épica 1 - Gestión de Usuarios y Autenticación | HU4 | Gestión de métodos de pago | 12.0 |
+| **Total** |  |  | **57.5** |
 
-**Tareas principales:**
-* Log-out manual y automático (3h).
-* Formularios con validación básica (4h).
-* CRUD de artistas (14h).
-* CRUD de álbumes (14h).
-* Listado de canciones/álbumes (4h).
-* Historial de cambios (2,5h).
-* Marketplace (7h).
-* Búsqueda básica (8h).
-* Tendencias (6h).
+### Fases del sprint
+- **Preparación:** 1.0 h  
+- **Planificación:** 1.0 h  
+- **Desarrollo:** 57.5 h  
+- **Revisión:** 2.0 h  
+- **Retrospectiva:** 1.0 h  
 
-**Horas estimadas:** 62,5h
+** Total Sprint 1:** **62.5 h**
 
-**Sprint 3 – Infraestructura, métricas y engagement (Semana 3)**
+---
 
-**Objetivo principal:** Montar la base técnica necesaria para registrar actividad, recomendaciones y engagement; dejar la infraestructura lista para analítica y entrega de contenido.
+## Sprint 2 – Autenticación y Experiencia de Reproducción (Semana 2)
 
-**Tareas principales:**
-* Recuperación de credenciales (3,5h).
-* Breadcrumbs (1,5h).
-* Recomendaciones (7h).
-* Reproducción de audio (MP3) (2h).
-* Valoraciones (2,5h).
-* Comentarios en canciones/álbumes (2,5h).
-* Registro de reproducciones y likes (7h).
-* API Gateway (10,5h).
-* Base de datos PostgreSQL (9h).
-* Base de datos MongoDB (5h).
-* Newsletter (3h).
-* Accesibilidad avanzada (contraste, subtítulos, idioma) (9h).
+**Objetivo principal:** Login/social, protección, reproducción simulada y recomendaciones + logs mínimos.
 
-**Horas estimadas:** 62,5h
+### Tareas principales
 
-**Resumen de planificación:**
-| **Sprint**  | **Duración** | **Objetivo principal**                          | **Horas estimadas** |
-|-----------|----------------|-------------------------------------------------|---------------------|
-| Sprint 1  | 1 semana       | Autenticación, cuentas y funcionalidades núcleo | 62,5h               |
-| Sprint 2  | 1 semana       | Gestión de contenido y descubrimiento           | 62,5h               |
-| Sprint 3  | 1 semana       | Infraestructura, métricas y engagement          | 62,5h               |
-| **Total** | 3 semanas      | -                                               | 187,5h              |
+| **Épica** | **HU** | **Requisito** | **Horas** |
+|------------|--------|----------------|------------|
+| Épica 1 - Gestión de Usuarios y Autenticación | HU1 | Registro y login | 22.5 |
+| Épica 2 - Gestión de Contenido y Reproducción | HU7 | Reproducción y feedback | 22.5 |
+| Épica 3 - Infraestructura, Microservicios y Extras | HU9 | Historial de cambios | 9.5 |
+| Épica 3 - Infraestructura, Microservicios y Extras | HU10 | Funcionalidades extra (baja prioridad) | 3.0 |
+| **Total** |  |  | **57.5** |
+
+### Fases del sprint
+- **Preparación:** 1.0 h  
+- **Planificación:** 1.0 h  
+- **Desarrollo:** 57.5 h  
+- **Revisión:** 2.0 h  
+- **Retrospectiva:** 1.0 h  
+
+** Total Sprint 2:** **62.5 h**
+
+---
+
+## Sprint 3 – Contenido y Control de Acceso (Semana 3)
+
+**Objetivo principal:** CRUD de contenido, catálogo/búsqueda y gestión de roles/usuarios (administración).
+
+### Tareas principales
+
+| **Épica** | **HU** | **Requisito** | **Horas** |
+|------------|--------|----------------|------------|
+| Épica 2 - Gestión de Contenido y Reproducción | HU5 | CRUD de artistas, álbumes y canciones | 21.5 |
+| Épica 1 - Gestión de Usuarios y Autenticación | HU2 | Roles de usuario y CRUD de usuarios | 18.0 |
+| Épica 2 - Gestión de Contenido y Reproducción | HU6 | Listado, exploración y catálogo | 18.0 |
+| **Total** |  |  | **57.5** |
+
+### Fases del sprint
+- **Preparación:** 1.0 h  
+- **Planificación:** 1.0 h  
+- **Desarrollo:** 57.5 h  
+- **Revisión:** 2.0 h  
+- **Retrospectiva:** 1.0 h  
+
+** Total Sprint 3:** **62.5 h**
+
+---
+
+## Resumen de la planificación
+
+| **Sprint** | **Duración** | **Objetivo principal** | **Horas estimadas** |
+|-------------|---------------|-------------------------|----------------------|
+| Sprint 1 | 1 semana | Cimientos y Seguridad | 62.5 h |
+| Sprint 2 | 1 semana | Autenticación y Experiencia de Reproducción | 62.5 h |
+| Sprint 3 | 1 semana | Contenido y Control de Acceso | 62.5 h |
+| **Total** | **3 semanas** | — | **187.5 h** |
 
 ## 14. Aprovechamiento de recursos y plazos
+# Datos de partida del proyecto
+
+| **Concepto** | **Valor** |
+|---------------|------------|
+| Nº de miembros del equipo | 5 |
+| Horas disponibles por persona y día | 2,5 h |
+| Días por sprint | 5 |
+| Total horas disponibles por persona y sprint | 12,5 h |
+| Total equipo por sprint | 62,5 h |
+| Total sprints | 3 |
+| Duración total del proyecto | 3 semanas |
+| Total horas planificadas | 187,5 h |
+
+---
+
+## Cálculo del aprovechamiento de recursos
+
+**Fórmula:**
+
+\[
+Aprovechamiento (\%) = \frac{Horas\ disponibles\ totales}{Horas\ planificadas} \times 100
+\]
+
+**Cálculo:**
+
+\[
+Aprovechamiento (\%) = \frac{187,5}{(62,5 \times 3)} \times 100 = \frac{187,5}{187,5} \times 100 = 100\%
+\]
+
+---
+
+## Cálculo del aprovechamiento individual
+
+| **Rol / Miembro** | **Horas disponibles** | **Horas asignadas (estimadas)** | **Aprovechamiento (%)** |
+|--------------------|-----------------------|----------------------------------|---------------------------|
+| Product Owner (Javier Marcos) | 12,5 | 12,5 | 100 % |
+| Scrum Master (Hugo Ramos) | 12,5 | 12,5 | 100 % |
+| Dev 1 (Ismael Miguel) | 12,5 | 12,5 | 100 % |
+| Dev 2 (José David Alonso) | 12,5 | 12,5 | 100 % |
+| Dev 3 (Ismael Rodríguez) | 12,5 | 12,5 | 100 % |
+
+---
+
+## Aprovechamiento de plazos
+
+| **Sprint** | **Horas disponibles** | **Horas planificadas** | **Aprovechamiento (%)** |
+|-------------|-----------------------|--------------------------|---------------------------|
+| Sprint 1 | 62,5 | 62,5 | 100 % |
+| Sprint 2 | 62,5 | 62,5 | 100 % |
+| Sprint 3 | 62,5 | 62,5 | 100 % |
+| **Total** | **187,5** | **187,5** | **100 %** |
+
+---
+
+## Conclusión
+
+El aprovechamiento de recursos del equipo alcanza el **100 %** del tiempo disponible, sin sobrecargas ni tiempos muertos.  
+La planificación se ajusta al plazo total de **3 semanas**, distribuyendo la carga de trabajo de forma uniforme entre los tres sprints, lo que garantiza la **viabilidad temporal del proyecto**.
 
 ## 15. Calculo del coste del proyecto
-La estimación total del proyecto se basa en la suma de las horas necesarias para implementar todos los requisitos definidos. Además, se han tenido en cuenta los roles y responsabilidades del equipo para calcular un coste medio ponderado.
+# Estimación total del proyecto
 
-**Supuestos de coste por hora**
-| **Rol / Miembro**                                                                 | **Nº Personas** | **Coste por hora (€)** | **Función principal**                                           |
-|-------------------------------------------------------------------------------|--------------|--------------------|-------------------------------------------------------------|
-| Javier Marcos (Product Owner)                                             | 1            | 30                 | Define la visión del producto y gestiona el backlog.        |
-| Hugo Ramos (Scrum Master)                                                 | 1            | 26                 | Facilita la metodología Scrum y elimina impedimentos.       |
-| Ismael Miguel, José David Alonso e Ismael Rodríguez (Development Team)    | 3            | 25                 | Desarrollo, integración y pruebas del producto.             |
+La estimación total del proyecto se basa en la suma de las horas necesarias para implementar todos los requisitos definidos.  
+Además, se han tenido en cuenta los roles y responsabilidades del equipo para calcular un **coste medio ponderado**.
 
-Coste medio ponderado del equipo: 26 €/h (promedio redondeado).
+---
 
-**Cálculo general del coste total**
+## Supuestos de coste por hora
 
-187,5 h × 26 €/h = 4 875 €
+| **Rol / Miembro** | **Nº Personas** | **Coste por hora (€)** | **Función principal** |
+|--------------------|-----------------|------------------------|------------------------|
+| Javier Marcos (Product Owner) | 1 | 29 | Define la visión del producto y gestiona el backlog. |
+| Hugo Ramos (Scrum Master) | 1 | 26 | Facilita la metodología Scrum y elimina impedimentos. |
+| Ismael Miguel, José David Alonso e Ismael Rodríguez (Development Team) | 3 | 25 | Desarrollo, integración y pruebas del producto. |
 
-**Coste por Sprint**
-| **Sprint**                                                              | **Duración** | **Horas estimadas** | **Coste estimado (€)** |
-|-------------------------------------------------------------------------|-------------|------------------|--------------------|
-| Sprint 1 – Autenticación, cuentas y funcionalidades núcleo              | 1 semana    | 62,5 h           | 1 625 €            |
-| Sprint 2 – Gestión de contenido y descubrimiento                        | 1 semana    | 62,5 h           | 1 625 €            |
-| Sprint 3 – Infraestructura, métricas y *engagement*                     | 1 semana    | 62,5 h           | 1 625 €            |
-| **Total del proyecto**                                                  | 3 semanas   | 187,5 h          | 4 875 €            |
+**Coste medio ponderado del equipo:** **26 €/h** (promedio redondeado)
 
-**Costes adicionales (no técnicos)**
-| **Concepto**                                               | **Estimación (€)** | **Comentario**                       |
-|------------------------------------------------------------|----------------|------------------------------------------|
-| Herramientas y licencias (GitHub, hosting, API externas)   | 150            | Servicios externos y entornos de prueba  |
-| Gestión de proyecto y reuniones de revisión                | 200            | Product Owner y Scrum Master             |
-| Pruebas finales y documentación                            | 125            | QA y entregables finales                 |
-| **Subtotal extras**                                        | 475            | —                                        |
+---
 
-**Coste total estimado del proyecto**
+## Cálculo general del coste total
 
-4 875 € + 475 € = 5 350 €
+\[
+187,5\ h \times 26\ €/h = 4\ 875\ €
+\]
 
-**Resumen general**
-| **Concepto**                 | **Valor**                     |
-|------------------------------|-------------------------------|
-| Total de horas estimadas | 187,5 h                       |
-| Duración total           | 3 semanas (3 sprints)         |
-| Coste medio por hora     | 26 €/h                        |
-| Coste total de desarrollo | 4 875 €                       |
-| Costes adicionales       | 475 €                         |
-| Coste total del proyecto | ≈ 5 350 €                     |
+---
+
+## Coste por Sprint
+
+| **Sprint** | **Duración** | **Horas estimadas** | **Coste estimado (€)** |
+|-------------|--------------|----------------------|--------------------------|
+| Sprint 1 | 1 semana | 62,5 h | 1 625 € |
+| Sprint 2 | 1 semana | 62,5 h | 1 625 € |
+| Sprint 3 | 1 semana | 62,5 h | 1 625 € |
+| **Total del proyecto** | **3 semanas** | **187,5 h** | **4 875 €** |
+
+---
+
+## Resumen general
+
+| **Concepto** | **Valor** |
+|---------------|-----------|
+| Total de horas estimadas | 187,5 h |
+| Duración total | 3 semanas (3 sprints) |
+| Coste medio por hora | 26 €/h |
+| **Coste total del proyecto** | **4 875 €** |
 
 ## 16. Planificacion del trabajo grupal
+# Actas de reunión - Proyecto BeatSphere (GC05)
+
+---
+
+## Acta de reunión 24/09/2025
+
+**Fecha y hora:** 24 de septiembre de 2025, 17:30 – 19:30  
+**Duración:** 1 hora y 45 minutos  
+**Asistentes:**
+- Hugo Ramos López  
+- Ismael Miguel Martín  
+- Ismael Rodríguez Rico  
+- Javier Marcos Tobar  
+- José David Alonso Rodríguez  
+
+**Puntos tratados:**
+1. Revisión de la guía del *Trabajo 1 - Planificación* de la asignatura **Gestión de Proyectos Software**, con el fin de entender los apartados exigidos y su peso en la calificación.  
+2. Decisión del tema del proyecto: **BeatSphere**, una plataforma web para la gestión y distribución de música digital, vinculada con la asignatura **ASEE**.  
+3. Definición de la **estructura de la empresa simulada**, junto con su misión y visión.  
+4. Adopción de la metodología ágil **Scrum**, asignando los roles del equipo:  
+   - Javier Marcos → *Product Owner*  
+   - Hugo Ramos → *Scrum Master*  
+   - Resto del grupo → *Development Team*  
+5. Pendiente para la próxima reunión: redacción del modelo de desarrollo, definiciones de *Done* y *Ready*, identificación de interesados y planificación inicial de los sprints.
+
+---
+
+## Acta de reunión 01/10/2025
+
+**Fecha y hora:** 1 de octubre de 2025, 17:30 – 19:30  
+**Duración:** 2 horas  
+**Asistentes:**
+- Hugo Ramos López  
+- Ismael Miguel Martín  
+- Ismael Rodríguez Rico  
+- Javier Marcos Tobar  
+- José David Alonso Rodríguez  
+
+**Puntos tratados:**
+1. Redacción del apartado **“Identificación y definición del modelo del proceso de desarrollo”**, justificando el uso de Scrum por su flexibilidad y orientación al cliente.  
+2. Definición del **concepto de Ready**, estableciendo los requisitos para que una historia de usuario entre en un sprint.  
+3. Definición del **concepto de Done**, especificando los criterios para considerar una historia como completada.  
+4. Análisis de los **interesados (stakeholders)** del proyecto, clasificándolos y priorizándolos por su nivel de influencia.  
+5. Definición inicial de la **lista de requisitos del sistema**, agrupados por épicas: Gestión de Usuarios, Contenido e Infraestructura.  
+6. Aprobación del nivel de **granularidad de las historias de usuario (HU)**, adecuado para futuras estimaciones de esfuerzo.  
+7. **Reparto de tareas de redacción:**  
+   - Ismael Miguel y José David: revisión de requisitos.  
+   - Hugo y Javier: completado de la parte metodológica.  
+   - Ismael Rodríguez: formato del documento.
+
+---
+
+## Acta de reunión 08/10/2025
+
+**Fecha y hora:** 8 de octubre de 2025, 17:30 – 19:30  
+**Duración:** 2 horas  
+**Asistentes:**
+- Hugo Ramos López  
+- Ismael Miguel Martín  
+- Ismael Rodríguez Rico  
+- Javier Marcos Tobar  
+- José David Alonso Rodríguez  
+
+**Puntos tratados:**
+1. Cálculo del **esfuerzo del equipo**, incluyendo horas disponibles por persona y total por sprint.  
+2. **Estimación de tareas y requisitos**, con cálculo de horas por historia de usuario agrupadas por épicas.  
+3. **Planificación de los sprints**, definiendo tres bloques principales:  
+   - Sprint 1: Cimientos e infraestructura.  
+   - Sprint 2: Autenticación y experiencia del usuario.  
+   - Sprint 3: Contenido y gestión de roles.  
+4. **Cálculo del coste total del proyecto**, considerando el coste por hora de cada rol.  
+5. Acuerdo de realizar en la próxima sesión los **informes en ProjectLibre** para detallar los sprints.
+
+---
+
+## Acta de reunión 11/10/2025
+
+**Fecha y hora:** 11 de octubre de 2025, 10:00 – 13:00  
+**Duración:** 3 horas  
+**Asistentes:**
+- Hugo Ramos López  
+- Ismael Miguel Martín  
+- Ismael Rodríguez Rico  
+- Javier Marcos Tobar  
+- José David Alonso Rodríguez  
+
+**Puntos tratados:**
+1. Jornada dedicada a la **elaboración de informes en ProjectLibre** para la planificación del proyecto.  
+2. Creación de un **informe general** que muestra la visión global de los tres sprints y la distribución del esfuerzo total (187,5 horas).  
+3. Generación de un **informe detallado por épicas**, con las historias de usuario asignadas a cada sprint y su peso en horas, garantizando una carga equilibrada.  
+4. Elaboración de un **informe centrado en el Sprint 1**, con detalle de épicas, historias, tareas, tiempos y responsables.  
+5. **Revisión y ajuste final** de los informes para mantener la coherencia con el documento de planificación.
