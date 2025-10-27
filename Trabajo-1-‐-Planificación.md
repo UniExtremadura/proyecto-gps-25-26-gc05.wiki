@@ -369,18 +369,14 @@ La estimación total del proyecto se basa en la suma de las horas necesarias par
 Teniendo en cuenta el tamaño del proyecto y la estructura del equipo, se ha decidido organizar el trabajo en **3 sprints**, cada uno de **1 semana de duración** (5 días laborales), lo que equivale a aproximadamente **3 semanas de desarrollo total**.
 
 ## 13. Definicion de la planificacion
-# Planificación del Proyecto **BeatSphere**
-
 El proyecto **BeatSphere** se desarrollará siguiendo la metodología **Scrum** en **3 sprints**, con una duración de **1 semana cada uno**.  
 Cada sprint incluye las fases de **preparación, planificación, desarrollo, revisión y retrospectiva**.
 
----
-
-## Sprint 1 – Cimientos y Seguridad (Semana 1)
+### Sprint 1 – Cimientos y Seguridad (Semana 1)
 
 **Objetivo principal:** Implantación de la infraestructura base y funciones críticas de seguridad/sesión.
 
-### Tareas principales
+**Tareas principales**
 
 | **Épica** | **HU** | **Requisito** | **Horas** |
 |------------|--------|----------------|------------|
@@ -389,22 +385,20 @@ Cada sprint incluye las fases de **preparación, planificación, desarrollo, rev
 | Épica 1 - Gestión de Usuarios y Autenticación | HU4 | Gestión de métodos de pago | 12.0 |
 | **Total** |  |  | **57.5** |
 
-### Fases del sprint
-- **Preparación:** 1.0 h  
-- **Planificación:** 1.0 h  
-- **Desarrollo:** 57.5 h  
-- **Revisión:** 2.0 h  
-- **Retrospectiva:** 1.0 h  
+**Fases del sprint**
+- Preparación: 1.0 h  
+- Planificación: 1.0 h  
+- Desarrollo: 57.5 h  
+- Revisión: 2.0 h  
+- Retrospectiva: 1.0 h  
 
-** Total Sprint 1:** **62.5 h**
+**Total Sprint 1: 62.5 h**
 
----
-
-## Sprint 2 – Autenticación y Experiencia de Reproducción (Semana 2)
+### Sprint 2 – Autenticación y Experiencia de Reproducción (Semana 2)
 
 **Objetivo principal:** Login/social, protección, reproducción simulada y recomendaciones + logs mínimos.
 
-### Tareas principales
+**Tareas principales**
 
 | **Épica** | **HU** | **Requisito** | **Horas** |
 |------------|--------|----------------|------------|
@@ -414,22 +408,20 @@ Cada sprint incluye las fases de **preparación, planificación, desarrollo, rev
 | Épica 3 - Infraestructura, Microservicios y Extras | HU10 | Funcionalidades extra (baja prioridad) | 3.0 |
 | **Total** |  |  | **57.5** |
 
-### Fases del sprint
-- **Preparación:** 1.0 h  
-- **Planificación:** 1.0 h  
-- **Desarrollo:** 57.5 h  
-- **Revisión:** 2.0 h  
-- **Retrospectiva:** 1.0 h  
+**Fases del sprint**
+- Preparación: 1.0 h  
+- Planificación: 1.0 h  
+- Desarrollo: 57.5 h  
+- Revisión: 2.0 h  
+- Retrospectiva: 1.0 h  
 
-** Total Sprint 2:** **62.5 h**
+**Total Sprint 2: 62.5 h**
 
----
-
-## Sprint 3 – Contenido y Control de Acceso (Semana 3)
+### Sprint 3 – Contenido y Control de Acceso (Semana 3)
 
 **Objetivo principal:** CRUD de contenido, catálogo/búsqueda y gestión de roles/usuarios (administración).
 
-### Tareas principales
+**Tareas principales**
 
 | **Épica** | **HU** | **Requisito** | **Horas** |
 |------------|--------|----------------|------------|
@@ -438,18 +430,16 @@ Cada sprint incluye las fases de **preparación, planificación, desarrollo, rev
 | Épica 2 - Gestión de Contenido y Reproducción | HU6 | Listado, exploración y catálogo | 18.0 |
 | **Total** |  |  | **57.5** |
 
-### Fases del sprint
-- **Preparación:** 1.0 h  
-- **Planificación:** 1.0 h  
-- **Desarrollo:** 57.5 h  
-- **Revisión:** 2.0 h  
-- **Retrospectiva:** 1.0 h  
+**Fases del sprint**
+- Preparación: 1.0 h  
+- Planificación: 1.0 h  
+- Desarrollo: 57.5 h  
+- Revisión: 2.0 h  
+- Retrospectiva: 1.0 h  
 
-** Total Sprint 3:** **62.5 h**
+**Total Sprint 3: 62.5 h**
 
----
-
-## Resumen de la planificación
+**Resumen de la planificación**
 
 | **Sprint** | **Duración** | **Objetivo principal** | **Horas estimadas** |
 |-------------|---------------|-------------------------|----------------------|
@@ -459,7 +449,7 @@ Cada sprint incluye las fases de **preparación, planificación, desarrollo, rev
 | **Total** | **3 semanas** | — | **187.5 h** |
 
 ## 14. Aprovechamiento de recursos y plazos
-# Datos de partida del proyecto
+**Datos de partida del proyecto**
 
 | **Concepto** | **Valor** |
 |---------------|------------|
@@ -472,25 +462,11 @@ Cada sprint incluye las fases de **preparación, planificación, desarrollo, rev
 | Duración total del proyecto | 3 semanas |
 | Total horas planificadas | 187,5 h |
 
----
+**Cálculo del aprovechamiento de recursos**
 
-## Cálculo del aprovechamiento de recursos
+Aprovechamiento (%) = ((Horas disponibles totales)/(Horas planificadas)) x 100 = (187,5/(62,5 x 3)) x 100 = 100%
 
-**Fórmula:**
-
-\[
-Aprovechamiento (\%) = \frac{Horas\ disponibles\ totales}{Horas\ planificadas} \times 100
-\]
-
-**Cálculo:**
-
-\[
-Aprovechamiento (\%) = \frac{187,5}{(62,5 \times 3)} \times 100 = \frac{187,5}{187,5} \times 100 = 100\%
-\]
-
----
-
-## Cálculo del aprovechamiento individual
+**Cálculo del aprovechamiento individual**
 
 | **Rol / Miembro** | **Horas disponibles** | **Horas asignadas (estimadas)** | **Aprovechamiento (%)** |
 |--------------------|-----------------------|----------------------------------|---------------------------|
@@ -500,9 +476,7 @@ Aprovechamiento (\%) = \frac{187,5}{(62,5 \times 3)} \times 100 = \frac{187,5}{1
 | Dev 2 (José David Alonso) | 12,5 | 12,5 | 100 % |
 | Dev 3 (Ismael Rodríguez) | 12,5 | 12,5 | 100 % |
 
----
-
-## Aprovechamiento de plazos
+**Aprovechamiento de plazos**
 
 | **Sprint** | **Horas disponibles** | **Horas planificadas** | **Aprovechamiento (%)** |
 |-------------|-----------------------|--------------------------|---------------------------|
@@ -511,22 +485,16 @@ Aprovechamiento (\%) = \frac{187,5}{(62,5 \times 3)} \times 100 = \frac{187,5}{1
 | Sprint 3 | 62,5 | 62,5 | 100 % |
 | **Total** | **187,5** | **187,5** | **100 %** |
 
----
-
-## Conclusión
+**Conclusión**
 
 El aprovechamiento de recursos del equipo alcanza el **100 %** del tiempo disponible, sin sobrecargas ni tiempos muertos.  
 La planificación se ajusta al plazo total de **3 semanas**, distribuyendo la carga de trabajo de forma uniforme entre los tres sprints, lo que garantiza la **viabilidad temporal del proyecto**.
 
 ## 15. Calculo del coste del proyecto
-# Estimación total del proyecto
-
 La estimación total del proyecto se basa en la suma de las horas necesarias para implementar todos los requisitos definidos.  
 Además, se han tenido en cuenta los roles y responsabilidades del equipo para calcular un **coste medio ponderado**.
 
----
-
-## Supuestos de coste por hora
+**Supuestos de coste por hora**
 
 | **Rol / Miembro** | **Nº Personas** | **Coste por hora (€)** | **Función principal** |
 |--------------------|-----------------|------------------------|------------------------|
@@ -534,19 +502,12 @@ Además, se han tenido en cuenta los roles y responsabilidades del equipo para c
 | Hugo Ramos (Scrum Master) | 1 | 26 | Facilita la metodología Scrum y elimina impedimentos. |
 | Ismael Miguel, José David Alonso e Ismael Rodríguez (Development Team) | 3 | 25 | Desarrollo, integración y pruebas del producto. |
 
-**Coste medio ponderado del equipo:** **26 €/h** (promedio redondeado)
+Coste medio ponderado del equipo: 26 €/h (promedio redondeado)
 
----
+**Cálculo general del coste total**
+187,5h x 26€/h = 4875€
 
-## Cálculo general del coste total
-
-\[
-187,5\ h \times 26\ €/h = 4\ 875\ €
-\]
-
----
-
-## Coste por Sprint
+**Coste por Sprint**
 
 | **Sprint** | **Duración** | **Horas estimadas** | **Coste estimado (€)** |
 |-------------|--------------|----------------------|--------------------------|
@@ -555,9 +516,7 @@ Además, se han tenido en cuenta los roles y responsabilidades del equipo para c
 | Sprint 3 | 1 semana | 62,5 h | 1 625 € |
 | **Total del proyecto** | **3 semanas** | **187,5 h** | **4 875 €** |
 
----
-
-## Resumen general
+**Resumen general**
 
 | **Concepto** | **Valor** |
 |---------------|-----------|
@@ -567,11 +526,8 @@ Además, se han tenido en cuenta los roles y responsabilidades del equipo para c
 | **Coste total del proyecto** | **4 875 €** |
 
 ## 16. Planificacion del trabajo grupal
-# Actas de reunión - Proyecto BeatSphere (GC05)
 
----
-
-## Acta de reunión 24/09/2025
+### Acta de reunión 24/09/2025
 
 **Fecha y hora:** 24 de septiembre de 2025, 17:30 – 19:30  
 **Duración:** 1 hora y 45 minutos  
@@ -592,9 +548,7 @@ Además, se han tenido en cuenta los roles y responsabilidades del equipo para c
    - Resto del grupo → *Development Team*  
 5. Pendiente para la próxima reunión: redacción del modelo de desarrollo, definiciones de *Done* y *Ready*, identificación de interesados y planificación inicial de los sprints.
 
----
-
-## Acta de reunión 01/10/2025
+### Acta de reunión 01/10/2025
 
 **Fecha y hora:** 1 de octubre de 2025, 17:30 – 19:30  
 **Duración:** 2 horas  
@@ -617,9 +571,7 @@ Además, se han tenido en cuenta los roles y responsabilidades del equipo para c
    - Hugo y Javier: completado de la parte metodológica.  
    - Ismael Rodríguez: formato del documento.
 
----
-
-## Acta de reunión 08/10/2025
+### Acta de reunión 08/10/2025
 
 **Fecha y hora:** 8 de octubre de 2025, 17:30 – 19:30  
 **Duración:** 2 horas  
@@ -640,9 +592,7 @@ Además, se han tenido en cuenta los roles y responsabilidades del equipo para c
 4. **Cálculo del coste total del proyecto**, considerando el coste por hora de cada rol.  
 5. Acuerdo de realizar en la próxima sesión los **informes en ProjectLibre** para detallar los sprints.
 
----
-
-## Acta de reunión 11/10/2025
+### Acta de reunión 11/10/2025
 
 **Fecha y hora:** 11 de octubre de 2025, 10:00 – 13:00  
 **Duración:** 3 horas  
