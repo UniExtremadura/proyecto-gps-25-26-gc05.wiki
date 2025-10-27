@@ -55,8 +55,32 @@ La plataforma se concibe como un sistema modular, capaz de gestionar informació
 BeatSphere también integra aspectos de seguridad, privacidad y accesibilidad desde su diseño inicial, asegurando que las operaciones sensibles, como la autenticación de usuarios o la gestión de transacciones, se realicen de manera confiable. La navegación se estructura para que la interacción sea coherente y consistente, ofreciendo herramientas de búsqueda y filtrado que optimicen la localización y el acceso a la información dentro de la plataforma.
 
 BeatSphere se define como un sistema de software modular y orientado a la web, con un enfoque claro en la gestión de contenido musical, la interacción de los usuarios y la seguridad, sentando las bases para un desarrollo organizado, escalable y mantenible.
+
 ## 5. Definicion de Ready
+## Criterios mínimos para que una historia de usuario entre en un sprint
+
+| **Criterio**                     | **Descripción**                                                                 |
+|----------------------------------|---------------------------------------------------------------------------------|
+| **HU identificada y priorizada** | Tiene ID (HUx) y está ordenada en el backlog según su prioridad.                |
+| **Descripción clara y valor de negocio** | Explica qué aporta al usuario o al sistema.                            |
+| **Criterios de aceptación definidos** | Se conocen las condiciones que debe cumplir para considerarse completa. |
+| **Estimación realizada**         | El equipo ha consensuado el esfuerzo (horas o puntos de historia).             |
+| **Sin dependencias bloqueantes** | No depende de otras historias sin terminar.                                    |
+| **Aprobación del Product Owner** | El PO confirma que está lista para desarrollarse.                              |
+
 ## 6. Definicion de Done
+## Criterios para considerar una historia de usuario terminada
+
+| **Criterio**                     | **Descripción**                                                                 |
+|----------------------------------|---------------------------------------------------------------------------------|
+| **Desarrollo completado**        | Todo el código necesario está implementado.                                    |
+| **Pruebas superadas**            | Cumple los criterios de aceptación y pasa las pruebas básicas.                 |
+| **Integración correcta**         | El código se integra en el repositorio sin errores.                            |
+| **Revisión de código**           | Otro miembro del equipo valida los cambios.                                    |
+| **Validación del Product Owner** | El PO verifica que cumple el objetivo previsto.                                |
+| **Desplegado en entorno de pruebas** | Incluido en la demo del sprint y marcado como “Done”.                     |
+| **Sin errores críticos**         | No presenta fallos funcionales o de seguridad detectados.                       |
+
 ## 7. Identificacion de los interesados
 Antes de comenzar con la captura de requisitos se deben establecer los diferentes grupos de _stakeholders_ (grupos de interés) de nuestro proyecto. Para ello, hemos optado por utilizar una técnica de identificación sistemática de fuentes de requisitos, basada en captar interesados del proyecto siguiendo medidas de carácter general que suelen ser válidas para proyectos de este tipo.
 
@@ -93,47 +117,165 @@ Se debe atender a características positivas que puedan incluir otras plataforma
 Finalmente, se ha conseguido elaborar la lista de stakeholders del sistema a desarrollar. Teniendo en cuenta los requisitos que podamos obtener de estos y los que surjan en base a nuestra experiencia en proyectos anteriores, se procede a elaborar la lista de requisitos que deberá incluir el software final.
 
 ## 8. Definicion y granularidad de los requisitos
-**Sistema de Usuarios y Autenticación**
-* **Registro y login con OAuth 2.0:** Permite a los usuarios autenticarse con Google/Facebook.
-* **Roles de usuario:** Define permisos distintos (invitado, usuario registrado, músico).
-* **Log-out manual y automático:** Garantiza la seguridad y libera sesiones inactivas.
-* **Recuperación de credenciales:** Permite a los usuarios recuperar su cuenta de forma segura.
-* **CAPTCHA en registro/login:** Previene bots.
-* **Formularios con validación básica:** Muestra mensajes de error claros para guiar al usuario.
-* **CRUD de usuarios:** Crear y administrar datos básicos de un usuario.
+# Épica 1: Gestión de Usuarios y Autenticación
 
-**Gestión de Perfiles**
-* **Gestión de métodos de pago:** Guardado de token seguro (sin integrar pasarela real).
+## HU1. Registro y login
 
-**Gestión de Contenido Musical**
-* **CRUD de artistas**: Crear y administrar datos básicos de un artista.
-* **CRUD de álbumes:** Crear y modificar álbumes con portada y metadatos.
-* **CRUD de canciones:** Subida de archivo (MP3 mínimo), título, duración, género.
-* **Listado de canciones/álbumes:** Vista con información y portadas.
-* **Historial de cambios (solo registro):** Guardar modificaciones hechas en álbumes/canciones.
+**Criterios de aceptación:**
+- El usuario puede registrarse con correo, Google o Facebook.
+- Al introducir credenciales válidas, accede al sistema correctamente.
+- El sistema valida campos obligatorios y muestra errores adecuados.
+- El login se bloquea tras 5 intentos fallidos consecutivos.
 
-**Catálogo y Exploración**
-* **Marketplace:** Explorar música por género, artista, popularidad.
-* **Búsqueda básica:** Por palabras clave (nombre canción, artista o álbum).
-* **Breadcrumbs:** Mostrar al usuario dónde está en la navegación.
-* **Tendencias:** Lista de artistas emergentes.
+**Tareas:**
+- Configurar OAuth 2.0 con Google y Facebook.
+- Implementar endpoints de autenticación y callback.
+- Guardar tokens seguros en la base de datos.
+- Crear interfaz de login y registro con botones sociales.
+- Integrar Google reCAPTCHA v3 en login y registro.
+- Validar campos requeridos y mostrar mensajes de error.
+- Pruebas de flujo de autenticación.
 
-**Reproducción y Feedback**
-* **Recomendaciones:** Artistas y géneros más escuchados por un usuario.
-* **Reproducción de audio (MP3):** Escuchar música directamente en la web.
-* **Valoraciones:** Valorar canciones/álbumes.
-* **Comentarios en canciones/álbumes:** Añadir texto sobre canciones/álbumes.
-* **Registro de reproducciones:** Guardar actividad del usuario para estadísticas.
-* **Registro de likes:** Guardar preferencias de usuarios.
+---
 
-**Infraestructura y Microservicios**
-* **API Gateway:** Punto de acceso único al sistema.
-* **Base de datos PostgreSQL:** Usuarios y contenidos.
-* **Base de datos MongoDB:** Para recomendaciones.
+## HU2. Roles de usuario y CRUD de usuarios
 
-**Extras (baja prioridad)**
-* **Newsletter.**
-* **Accesibilidad avanzada (contraste, subtítulos, idioma).**
+**Criterios de aceptación:**
+- Solo un usuario con rol admin puede crear, editar o eliminar otros usuarios.
+- Los cambios se reflejan inmediatamente en la base de datos.
+- Los usuarios sin permisos reciben un mensaje de acceso denegado.
+
+**Tareas:**
+- Crear tabla/colección de roles y permisos.
+- Implementar middleware para control de acceso según rol.
+- Integrar verificación de rol en endpoints protegidos.
+- Crear UI de gestión de roles y usuarios (solo admin).
+- Endpoints REST: create/read/update/delete usuarios.
+- Validar campos (email único, rol válido).
+- Pruebas de seguridad y permisos.
+
+---
+
+## HU3. Recuperación de credenciales y log-out
+
+**Criterios de aceptación:**
+- Al solicitar “Olvidé mi contraseña”, se envía un correo con enlace válido durante 10 min.
+- El usuario puede cambiar su contraseña de forma segura.
+- El cierre de sesión elimina los tokens activos.
+
+**Tareas:**
+- Implementar “Olvidé mi contraseña”.
+- Enviar correo con enlace seguro de recuperación.
+- Validar token de recuperación y permitir cambio de contraseña.
+- Implementar endpoint de cierre de sesión y expiración de tokens.
+- UI: botón “Cerrar sesión”.
+- Pruebas de recuperación y expiración automática.
+
+---
+
+## HU4. Gestión de métodos de pago
+
+**Criterios de aceptación:**
+- El usuario puede registrar, editar o eliminar un método de pago simulado.
+- Se valida formato y fecha de caducidad.
+- Los datos se almacenan cifrados.
+
+**Tareas:**
+- Guardar tokens de manera segura (simulación).
+- UI de alta, edición y eliminación de métodos de pago.
+- Validación de datos (formato de tarjeta, fecha).
+
+---
+
+# Épica 2: Gestión de Contenido y Reproducción
+
+## HU5. CRUD de artistas, álbumes y canciones
+
+**Criterios de aceptación:**
+- Se pueden crear, editar y eliminar artistas, álbumes y canciones.
+- Cada canción pertenece a un álbum y un artista.
+- Los datos se guardan correctamente en la base de datos.
+
+**Tareas:**
+- Crear endpoints REST para artistas, álbumes y canciones.
+- Formularios de creación y edición.
+- Validar duplicados y formatos (imagen y MP3).
+- Relacionar canciones con álbumes.
+
+---
+
+## HU6. Listado, exploración y catálogo
+
+**Criterios de aceptación:**
+- El sistema muestra listados paginados y filtrables.
+- El usuario puede buscar por título, artista o álbum.
+- Las portadas y nombres se cargan sin errores visibles.
+
+**Tareas:**
+- Endpoint para listado de canciones/álbumes paginado.
+- Filtros.
+- UI de cuadrícula con portadas e información básica.
+- Implementar marketplace, búsqueda básica y breadcrumbs.
+- Endpoint y UI para tendencias de artistas.
+
+---
+
+## HU7. Reproducción y feedback
+
+**Criterios de aceptación:**
+- El usuario puede reproducir una canción sin cortes.
+- Los “likes” y reproducciones se registran correctamente.
+- El usuario puede dejar comentarios y ver los de otros.
+- Las recomendaciones se actualizan tras cada interacción.
+
+**Tareas:**
+- Simular reproducción de canciones.
+- Registrar reproducciones y likes en base de datos.
+- CRUD de valoraciones y comentarios, con moderación.
+- Integrar recomendaciones personalizadas con MongoDB.
+- Mostrar recomendaciones en la UI.
+
+---
+
+# Épica 3: Infraestructura, Microservicios y Extras
+
+## HU8. Infraestructura y microservicios
+
+**Criterios de aceptación:**
+- El sistema conecta correctamente con PostgreSQL y MongoDB.
+- El API Gateway enruta todas las peticiones sin errores.
+- Las variables de entorno se cargan de forma segura.
+
+**Tareas:**
+- Configurar API Gateway (punto de entrada único).
+- Configurar PostgreSQL para usuarios y contenido.
+- Configurar MongoDB para recomendaciones.
+- Variables de entorno y conexión segura.
+
+---
+
+## HU9. Historial de cambios
+
+**Criterios de aceptación:**
+- Cada modificación se registra con usuario, fecha y acción.
+- Los registros pueden consultarse desde la interfaz de administración.
+
+**Tareas:**
+- Crear tabla/colección de logs de modificaciones.
+- Registrar usuario y fecha del cambio.
+
+---
+
+## HU10. Funcionalidades extra (baja prioridad)
+
+**Criterios de aceptación:**
+- El formulario de newsletter se envía correctamente.
+- El usuario puede alternar idioma y contraste en la interfaz.
+
+**Tareas:**
+- Formulario de suscripción a newsletter.
+- Implementar accesibilidad avanzada: contraste, subtítulos y cambio de idioma.
+
 
 ## 9. Calculo del esfuerzo del equipo
 | **Longitud del Sprint** | **Días laborables** |
@@ -149,68 +291,86 @@ Finalmente, se ha conseguido elaborar la lista de stakeholders del sistema a des
 | Ismael Rodríguez Rico | 5 | 2,5 | 12,5 |
 
 ## 10. Priorizacion de los requisitos
-| Requisito | Prioridad (1-10) |
-|---|:---:|
-| Registro y login con OAuth 2.0 | 9 |
-| Roles de usuario | 8 |
-| Log-out manual y automático | 6 |
-| Recuperación de credenciales | 7 |
-| CAPTCHA en registro/login | 4 |
-| Formularios con validación básica | 8 |
-| Gestión de métodos de pago | 6 |
-| CRUD de usuarios | 9 |
-| CRUD de artistas | 9 |
-| CRUD de álbumes | 9 |
-| CRUD de canciones | 10 |
-| Listado de canciones/álbumes | 8 |
-| Historial de cambios | 5 |
-| Marketplace | 7 |
-| Búsqueda básica | 8 |
-| Breadcrumbs | 3 |
-| Tendencias | 6 |
-| Recomendaciones | 7 |
-| Reproducción de audio (MP3) | 4 |
-| Valoraciones | 5 |
-| Comentarios en canciones/álbumes | 5 |
-| Registro de reproducciones | 8 |
-| Registro de likes | 6 |
-| API Gateway | 7 |
-| Base de datos PostgreSQL | 9 |
-| Base de datos MongoDB | 5 |
-| Newsletter | 3 |
-| Accesibilidad avanzada (contraste, subtítulos, idioma) | 6 |
+## Priorización de Épicas y Historias de Usuario
+
+| **Épica** | **HU** | **Requisito** | **Prioridad** | **Justificación breve** |
+|------------|--------|----------------|----------------|---------------------------|
+| **Épica 1 – Gestión de Usuarios y Autenticación** | HU1 | Registro y login | 10 | Base de seguridad y acceso: sin esto no hay usuarios ni flujos protegidos. |
+|  | HU2 | Roles de usuario y CRUD de usuarios | 9 | Control de acceso necesario para protección y funciones administrativas. |
+|  | HU3 | Recuperación de credenciales y log-out | 9 | Experiencia y seguridad (recuperación + expiración de sesiones). |
+|  | HU4 | Gestión de métodos de pago | 6 | Importante si hay pagos; puede implementarse en segunda fase o como simulación segura. |
+| **Épica 2 – Gestión de Contenido y Reproducción** | HU5 | CRUD de artistas, álbumes y canciones | 10 | Núcleo funcional del producto (gestión de contenido). |
+|  | HU6 | Listado, exploración y catálogo | 9 | Experiencia de descubrimiento clave para retención de usuarios. |
+|  | HU7 | Reproducción y feedback | 10 | Funcionalidad central (reproducción, métricas y recomendaciones). |
+| **Épica 3 – Infraestructura, Microservicios y Extras** | HU8 | Infraestructura y microservicios | 10 | Fundación técnica (API Gateway, DBs, conexiones seguras) imprescindible para escalabilidad y seguridad. |
+|  | HU9 | Historial de cambios | 5 | Útil para auditoría, pero puede priorizarse tras las funcionalidades principales. |
+|  | HU10 | Funcionalidades extra (newsletter, accesibilidad avanzada) | 2 | Valor añadido; baja prioridad frente a autenticación, contenido e infraestructura. |
+
 
 ## 11. Estimacion de los requisitos
-| Requisito | Estimación (horas) |
-|---|---:|
-| Registro y login con OAuth 2.0 | 14h |
-| Roles de usuario | 8h |
-| Log-out manual y automático | 3h |
-| Recuperación de credenciales | 3,5h |
-| CAPTCHA en registro/login | 2h |
-| Formularios con validación básica | 4h |
-| CRUD de usuarios | 14h |
-| Gestión de métodos de pago | 9h |
-| CRUD de artistas | 14h |
-| CRUD de álbumes | 14h |
-| CRUD de canciones | 15,5h |
-| Listado de canciones/álbumes | 4h |
-| Historial de cambios | 2,5h |
-| Marketplace | 7h |
-| Búsqueda básica | 8h |
-| Breadcrumbs | 1,5h |
-| Tendencias | 6h |
-| Recomendaciones | 7h |
-| Reproducción de audio (MP3) | 2h |
-| Valoraciones | 2,5h |
-| Comentarios en canciones/álbumes | 2,5h |
-| Registro de reproducciones | 4h |
-| Registro de likes | 3h |
-| API Gateway | 10,5h |
-| Base de datos PostgreSQL | 9h |
-| Base de datos MongoDB | 5h |
-| Newsletter | 3h |
-| Accesibilidad avanzada (contraste, subtítulos, idioma) | 9h |
+# Estimación de tareas por Épica y HU
+
+| **Épica** | **HU** | **Tarea** | **Estimación (h)** |
+|------------|--------|------------|--------------------|
+| **Épica 1 - Gestión de Usuarios y Autenticación** | **HU1** | Configurar OAuth 2.0 con Google y Facebook | 4.0 |
+|  |  | Implementar endpoints de autenticación y callback | 4.0 |
+|  |  | Guardar tokens seguros en la base de datos | 3.0 |
+|  |  | Crear interfaz de login y registro con botones sociales | 4.0 |
+|  |  | Integrar Google reCAPTCHA v3 en login y registro | 2.5 |
+|  |  | Validar campos requeridos y mostrar mensajes de error | 2.0 |
+|  |  | Pruebas de flujo de autenticación | 3.0 |
+|  | **Subtotal HU1** |  | **22.5** |
+|  | **HU2** | Crear tabla/colección de roles y permisos | 2.5 |
+|  |  | Implementar middleware para control de acceso según rol | 3.0 |
+|  |  | Integrar verificación de rol en endpoints protegidos | 2.5 |
+|  |  | Crear UI de gestión de roles y usuarios (solo admin) | 3.5 |
+|  |  | Endpoints REST: create/read/update/delete usuarios | 3.0 |
+|  |  | Validar campos (email único, rol válido) | 2.0 |
+|  |  | Pruebas de seguridad y permisos | 1.5 |
+|  | **Subtotal HU2** |  | **18.0** |
+|  | **HU3** | Implementar “Olvidé mi contraseña” | 3.5 |
+|  |  | Enviar correo con enlace seguro de recuperación | 3.0 |
+|  |  | Validar token de recuperación y permitir cambio de contraseña | 4.0 |
+|  |  | Implementar endpoint de cierre de sesión y expiración de tokens | 4.0 |
+|  |  | UI: botón “Cerrar sesión” | 1.0 |
+|  |  | Pruebas de recuperación y expiración automática | 3.0 |
+|  | **Subtotal HU3** |  | **18.5** |
+|  | **HU4** | Guardar tokens de manera segura (simulación) | 5.0 |
+|  |  | UI de alta, edición y eliminación de métodos de pago | 5.0 |
+|  |  | Validación de datos (formato de tarjeta, fecha) | 2.0 |
+|  | **Subtotal HU4** |  | **12.0** |
+|  | **Subtotal Épica 1** |  | **71.0** |
+| **Épica 2 - Gestión de Contenido y Reproducción** | **HU5** | Crear endpoints REST para artistas, álbumes y canciones | 8.0 |
+|  |  | Formularios de creación y edición | 6.0 |
+|  |  | Validar duplicados y formatos (imagen y MP3) | 4.5 |
+|  |  | Relacionar canciones con álbumes | 3.0 |
+|  | **Subtotal HU5** |  | **21.5** |
+|  | **HU6** | Endpoint para listado de canciones/álbumes paginado | 5.0 |
+|  |  | Filtros | 3.5 |
+|  |  | UI de cuadrícula con portadas e información básica | 4.5 |
+|  |  | Implementar marketplace, búsqueda básica y breadcrumbs | 3.0 |
+|  |  | Endpoint y UI para tendencias de artistas | 2.0 |
+|  | **Subtotal HU6** |  | **18.0** |
+|  | **HU7** | Simular reproducción de canciones | 4.0 |
+|  |  | Registrar reproducciones y likes en base de datos | 5.0 |
+|  |  | CRUD de valoraciones y comentarios, con moderación | 6.0 |
+|  |  | Integrar recomendaciones personalizadas con MongoDB | 5.5 |
+|  |  | Mostrar recomendaciones en la UI | 2.0 |
+|  | **Subtotal HU7** |  | **22.5** |
+|  | **Subtotal Épica 2** |  | **62.0** |
+| **Épica 3 - Infraestructura, Microservicios y Extras** | **HU8** | Configurar API Gateway (punto de entrada único) | 8.0 |
+|  |  | Configurar PostgreSQL para usuarios y contenido | 7.0 |
+|  |  | Configurar MongoDB para recomendaciones | 6.0 |
+|  |  | Variables de entorno y conexión segura | 6.0 |
+|  | **Subtotal HU8** |  | **27.0** |
+|  | **HU9** | Crear tabla/colección de logs de modificaciones | 5.5 |
+|  |  | Registrar usuario y fecha del cambio | 4.0 |
+|  | **Subtotal HU9** |  | **9.5** |
+|  | **HU10** | Formulario de suscripción a newsletter | 1.0 |
+|  |  | Implementar accesibilidad avanzada: contraste, subtítulos y cambio de idioma (mínimo) | 2.0 |
+|  | **Subtotal HU10** |  | **3.0** |
+|  | **Subtotal Épica 3** |  | **39.5** |
+| **TOTAL GENERAL** |  |  | **172.5** |
 
 ## 12. Estimacion del proyecto
 La estimación total del proyecto se basa en la suma de las horas necesarias para implementar todos los requisitos definidos:
