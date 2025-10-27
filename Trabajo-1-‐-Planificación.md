@@ -337,4 +337,4 @@ Coste medio ponderado del equipo: 26 €/h (promedio redondeado).
 | Costes adicionales       | 475 €                         |
 | Coste total del proyecto | ≈ 5 350 €                     |
 
-16. Planificacion del trabajo grupal
+## 16. Planificacion del trabajo grupal
