@@ -1,22 +1,22 @@
 ## Índice
-1. [Definición de la empresa de desarrollo software](#1-definicion-de-la-empresa-de-desarrollo-software)  
-2. [Definición del equipo de trabajo](#2-definicion-del-equipo-de-trabajo)  
-3. [Identificación y definición del modelo del proceso de desarrollo a seguir](#3-identificacion-y-definicion-del-modelo-del-proceso-de-desarrollo-a-seguir)  
-4. [Definición de la idea o producto a desarrollar](#4-definicion-de-la-idea-o-producto-a-desarrollar) 
-5. [Definición de Ready](#5-definicion-de-ready) 
-6. [Definición de Done](#6-definicion-de-done)
-7. [Identificación de los interesados](#7-identificacion-de-los-interesados) 
-8. [Definición y granularidad de los requisitos](#8-definicion-y-granularidad-de-los-requisitos)   
-9. [Cálculo del esfuerzo del equipo](#9-calculo-del-esfuerzo-del-equipo)  
-10. [Priorización de los requisitos](#10-priorizacion-de-los-requisitos)  
-11. [Estimación de los requisitos](#11-estimacion-de-los-requisitos)  
-12. [Estimación del proyecto](#12-estimacion-del-proyecto)  
-13. [Definición de la planificación](#13-definicion-de-la-planificacion)  
+1. [Definición de la empresa de desarrollo software](#1-definición-de-la-empresa-de-desarrollo-software)  
+2. [Definición del equipo de trabajo](#2-definición-del-equipo-de-trabajo)  
+3. [Identificación y definición del modelo del proceso de desarrollo a seguir](#3-identificación-y-definición-del-modelo-del-proceso-de-desarrollo-a-seguir)  
+4. [Definición de la idea o producto a desarrollar](#4-definición-de-la-idea-o-producto-a-desarrollar) 
+5. [Definición de Ready](#5-definición-de-ready) 
+6. [Definición de Done](#6-definición-de-done)
+7. [Identificación de los interesados](#7-identificación-de-los-interesados) 
+8. [Definición y granularidad de los requisitos](#8-definición-y-granularidad-de-los-requisitos)   
+9. [Cálculo del esfuerzo del equipo](#9-cálculo-del-esfuerzo-del-equipo)  
+10. [Priorización de los requisitos](#10-priorización-de-los-requisitos)  
+11. [Estimación de los requisitos](#11-estimación-de-los-requisitos)  
+12. [Estimación del proyecto](#12-estimación-del-proyecto)  
+13. [Definición de la planificación](#13-definición-de-la-planificación)  
 14. [Aprovechamiento de recursos y plazos](#14-aprovechamiento-de-recursos-y-plazos)
-15. [Cálculo del coste del proyecto](#15-calculo-del-coste-del-proyecto)  
-16. [Planificación del trabajo grupal](#16-planificacion-del-trabajo-grupal)
+15. [Cálculo del coste del proyecto](#15-cálculo-del-coste-del-proyecto)  
+16. [Planificación del trabajo grupal](#16-planificación-del-trabajo-grupal)
 
-## 1. Definicion de la empresa de desarrollo software
+## 1. Definición de la empresa de desarrollo software
 Somos una empresa de software que nace con el propósito de **impulsar la transformación digital** de las organizaciones a través de soluciones tecnológicas innovadoras y accesibles. Conformada por un equipo compacto de cinco profesionales, nuestra estructura nos permite ser **ágiles, flexibles y altamente personalizados** en cada proyecto, manteniendo una cercanía real con nuestros clientes.
 
 Nos especializamos en el **desarrollo de aplicaciones web y móviles, sistemas de gestión empresarial y soluciones a medida** que optimizan procesos internos, mejoran la experiencia del usuario y potencian la competitividad en distintos sectores. Cada proyecto lo abordamos con una metodología ágil, lo que nos permite adaptarnos a cambios de manera rápida y entregar resultados de valor de forma constante.
@@ -27,7 +27,7 @@ Nuestra **misión** es desarrollar soluciones tecnológicas que hagan más efici
 
 Nuestra **visión** es convertirnos en un aliado estratégico para organizaciones que buscan innovar, consolidando nuestra presencia en el mercado local y expandiendo nuestros servicios a nivel internacional.
 
-## 2. Definicion del equipo de trabajo
+## 2. Definición del equipo de trabajo
 En nuestra empresa adoptamos la **metodología ágil Scrum** para gestionar los proyectos de desarrollo de software, lo que nos permite mantener un enfoque iterativo, adaptable y orientado a resultados.
 
 El equipo de trabajo está conformado de la siguiente manera:
@@ -47,7 +47,7 @@ Para el desarrollo de nuestros proyectos de software, hemos seleccionado **Scrum
 4. **Orientación al valor:** Cada funcionalidad desarrollada se prioriza según su valor para el negocio y el usuario final, garantizando que el producto entregue beneficios tangibles desde etapas tempranas del proyecto.  
 5. **Mejora continua:** Scrum facilita la identificación de áreas de mejora en el proceso de desarrollo, promoviendo un aprendizaje constante y la optimización de prácticas dentro del equipo.  
 
-## 4. Definicion de la idea o producto a desarrollar
+## 4. Definición de la idea o producto a desarrollar
 **BeatSphere** es una plataforma web para la gestión, exploración y distribución de música digital. Su objetivo principal es proporcionar un entorno seguro y estructurado donde diferentes tipos de usuarios (artistas, oyentes y visitantes) puedan interactuar con contenido musical de manera intuitiva, estableciendo roles y permisos claramente diferenciados según las necesidades de cada perfil.
 
 La plataforma se concibe como un sistema modular, capaz de gestionar información sobre canciones, álbumes y artistas, así como mantener un historial de cambios y soportar mecanismos de interacción social como valoraciones y comentarios. La arquitectura del software estará orientada a facilitar la escalabilidad y el mantenimiento, permitiendo futuras ampliaciones en funcionalidades, navegación y personalización de la experiencia de usuario.
@@ -56,7 +56,7 @@ BeatSphere también integra aspectos de seguridad, privacidad y accesibilidad de
 
 BeatSphere se define como un sistema de software modular y orientado a la web, con un enfoque claro en la gestión de contenido musical, la interacción de los usuarios y la seguridad, sentando las bases para un desarrollo organizado, escalable y mantenible.
 
-## 5. Definicion de Ready
+## 5. Definición de Ready
 Criterios mínimos para que una historia de usuario entre en un sprint
 
 | **Criterio**                     | **Descripción**                                                                 |
@@ -68,7 +68,7 @@ Criterios mínimos para que una historia de usuario entre en un sprint
 | **Sin dependencias bloqueantes** | No depende de otras historias sin terminar.                                    |
 | **Aprobación del Product Owner** | El PO confirma que está lista para desarrollarse.                              |
 
-## 6. Definicion de Done
+## 6. Definición de Done
 Criterios para considerar una historia de usuario terminada
 
 | **Criterio**                     | **Descripción**                                                                 |
@@ -81,7 +81,7 @@ Criterios para considerar una historia de usuario terminada
 | **Desplegado en entorno de pruebas** | Incluido en la demo del sprint y marcado como “Done”.                     |
 | **Sin errores críticos**         | No presenta fallos funcionales o de seguridad detectados.                       |
 
-## 7. Identificacion de los interesados
+## 7. Identificación de los interesados
 Antes de comenzar con la captura de requisitos se deben establecer los diferentes grupos de _stakeholders_ (grupos de interés) de nuestro proyecto. Para ello, hemos optado por utilizar una técnica de identificación sistemática de fuentes de requisitos, basada en captar interesados del proyecto siguiendo medidas de carácter general que suelen ser válidas para proyectos de este tipo.
 
 En primer lugar, hemos utilizado una _Checklist_ de interesados habituales, la cual suele darnos primeras aproximaciones de los posibles _stakeholders_ del sistema. La checklist genérica sería la siguiente:
@@ -116,7 +116,7 @@ Se debe atender a características positivas que puedan incluir otras plataforma
 
 Finalmente, se ha conseguido elaborar la lista de stakeholders del sistema a desarrollar. Teniendo en cuenta los requisitos que podamos obtener de estos y los que surjan en base a nuestra experiencia en proyectos anteriores, se procede a elaborar la lista de requisitos que deberá incluir el software final.
 
-## 8. Definicion y granularidad de los requisitos
+## 8. Definición y granularidad de los requisitos
 ### Épica 1: Gestión de Usuarios y Autenticación
 
 **HU1. Registro y login**
@@ -258,7 +258,7 @@ Tareas:
 - Formulario de suscripción a newsletter.
 - Implementar accesibilidad avanzada: contraste, subtítulos y cambio de idioma.
 
-## 9. Calculo del esfuerzo del equipo
+## 9. Cálculo del esfuerzo del equipo
 | **Longitud del Sprint** | **Días laborables** |
 |--------------------------|---------------------|
 | 1 semana | 5 días |
@@ -271,7 +271,7 @@ Tareas:
 | Hugo Ramos López | 5 | 2,5 | 12,5 |
 | Ismael Rodríguez Rico | 5 | 2,5 | 12,5 |
 
-## 10. Priorizacion de los requisitos
+## 10. Priorización de los requisitos
 
 | **Épica** | **HU** | **Requisito** | **Prioridad** | **Justificación breve** |
 |------------|--------|----------------|----------------|---------------------------|
@@ -287,7 +287,7 @@ Tareas:
 |  | HU10 | Funcionalidades extra (newsletter, accesibilidad avanzada) | 2 | Valor añadido; baja prioridad frente a autenticación, contenido e infraestructura. |
 
 
-## 11. Estimacion de los requisitos
+## 11. Estimación de los requisitos
 
 | **Épica** | **HU** | **Tarea** | **Estimación (h)** |
 |------------|--------|------------|--------------------|
@@ -351,7 +351,7 @@ Tareas:
 |  | **Subtotal Épica 3** |  | **39.5** |
 | **TOTAL GENERAL** |  |  | **172.5** |
 
-## 12. Estimacion del proyecto
+## 12. Estimación del proyecto
 La estimación total del proyecto se basa en la suma de las horas necesarias para implementar todos los requisitos definidos:
 
 **Total de horas estimadas:**
@@ -366,7 +366,7 @@ La estimación total del proyecto se basa en la suma de las horas necesarias par
 
 Teniendo en cuenta el tamaño del proyecto y la estructura del equipo, se ha decidido organizar el trabajo en **3 sprints**, cada uno de **1 semana de duración** (5 días laborales), lo que equivale a aproximadamente **3 semanas de desarrollo total**.
 
-## 13. Definicion de la planificacion
+## 13. Definición de la planificación
 El proyecto **BeatSphere** se desarrollará siguiendo la metodología **Scrum** en **3 sprints**, con una duración de **1 semana cada uno**.  
 Cada sprint incluye las fases de **preparación, planificación, desarrollo, revisión y retrospectiva**.
 
@@ -488,7 +488,7 @@ Aprovechamiento (%) = ((Horas disponibles totales)/(Horas planificadas)) x 100 =
 El aprovechamiento de recursos del equipo alcanza el **100 %** del tiempo disponible, sin sobrecargas ni tiempos muertos.  
 La planificación se ajusta al plazo total de **3 semanas**, distribuyendo la carga de trabajo de forma uniforme entre los tres sprints, lo que garantiza la **viabilidad temporal del proyecto**.
 
-## 15. Calculo del coste del proyecto
+## 15. Cálculo del coste del proyecto
 La estimación total del proyecto se basa en la suma de las horas necesarias para implementar todos los requisitos definidos.  
 Además, se han tenido en cuenta los roles y responsabilidades del equipo para calcular un **coste medio ponderado**.
 
@@ -524,7 +524,7 @@ Coste medio ponderado del equipo: 26 €/h (promedio redondeado)
 | Coste medio por hora | 26 €/h |
 | **Coste total del proyecto** | **4 875 €** |
 
-## 16. Planificacion del trabajo grupal
+## 16. Planificación del trabajo grupal
 
 ### Acta de reunión 24/09/2025
 Esta reunión ha sido realizada el día 24 de septiembre de 2025, en horario de tarde (17:30 – 19:30). Se cuenta con la presencia de todos los miembros del grupo GC05. Estos son:
