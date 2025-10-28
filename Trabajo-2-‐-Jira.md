@@ -21,7 +21,7 @@ En esta segunda práctica, el propósito no es desarrollar el producto, sino **t
 
 Este informe documenta el **proceso seguido para la configuración del proyecto en JIRA**, la **introducción y detalle de las tareas**, la **asignación de requisitos** entre los miembros del equipo y el **análisis del progreso** a partir de los informes que proporciona JIRA. Finalmente, se extraen las **conclusiones** sobre la utilidad de JIRA para la gestión ágil de proyectos.
 
-## 2. Proceso seguido para realizar la practica
+## 2. Proceso seguido para realizar la práctica
 
 A continuación se resume, de forma clara y concisa, el proceso que seguimos en JIRA para trasladar la planificación del Trabajo 1 y poner en marcha la gestión del proyecto **BeatSphere**.
 
@@ -64,7 +64,7 @@ A continuación se resume, de forma clara y concisa, el proceso que seguimos en 
 
 Con este proceso garantizamos que la estructura y prioridades definidas en la Práctica 1 quedaron reproducidas fielmente en JIRA, proporcionando trazabilidad, control horario y una asignación equilibrada de las tareas entre los miembros del equipo.
 
-## 3. Analisis de informe de Jira
+## 3. Análisis de informe de Jira
 
 ## 4. Conclusiones
 
