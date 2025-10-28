@@ -1,7 +1,7 @@
 ## Índice
 1. [Introducción](#1-introducción)
-2. [Proceso seguido para realizar la práctica](#2-proceso-seguido-para-realizar-la-practica)
-3. [Análisis de informe de Jira](#3-analisis-de-informe-de-Jira)
+2. [Proceso seguido para realizar la práctica](#2-proceso-seguido-para-realizar-la-práctica)
+3. [Análisis de informe de Jira](#3-análisis-de-informe-de-Jira)
 4. [Conclusiones](#4-conclusiones)
 5. [Planificación y organización del grupo](#5-planificación-y-organización-del-grupo)
 
