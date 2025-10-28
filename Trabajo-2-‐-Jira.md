@@ -1,10 +1,9 @@
 ## Índice
 1. [Introducción](#1-introducción)
-2. [Configuración inicial del entorno](#2-configuración-inicial-del-entorno)
-3. [Proceso seguido para realizar la práctica](#3-proceso-seguido-para-realizar-la-practica)
-4. [Análisis de informe de Jira](#4-analisis-de-informe-de-Jira)
-5. [Conclusiones](#5-conclusiones)
-6. [Planificación y organización del grupo](#6-planificación-y-organización-del-grupo)
+2. [Proceso seguido para realizar la práctica](#2-proceso-seguido-para-realizar-la-practica)
+3. [Análisis de informe de Jira](#3-analisis-de-informe-de-Jira)
+4. [Conclusiones](#4-conclusiones)
+5. [Planificación y organización del grupo](#5-planificación-y-organización-del-grupo)
 
 ## 1. Introducción
 
@@ -22,17 +21,7 @@ En esta segunda práctica, el propósito no es desarrollar el producto, sino **t
 
 Este informe documenta el **proceso seguido para la configuración del proyecto en JIRA**, la **introducción y detalle de las tareas**, la **asignación de requisitos** entre los miembros del equipo y el **análisis del progreso** a partir de los informes que proporciona JIRA. Finalmente, se extraen las **conclusiones** sobre la utilidad de JIRA para la gestión ágil de proyectos.
 
-## 2. Configuración inicial del entorno
-
-La puesta en marcha del proyecto en JIRA comenzó con la creación de la organización y del proyecto: ambos se denominaron `GC05-GPS25`, y la clave del proyecto se definió como `GC05` para mantener coherencia y facilitar la identificación de las incidencias. La elección de la plantilla recayó en **Scrum (Jira Software)**, ya que la planificación previa del proyecto *BeatSphere* está estructurada en sprints de una semana y la plantilla Scrum proporciona las vistas e informes más adecuados para el seguimiento ágil del progreso.
-
-Para garantizar trazabilidad y control desde el inicio, se definió una jerarquía de tipos de incidencia alineada con la documentación de la práctica: **Épicas** para las grandes áreas funcionales (por ejemplo, *Gestión de Usuarios y Autenticación*, *Gestión de Contenido y Reproducción*, *Infraestructura y Microservicios*), **Historias** para las HU (HU1..HU10) y **Tareas** para las tareas técnicas derivadas.
-
-Respecto a la estimación, dado que la planificación de la Práctica 1 utiliza horas, se decidió mantener **horas** como unidad de estimación en JIRA para preservar la trazabilidad entre la estimación original y la carga real. Se estableció una convención de etiquetas (Épica1, Sprint1, etc.) que permiten segmentar el backlog.
-
-La asignación de permisos siguió un esquema sencillo y apropiado para un equipo pequeño: Product Owner y Scrum Master actuaron como administradores del proyecto (capaces de configurar y modificar el proyecto) y los tres desarrolladores como miembros con permisos para crear, editar y mover incidencias dentro del proyecto. Se aplicó la regla práctica de que **cada incidencia sólo puede estar asignada a un único usuario**.
-
-## 3. Proceso seguido para realizar la practica
+## 2. Proceso seguido para realizar la practica
 
 A continuación se resume, de forma clara y concisa, el proceso que seguimos en JIRA para trasladar la planificación del Trabajo 1 y poner en marcha la gestión del proyecto **BeatSphere**.
 
@@ -75,11 +64,11 @@ A continuación se resume, de forma clara y concisa, el proceso que seguimos en 
 
 Con este proceso garantizamos que la estructura y prioridades definidas en la Práctica 1 quedaron reproducidas fielmente en JIRA, proporcionando trazabilidad, control horario y una asignación equilibrada de las tareas entre los miembros del equipo.
 
-## 4. Analisis de informe de Jira
+## 3. Analisis de informe de Jira
 
-## 5. Conclusiones
+## 4. Conclusiones
 
-## 6. Planificación y organización del grupo
+## 5. Planificación y organización del grupo
 
 A continuación se presentan las actas correspondientes a las reuniones realizadas durante la configuración y organización del proyecto en JIRA, en las cuales se documentan las decisiones, avances y tareas acordadas por el equipo GC05.
 
