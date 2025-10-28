@@ -1,7 +1,7 @@
 ## Índice
 1. [Introducción](#1-introduccion)
 2. [Configuración inicial del entorno](#2-configuracion-inicial-del-entorno)
-3. [Planificación y organización del grupo](#3-planificacion-y-organizacion-del-grupo)
+3. [Planificación y organización del grupo](#3-planificación-y-organización-del-grupo)
 
 ## 1. Introduccion
 
