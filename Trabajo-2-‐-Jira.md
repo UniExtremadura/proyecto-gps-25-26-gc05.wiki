@@ -66,7 +66,19 @@ Con este proceso garantizamos que la estructura y prioridades definidas en la Pr
 
 ## 3. Análisis de informe de Jira
 
+### Diagrama de flujo acumulado:
+
+<img width="1000" height="400" alt="image" src="https://github.com/user-attachments/assets/2d55ed55-abb1-489a-9eb9-72b5fdae6452" />
+
+Este diagrama muestra la evolución del total de actividades entre el **26 y el 28 de octubre**. Durante el intervalo inicial el número de actividades se mantiene estable en torno a **12–14**, y en la madrugada del **27 de octubre** se observa un **salto pronunciado** hasta aproximadamente **58–60 actividades** (entrada masiva de issues o volcado del backlog). A partir de ese pico el gráfico permanece relativamente estable con un leve crecimiento, si bien en la parte final del **28 de octubre** se aprecia un nuevo incremento que alcanza alrededor de **≈69–70 actividades**, lo que indica una entrada adicional de trabajo posterior al volcado inicial. Esta forma sugiere que la mayor parte del trabajo se formalizó en momentos concretos (grooming/volcado y una segunda carga posterior).
+
 ## 4. Conclusiones
+
+JIRA ha permitido **organizar y visualizar el trabajo de forma ágil y estructurada**, facilitando la gestión del proyecto y el seguimiento de cada fase de desarrollo. La **estructura de épicas, historias y tareas** ha contribuido a mantener una trazabilidad clara entre los distintos niveles del proyecto y a distribuir el trabajo de manera ordenada.
+
+La **carga horaria se mantuvo equilibrada** entre los cinco integrantes del grupo, permitiendo una colaboración fluida y un reparto justo de las responsabilidades.
+
+Además, la aplicación de los criterios **DoR (Definition of Ready)** y **DoD (Definition of Done)** resultó clave para asegurar la **calidad del trabajo** y mantener el control antes de marcar las tareas como completadas. En conjunto, la práctica sirvió para consolidar el uso de JIRA como una herramienta eficaz en la **gestión ágil de proyectos software**, reforzando la organización, la comunicación y la coordinación del equipo.
 
 ## 5. Planificación y organización del grupo
 
