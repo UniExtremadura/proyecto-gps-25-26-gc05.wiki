@@ -1,9 +1,9 @@
 ## Índice
-1. [Introducción](#1-introduccion)
-2. [Configuración inicial del entorno](#2-configuracion-inicial-del-entorno)
+1. [Introducción](#1-introducción)
+2. [Configuración inicial del entorno](#2-configuración-inicial-del-entorno)
 3. [Planificación y organización del grupo](#3-planificación-y-organización-del-grupo)
 
-## 1. Introduccion
+## 1. Introducción
 
 El presente informe corresponde al **Segundo Trabajo Práctico** de la asignatura *Gestión de Proyectos Software (GPS)*, cuyo objetivo principal es **gestionar el progreso del desarrollo de un proyecto software mediante la herramienta JIRA**.
 
@@ -19,7 +19,7 @@ En esta segunda práctica, el propósito no es desarrollar el producto, sino **t
 
 Este informe documenta el **proceso seguido para la configuración del proyecto en JIRA**, la **introducción y detalle de las tareas**, la **asignación de requisitos** entre los miembros del equipo y el **análisis del progreso** a partir de los informes que proporciona JIRA. Finalmente, se extraen las **conclusiones** sobre la utilidad de JIRA para la gestión ágil de proyectos.
 
-## 2. Configuracion inicial del entorno
+## 2. Configuración inicial del entorno
 
 La puesta en marcha del proyecto en JIRA comenzó con la creación de la organización y del proyecto: ambos se denominaron `GC05-GPS25`, y la clave del proyecto se definió como `GC05` para mantener coherencia y facilitar la identificación de las incidencias. La elección de la plantilla recayó en **Scrum (Jira Software)**, ya que la planificación previa del proyecto *BeatSphere* está estructurada en sprints de una semana y la plantilla Scrum proporciona las vistas e informes más adecuados para el seguimiento ágil del progreso.
 
