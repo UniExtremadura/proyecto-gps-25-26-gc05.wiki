@@ -1,7 +1,8 @@
 ## Índice
 1. [Introducción](#1-introducción)
 2. [Configuración inicial del entorno](#2-configuración-inicial-del-entorno)
-3. [Planificación y organización del grupo](#3-planificación-y-organización-del-grupo)
+3. [Proceso seguido para realizar la práctica](#3-proceso-seguido-para-realizar-la-practica)
+6. [Planificación y organización del grupo](#6-planificación-y-organización-del-grupo)
 
 ## 1. Introducción
 
@@ -29,7 +30,50 @@ Respecto a la estimación, dado que la planificación de la Práctica 1 utiliza 
 
 La asignación de permisos siguió un esquema sencillo y apropiado para un equipo pequeño: Product Owner y Scrum Master actuaron como administradores del proyecto (capaces de configurar y modificar el proyecto) y los tres desarrolladores como miembros con permisos para crear, editar y mover incidencias dentro del proyecto. Se aplicó la regla práctica de que **cada incidencia sólo puede estar asignada a un único usuario**.
 
-## 3. Planificación y organización del grupo
+## 3. Proceso seguido para realizar la practica
+
+A continuación se resume, de forma clara y concisa, el proceso que seguimos en JIRA para trasladar la planificación del Trabajo 1 y poner en marcha la gestión del proyecto **BeatSphere**.
+
+### Creación del proyecto:
+- Se creó la organización **`GC05-GPS25`** en Jira Cloud.  
+- Se configuró un **proyecto Scrum** con **Time Tracking** activado para registrar estimaciones y tiempo consumido.  
+- Se habilitaron las vistas principales: **Backlog**, **Tablero Scrum**, **Cronograma** e **Informes**.
+
+### Estructura del proyecto:
+- Se crearon **3 épicas** principales:  
+  - *Gestión de Usuarios y Autenticación*  
+  - *Gestión de Contenido y Reproducción*  
+  - *Infraestructura, Microservicios y Extras*  
+- Se añadieron **10 historias de usuario (HU1–HU10)** y se asociaron a sus respectivas épicas y sprints.  
+- Las **tareas** derivadas se registraron con **estimación en horas**, **start date** y **due date** siguiendo la planificación del Trabajo 1; cuando era necesario repartir trabajo se crearon **sub-tasks**.
+
+### Planificación de sprints
+- Sprints creados y contenidos según la planificación inicial:  
+  - **Sprint 1 (Infraestructura y seguridad):** HU8, HU3, HU4  
+  - **Sprint 2 (Autenticación y reproducción):** HU1, HU7, HU9, HU10  
+  - **Sprint 3 (Contenido y control de acceso):** HU2, HU5, HU6  
+- **Duración:** 1 semana por sprint.  
+
+### Gestión del progreso
+- Se crearon etiquetas para filtrado rápido: `Sprint1`, `Sprint2`, `Sprint3`, `Epica1`, `Epica2`, `Epica3`.  
+- Se documentaron y añadieron en JIRA los criterios **DoR (Definition of Ready)** y **DoD (Definition of Done)**.  
+- **Time Tracking** se usa para comparar estimación vs tiempo real (estimated hours vs time logged).  
+- Dependencias críticas se modelaron con enlaces (`blocks / is blocked by`) para respetar precedencias entre tareas (por ejemplo, infra → endpoints).
+
+### Asignación de tareas al equipo (lógica seguida)
+- **Principio de distribución equitativa:** cada miembro asumió aproximadamente **12,5 h por sprint** (≈ 37,5 h totales por persona), siguiendo la capacidad definida en la Práctica 1.  
+- **Una sola persona por incidencia:** cada tarea queda asignada a un único responsable; si el trabajo debe repartirse, se divide en **sub-tareas** con responsables individuales.
+- **Especialidad y roles:** se respetó la relación entre especialidad y responsabilidad (Product Owner para definición/priorización, Scrum Master para configuración y seguimiento, Developers para implementación técnica).  
+- **Capacidad y comprobación:** antes de fijar cada sprint se verificó que la suma de horas asignadas no excediese la capacidad del equipo en esa semana.
+
+### Datos resumen
+- **Total estimado del proyecto:** 187,5 h.  
+- **Horas por persona (total):** ≈ 37,5 h.  
+- **Horas por persona (por sprint):** ≈ 12,5 h. 
+
+Con este proceso garantizamos que la estructura y prioridades definidas en la Práctica 1 quedaron reproducidas fielmente en JIRA, proporcionando trazabilidad, control horario y una asignación equilibrada de las tareas entre los miembros del equipo.
+
+## 6. Planificación y organización del grupo
 
 A continuación se presentan las actas correspondientes a las reuniones realizadas durante la configuración y organización del proyecto en JIRA, en las cuales se documentan las decisiones, avances y tareas acordadas por el equipo GC05.
 
