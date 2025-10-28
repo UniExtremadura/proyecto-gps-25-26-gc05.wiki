@@ -1,6 +1,7 @@
 ## Índice
 1. [Introducción](#1-introduccion)
 2. [Configuración inicial del entorno](#2-configuracion-inicial-del-entorno)
+3. [Planificación y organización del grupo](#3-planificacion-y-organizacion-del-grupo)
 
 ## 1. Introduccion
 
@@ -28,3 +29,96 @@ Respecto a la estimación, dado que la planificación de la Práctica 1 utiliza 
 
 La asignación de permisos siguió un esquema sencillo y apropiado para un equipo pequeño: Product Owner y Scrum Master actuaron como administradores del proyecto (capaces de configurar y modificar el proyecto) y los tres desarrolladores como miembros con permisos para crear, editar y mover incidencias dentro del proyecto. Se aplicó la regla práctica de que **cada incidencia sólo puede estar asignada a un único usuario**.
 
+## 3. Planificacion y organizacion del grupo
+
+### Acta de reunión 15/10/2025
+
+Esta reunión fue realizada el miércoles 15 de octubre de 2025, en horario de tarde (17:30 – 19:30). Se contó con la presencia de todos los miembros del grupo GC05:
+
+Hugo Ramos López
+
+Ismael Miguel Martín
+
+Ismael Rodríguez Rico
+
+Javier Marcos Tobar
+
+José David Alonso Rodríguez
+
+Por consiguiente, quedan recogidos en esta acta los siguientes puntos discutidos durante la reunión:
+
+En primer lugar, el grupo creó sus cuentas en la herramienta Jira, con el objetivo de comenzar la gestión del proyecto dentro de un entorno ágil y profesional.
+A continuación, se dedicó parte de la sesión a explorar las funcionalidades principales de la plataforma, tales como la creación de proyectos, tableros de trabajo, tareas (issues), sprints y la asignación de responsables.
+Cada integrante practicó la creación y edición de tareas, con el fin de familiarizarse con el flujo de trabajo y entender cómo se aplican los principios de Scrum dentro de Jira.
+Finalmente, se dejó pendiente para la próxima sesión la importación de información desde ProjectLibre y la organización inicial del backlog del proyecto.
+
+Duración aproximada: **1 hora y 30 minutos**.
+
+### Acta de reunión 22/10/2025
+
+Esta reunión se realizó el miércoles 22 de octubre de 2025, en el horario habitual de clase (17:30 – 19:30), con la presencia de todos los miembros del grupo GC05:
+
+Hugo Ramos López
+
+Ismael Miguel Martín
+
+Ismael Rodríguez Rico
+
+Javier Marcos Tobar
+
+José David Alonso Rodríguez
+
+Por consiguiente, quedan recogidos en esta acta los siguientes puntos discutidos durante la sesión:
+
+En primer lugar, el equipo definió la estrategia de organización interna en Jira, acordando cómo se trasladaría la información contenida en los informes de ProjectLibre al nuevo entorno.
+Se planteó una estructura clara del Product Backlog, clasificando las historias de usuario por épicas y relacionándolas con los sprints previamente definidos.
+Durante la sesión, se procedió también a la asignación inicial de tareas a cada integrante del grupo, teniendo en cuenta las responsabilidades establecidas en la planificación anterior.
+Sin embargo, debido al tiempo limitado, no fue posible completar toda la carga de información ni la revisión de los vínculos entre tareas, por lo que se decidió continuar el trabajo en la siguiente reunión.
+
+Duración de la sesión: **2 horas**.
+
+Acta de reunión 27/10/2025
+
+Esta reunión tuvo lugar el lunes 27 de octubre de 2025, en horario de tarde (17:30 – 19:30), con la asistencia de todos los miembros del grupo GC05:
+
+Hugo Ramos López
+
+Ismael Miguel Martín
+
+Ismael Rodríguez Rico
+
+Javier Marcos Tobar
+
+José David Alonso Rodríguez
+
+Por consiguiente, quedan recogidos en esta acta los siguientes puntos discutidos durante la sesión:
+
+El equipo continuó con la migración completa de la información de los informes de ProjectLibre hacia Jira, incorporando las historias de usuario, tareas y subtareas en el backlog del proyecto.
+Posteriormente, se revisaron las fechas y dependencias entre tareas, asegurando que la planificación en Jira reflejara correctamente el orden y la coherencia del plan de desarrollo inicial.
+También se ajustaron las asignaciones de trabajo y las estimaciones de tiempo para que coincidieran con la carga de trabajo real de cada miembro.
+Finalmente, se dejó para el día siguiente la verificación final del proyecto y los últimos ajustes visuales en la herramienta.
+
+Duración de la sesión: 2 horas y 30 minutos.
+
+### Acta de reunión 28/10/2025
+
+Esta reunión se llevó a cabo el martes 28 de octubre de 2025, en horario de mañana (10 – 12). Todos los miembros del grupo GC05 estuvieron presentes:
+
+Hugo Ramos López
+
+Ismael Miguel Martín
+
+Ismael Rodríguez Rico
+
+Javier Marcos Tobar
+
+José David Alonso Rodríguez
+
+Por consiguiente, quedan recogidos en esta acta los siguientes puntos tratados durante la reunión:
+
+En esta sesión final, el grupo realizó una revisión completa del proyecto en Jira, comprobando la coherencia entre las historias de usuario, los sprints, las fechas y los responsables.
+Se efectuaron los últimos retoques visuales y organizativos, como la actualización de descripciones, etiquetas y prioridades de las tareas.
+Asimismo, se verificó que todos los elementos estuvieran correctamente vinculados y que el flujo de trabajo del proyecto reflejara las fases planificadas en entregas anteriores.
+Con esto, el grupo dio por finalizada la planificación del proyecto, quedando Jira como herramienta oficial para el seguimiento y gestión del desarrollo.
+
+Duración de la sesión: **2 horas**.
