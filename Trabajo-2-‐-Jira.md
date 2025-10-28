@@ -2,6 +2,8 @@
 1. [Introducción](#1-introducción)
 2. [Configuración inicial del entorno](#2-configuración-inicial-del-entorno)
 3. [Proceso seguido para realizar la práctica](#3-proceso-seguido-para-realizar-la-practica)
+4. [Análisis de informe de Jira](#4-analisis-de-informe-de-Jira)
+5. [Conclusiones](#5-conclusiones)
 6. [Planificación y organización del grupo](#6-planificación-y-organización-del-grupo)
 
 ## 1. Introducción
@@ -72,6 +74,10 @@ A continuación se resume, de forma clara y concisa, el proceso que seguimos en 
 - **Horas por persona (por sprint):** ≈ 12,5 h. 
 
 Con este proceso garantizamos que la estructura y prioridades definidas en la Práctica 1 quedaron reproducidas fielmente en JIRA, proporcionando trazabilidad, control horario y una asignación equilibrada de las tareas entre los miembros del equipo.
+
+## 4. Analisis de informe de Jira
+
+## 5. Conclusiones
 
 ## 6. Planificación y organización del grupo
 
