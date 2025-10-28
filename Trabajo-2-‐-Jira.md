@@ -1,5 +1,5 @@
 ## Índice
-1. [Introducción](#1introduccion)
+1. [Introducción](#1-introduccion)
 
 ## 1. Introduccion
 
