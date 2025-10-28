@@ -36,7 +36,7 @@ El equipo de trabajo está conformado de la siguiente manera:
 - **Hugo Ramos (Scrum Master):** Facilita la aplicación de la metodología, elimina impedimentos y asegura que el equipo trabaje de manera eficiente bajo los principios ágiles.  
 - **Ismael Miguel, José David Alonso e Ismael Rodríguez (Development Team):** Conformado por profesionales multidisciplinarios que se encargan de diseñar, desarrollar, probar e implementar las soluciones. En nuestro caso, el equipo está integrado por 3 personas que colaboran estrechamente para cubrir todas las etapas técnicas del proyecto.  
 
-## 3. Identificacion y definicion del modelo del proceso de desarrollo a seguir
+## 3. Identificación y definición del modelo del proceso de desarrollo a seguir
 Para el desarrollo de nuestros proyectos de software, hemos seleccionado **Scrum**, un modelo ágil de gestión y desarrollo de proyectos, como base de nuestro proceso de trabajo. Este modelo se adapta perfectamente a nuestro tamaño de equipo y a la necesidad de **entregar soluciones rápidas, flexibles y centradas en el cliente.**
 
 **Motivos de elección del modelo Scrum:**
