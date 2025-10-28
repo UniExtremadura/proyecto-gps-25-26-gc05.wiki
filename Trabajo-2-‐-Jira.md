@@ -77,7 +77,7 @@ Sin embargo, debido al tiempo limitado, no fue posible completar toda la carga d
 
 Duración de la sesión: **2 horas**.
 
-Acta de reunión 27/10/2025
+### Acta de reunión 27/10/2025
 
 Esta reunión tuvo lugar el lunes 27 de octubre de 2025, en horario de tarde (17:30 – 19:30), con la asistencia de todos los miembros del grupo GC05:
 
@@ -98,7 +98,7 @@ Posteriormente, se revisaron las fechas y dependencias entre tareas, asegurando 
 También se ajustaron las asignaciones de trabajo y las estimaciones de tiempo para que coincidieran con la carga de trabajo real de cada miembro.
 Finalmente, se dejó para el día siguiente la verificación final del proyecto y los últimos ajustes visuales en la herramienta.
 
-Duración de la sesión: 2 horas y 30 minutos.
+Duración de la sesión: **2 horas y 30 minutos**.
 
 ### Acta de reunión 28/10/2025
 
