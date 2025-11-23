@@ -33,7 +33,58 @@ Durante la fase de implementación e integración del Sprint, el equipo se enfre
 **Solución Técnica:** Se implementó comunicación entre servicios (Service-to-Service). El servicio SubscriptionService en el backend de Contenidos actúa como un cliente HTTP utilizando RestTemplate, realizando una petición transparente al Microservicio de Usuarios para obtener los datos y agregarlos a la respuesta final, desacoplando así las bases de datos.
 
 ## 3. Gráficos de Seguimiento de JIRA
-Para monitorizar el flujo de trabajo y la entrada de requisitos en el sistema, hemos utilizado las herramientas de reporte nativas de JIRA. A continuación, se muestra el Diagrama de Flujo Acumulado correspondiente a la fase inicial de planificación y carga del Backlog.
+Para monitorizar el flujo de trabajo y la entrada de requisitos en el sistema, hemos utilizado las herramientas de reporte nativas de JIRA. A continuación, se muestran los diagramas y gráficas.
+
+### Diagrama de flujo acumulado inicialmente:
+
+<img width="1000" height="500" alt="image" src="https://github.com/user-attachments/assets/2d55ed55-abb1-489a-9eb9-72b5fdae6452" />
+
+### Diagrama de flujo acumulado actualmente:
+
+<img width="1000" height="500" alt="image" src="https://github.com/user-attachments/assets/e29f015b-f02a-45a7-b4b6-4ecc73c79440" />
+
+### Explicación de los diagramas de flujo acumulado:
+- **Diagrama Inicial (Planificación):** Muestra una forma de "escalón". Todo es color violeta (To Do) porque refleja la carga masiva de trabajo al inicio del proyecto (Backlog Grooming). No hay avance, solo definición de alcance.
+
+- **Diagrama Final (Ejecución):** Mantiene la forma inicial pero añade un crecimiento exponencial de las áreas verde (Done) y azul (In Progress) al final del periodo. Esto evidencia que el trabajo se realizó y se cerró masivamente durante la fase de integración final, cumpliendo con el objetivo de terminar todas las tareas.
+
+### Gráfica de trabajo hecho en el Sprint 1:
+
+<img width="1000" height="500" alt="image" src="https://github.com/user-attachments/assets/436b25a7-d5e6-4561-a2ac-dcf6958067a6" />
+
+### Gráfica de trabajo hecho en el Sprint 2:
+
+<img width="1000" height="500" alt="image" src="https://github.com/user-attachments/assets/121f0d45-1a0a-40de-8a30-11bec9479858" />
+
+### Gráfica de trabajo hecho en el Sprint 3:
+
+<img width="1000" height="500" alt="image" src="https://github.com/user-attachments/assets/ba5530a2-9e03-43dd-8ea8-d87400ef6329" />
+
+### Explicación de las gráficas de trabajo hecho:
+- **Sprint 1 (Infraestructura):** Muestra un inicio lento debido a tareas de investigación. El salto vertical final refleja la actualización acumulada de tareas en JIRA tras la revisión, alcanzando el objetivo de 57.5h.
+
+- **Sprint 2 (Login y Social):** Repite el patrón de cierre masivo al final, coincidiendo con el desbloqueo de los problemas de integración (CORS y JWT). Se completó el 100% del alcance.
+
+- **Sprint 3 (Contenidos):** Presenta una desviación mayor por el hotfix de base de datos. La recuperación abrupta final evidencia el esfuerzo intensivo de integración Frontend-Backend para cumplir el plazo límite.
+
+### Gráfica de trabajo pendiente en el sprint 1:
+
+<img width="1000" height="500" alt="image" src="https://github.com/user-attachments/assets/54e25f4c-c32e-472a-82d6-27952acb7bd9" />
+
+### Gráfica de trabajo pendiente en el sprint 2:
+
+<img width="1000" height="500" alt="image" src="https://github.com/user-attachments/assets/1f5ed331-87fc-4586-b93c-fb66c5e697b7" />
+
+### Gráfica de trabajo pendiente en el sprint 3:
+
+<img width="1000" height="500" alt="image" src="https://github.com/user-attachments/assets/987fdcf4-c432-48b6-8ed5-aafe39e9937f" />
+
+### Explicación de las gráficas de trabajo pendiente:
+- **Sprint 1 - Infraestructura:** La línea de trabajo restante se mantiene horizontal, cerrándose la mayoría de tareas (17 aprox.) fuera de plazo (21-23 nov). Esto indica que el desarrollo técnico avanzó, pero la actualización en JIRA se pospuso hasta la integración final .
+
+- **Sprint 2 - Login y Social:** Muestra una caída vertical a cero el 23 de noviembre. Confirma el trabajo en ramas locales (feature/) sin integración continua en develop durante la semana, resolviéndose todo en un evento único de sincronización .
+
+- **Sprint 3 - Contenidos:** Afectado por el bloqueo del hotfix. Las tareas se acumularon en progreso y se cerraron en cascada el 23 de noviembre tras resolver la incidencia de base de datos .
 
 ## 4. Actas de Reunión
 A continuación, se presentan las actas correspondientes a las reuniones realizadas durante la fase de desarrollo, implementación e integración del proyecto en JIRA y Git, en las cuales se documentan las decisiones técnicas, la resolución de incidencias y el cierre de tareas acordadas por el equipo GC05.
