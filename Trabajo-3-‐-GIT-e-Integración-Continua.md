@@ -1,7 +1,8 @@
 ## Índice
 1. [Introducción](#1-introducción)  
 2. [Problemas Encontrados y Soluciones Técnicas](#2-problemas-encontrados-y-soluciones-técnicas)
-3. [Actas de Reunión](#3-actas-de-reunión)
+3. [Gráficos de Seguimiento de JIRA](#3-gráficos-de-seguimiento-de-jira)
+4. [Actas de Reunión](#4-actas-de-reunión)
 
 ## 1. Introducción
 En este documento presentamos todo el trabajo técnico y de gestión que hemos realizado para el proyecto UnderSounds durante esta tercera práctica. El objetivo principal ha sido profesionalizar nuestro flujo de trabajo, conectando la planificación que teníamos en JIRA con el desarrollo real del código mediante Gitflow y un sistema de Integración Continua.
@@ -31,7 +32,7 @@ Durante la fase de implementación e integración del Sprint, el equipo se enfre
 
 **Solución Técnica:** Se implementó comunicación entre servicios (Service-to-Service). El servicio SubscriptionService en el backend de Contenidos actúa como un cliente HTTP utilizando RestTemplate, realizando una petición transparente al Microservicio de Usuarios para obtener los datos y agregarlos a la respuesta final, desacoplando así las bases de datos.
 
-## 3. Actas de Reunión
+## 4. Actas de Reunión
 A continuación, se presentan las actas correspondientes a las reuniones realizadas durante la fase de desarrollo, implementación e integración del proyecto en JIRA y Git, en las cuales se documentan las decisiones técnicas, la resolución de incidencias y el cierre de tareas acordadas por el equipo GC05.
 
 ### Acta de reunión 29/10/2025
