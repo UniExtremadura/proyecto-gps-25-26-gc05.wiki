@@ -32,6 +32,9 @@ Durante la fase de implementación e integración del Sprint, el equipo se enfre
 
 **Solución Técnica:** Se implementó comunicación entre servicios (Service-to-Service). El servicio SubscriptionService en el backend de Contenidos actúa como un cliente HTTP utilizando RestTemplate, realizando una petición transparente al Microservicio de Usuarios para obtener los datos y agregarlos a la respuesta final, desacoplando así las bases de datos.
 
+## 3. Gráficos de Seguimiento de JIRA
+Para monitorizar el flujo de trabajo y la entrada de requisitos en el sistema, hemos utilizado las herramientas de reporte nativas de JIRA. A continuación, se muestra el Diagrama de Flujo Acumulado correspondiente a la fase inicial de planificación y carga del Backlog.
+
 ## 4. Actas de Reunión
 A continuación, se presentan las actas correspondientes a las reuniones realizadas durante la fase de desarrollo, implementación e integración del proyecto en JIRA y Git, en las cuales se documentan las decisiones técnicas, la resolución de incidencias y el cierre de tareas acordadas por el equipo GC05.
 
@@ -48,7 +51,7 @@ Por consiguiente, quedan recogidos en esta acta los siguientes puntos discutidos
 
 En primer lugar, el equipo estableció el entorno de desarrollo colaborativo, inicializando el repositorio Git y configurando las ramas principales (main y develop) bajo la metodología Gitflow, además de definir las reglas de protección de ramas. A continuación, se procedió al reparto técnico de los microservicios según la especialización acordada: Javier Marcos y Hugo Ramos asumieron el desarrollo del microservicio de Usuarios y seguridad; Ismael Rodríguez se encargó del microservicio de Contenidos; José David Alonso tomó la responsabilidad del servicio de Recomendaciones; e Ismael Miguel fue asignado a la configuración transversal de las Bases de Datos y el API Gateway. Finalmente, se crearon las tareas correspondientes en JIRA, moviéndolas al estado "In Progress", y se configuraron los entornos locales de Docker para comenzar la implementación.
 
-Duración aproximada: 2 horas.
+**Duración aproximada: 2 horas.**
 
 ### Acta de reunión 05/11/2025
 Esta reunión se realizó el miércoles 5 de noviembre de 2025, en horario de clase (17:30 – 19:30), con la presencia de todos los miembros del grupo GC05:
@@ -63,7 +66,7 @@ Por consiguiente, quedan recogidos en esta acta los siguientes puntos discutidos
 
 En primer lugar, se revisó el estado de los backends. Javier y Hugo presentaron los avances en la autenticación JWT, mientras que Ismael Rodríguez mostró los endpoints CRUD de contenidos ya funcionales. Por su parte, Ismael Miguel confirmó la correcta conexión del API Gateway con los puertos de los servicios. A continuación, el equipo decidió comenzar el desarrollo colaborativo del Frontend (React); se acordó una estructura de componentes compartida para que todos pudieran trabajar en paralelo en las vistas (Login, Marketplace y Perfil) sin generar conflictos. Finalmente, se detectaron las primeras discrepancias entre los modelos de datos de los distintos microservicios, acordando realizar una revisión de los contratos de interfaz para la siguiente sesión.
 
-Duración de la sesión: 2 horas.
+**Duración de la sesión: 2 horas.**
 
 ### Acta de reunión 12/11/2025
 Esta reunión tuvo lugar el miércoles 12 de noviembre de 2025, en horario de clase (17:30 – 19:30), con la asistencia de todos los miembros del grupo GC05:
@@ -78,7 +81,7 @@ Por consiguiente, quedan recogidos en esta acta los siguientes puntos discutidos
 
 El equipo abordó una incidencia crítica de integración: la incompatibilidad de los IDs (UUID vs Long) entre los servicios de Usuarios y Contenidos. Ismael Rodríguez propuso y lideró la creación de una rama hotfix para refactorizar la base de datos, mientras Ismael Miguel ajustaba las configuraciones de PostgreSQL y José David adaptaba el servicio de recomendaciones al nuevo esquema. Posteriormente, se realizaron las pruebas de integración del Frontend, verificando que la comunicación entre el cliente y el Gateway funcionaba correctamente. Finalmente, tras resolver el bloqueo, se procedió a fusionar las ramas de características (features) en la rama develop, verificando que el pipeline de Integración Continua (CI) pasaba exitosamente todos los tests.
 
-Duración de la sesión: 2 horas y 30 minutos.
+**Duración de la sesión: 2 horas y 30 minutos.**
 
 ### Acta de reunión 19/11/2025
 Esta reunión se llevó a cabo el miércoles 19 de noviembre de 2025, en horario de clase (17:30 – 19:30). Todos los miembros del grupo GC05 estuvieron presentes:
@@ -93,4 +96,4 @@ Por consiguiente, quedan recogidos en esta acta los siguientes puntos tratados d
 
 En esta sesión final, el grupo realizó una revisión exhaustiva de la versión candidata en la rama develop, validando el flujo completo de la aplicación: desde el registro de usuarios (implementado por Javier y Hugo) hasta la reproducción de música y filtrado (implementado por Ismael R. y todo el equipo en el frontend). Posteriormente, se ejecutó el merge final a la rama main, generando la versión de producción del proyecto. Asimismo, se actualizó el estado de todas las tareas en JIRA a "Done", asegurando que el tiempo reportado coincidiera con el esfuerzo real invertido. Finalmente, el grupo dio por concluida la práctica, procediendo a la redacción de la documentación final en la Wiki y la recopilación de las métricas del proyecto.
 
-Duración de la sesión: 2 horas.
+**Duración de la sesión: 2 horas.**
