@@ -62,9 +62,14 @@ En esta práctica, me he centrado en el Microservicio de Usuarios, con el objeti
 
 ## Resultados Obtenidos
 
-| Antes | Después |
-| :---: | :---: |
-| *(Insertar imagen del Failed)* | *(Insertar imagen del Passed)* |
+**Antes de solucionar issues con  SonarCloud**
+
+*<img width="1000" height="400" alt="image" src="https://github.com/user-attachments/assets/ffe5f126-be90-4abb-8cab-2c61c57b5579" />*
+
+
+**Después de solucionar issues con  SonarCloud**
+
+*<img width="1000" height="400" alt="image" src="https://github.com/user-attachments/assets/4af8a8e3-bf0e-4e9f-99bb-67f019606161" />*
 
 ## Enlaces útiles
 
