@@ -74,6 +74,6 @@ En esta práctica, me he centrado en el Microservicio de Usuarios, con el objeti
 ## Enlaces útiles
 
 * [Repositorio de Github (Fork)](https://github.com/IsmaelMM13/proyecto-gps-25-26-gc05-fork.git)
-* [SonarCloud (inicio)](https://sonarcloud.io/project/overview?id=IsmaelMM13_proyecto-gps-25-26-gc05-fork)
+* [SonarCloud (Inicio)](https://sonarcloud.io/project/overview?id=IsmaelMM13_proyecto-gps-25-26-gc05-fork)
 * [SonarCloud (Activity)](https://sonarcloud.io/project/activity?id=IsmaelMM13_proyecto-gps-25-26-gc05-fork)
 * [SonarCloud (Fixed Issues)](https://sonarcloud.io/project/issues?id=IsmaelMM13_proyecto-gps-25-26-gc05-fork)
