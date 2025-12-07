@@ -74,3 +74,8 @@ Tras el primer análisis, SonarCloud detectó varios Code Smells. Se procedió a
 **Solución:** Se realizó una limpieza de imports en las clases afectadas (UsersApiController, AlbumService...) para mantener el código limpio.
 
 ## 5. Resultados Finales
+<img width="1100" height="500" alt="image" src="https://github.com/user-attachments/assets/a3f372c4-2921-44f1-9702-337eb47229cd" />
+
+La gráfica de actividad en SonarCloud muestra una mejora tangible en la salud del código. El punto de inflexión registrado el 3 de diciembre a las 23:46 marca el momento en el que se fusionaron las correcciones de Code Smells en la rama principal.
+
+**Impacto visual:** La curva de "Issues" experimenta un descenso claro, pasando de 109 incidencias detectadas inicialmente a 96 tras la refactorización.
