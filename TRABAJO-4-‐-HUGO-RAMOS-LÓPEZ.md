@@ -1,4 +1,4 @@
-# **Práctica 4: Microservicio de Usuarios**
+# **Trabajo 4: Microservicio de Usuarios**
 
 ### Autor: Hugo Ramos López
 
@@ -121,7 +121,7 @@ En esta práctica, me he centrado en el Microservicio de Usuarios, con el objeti
 
 ### Enlaces útiles
 
-**Repositorio de Github original**: [https://github.com/UniExtremadura/proyecto-gps-asee-gc05-usuarios.git](https://github.com/UniExtremadura/proyecto-gps-asee-gc05-usuarios.git)
+**Repositorio de Github (Fork)**: [https://github.com/hramosl/proyecto-gps-asee-gc05-usuarios.git](https://github.com/hramosl/proyecto-gps-asee-gc05-usuarios.git)
 
 **SonarCloud (inicio)**: [https://sonarcloud.io/project/overview?id=hramosl_proyecto-gps-asee-gc05-usuarios](https://sonarcloud.io/project/overview?id=hramosl_proyecto-gps-asee-gc05-usuarios)
 
